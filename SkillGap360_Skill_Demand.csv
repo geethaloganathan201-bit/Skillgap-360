@@ -1,0 +1,1523 @@
+﻿Job_ID,Job_Title,Company,Location,Experience_Level,Industry,Skill
+SG0001,Business Analyst,TechOrbit,Chennai,Fresher,Product Technology,Agile
+SG0001,Business Analyst,TechOrbit,Chennai,Fresher,Product Technology,SQL
+SG0001,Business Analyst,TechOrbit,Chennai,Fresher,Product Technology,Communication
+SG0001,Business Analyst,TechOrbit,Chennai,Fresher,Product Technology,JIRA
+SG0002,Cloud Engineer,PixelWorks,Hyderabad,6+ years,FinTech,Networking
+SG0002,Cloud Engineer,PixelWorks,Hyderabad,6+ years,FinTech,Kubernetes
+SG0002,Cloud Engineer,PixelWorks,Hyderabad,6+ years,FinTech,Docker
+SG0002,Cloud Engineer,PixelWorks,Hyderabad,6+ years,FinTech,Azure
+SG0002,Cloud Engineer,PixelWorks,Hyderabad,6+ years,FinTech,Python
+SG0002,Cloud Engineer,PixelWorks,Hyderabad,6+ years,FinTech,Linux
+SG0003,Python Developer,CloudNova,Chennai,0-2 years,IT Services,REST API
+SG0003,Python Developer,CloudNova,Chennai,0-2 years,IT Services,Python
+SG0003,Python Developer,CloudNova,Chennai,0-2 years,IT Services,Flask
+SG0003,Python Developer,CloudNova,Chennai,0-2 years,IT Services,Git
+SG0004,Frontend Developer,Apex Infotech,Pune,Fresher,Product Technology,REST API
+SG0004,Frontend Developer,Apex Infotech,Pune,Fresher,Product Technology,JavaScript
+SG0004,Frontend Developer,Apex Infotech,Pune,Fresher,Product Technology,Git
+SG0004,Frontend Developer,Apex Infotech,Pune,Fresher,Product Technology,CSS
+SG0004,Frontend Developer,Apex Infotech,Pune,Fresher,Product Technology,Responsive Design
+SG0004,Frontend Developer,Apex Infotech,Pune,Fresher,Product Technology,HTML
+SG0005,Business Analyst,Northstar Labs,Bengaluru,4-6 years,E-commerce,Excel
+SG0005,Business Analyst,Northstar Labs,Bengaluru,4-6 years,E-commerce,Power BI
+SG0005,Business Analyst,Northstar Labs,Bengaluru,4-6 years,E-commerce,Agile
+SG0005,Business Analyst,Northstar Labs,Bengaluru,4-6 years,E-commerce,JIRA
+SG0005,Business Analyst,Northstar Labs,Bengaluru,4-6 years,E-commerce,Communication
+SG0006,Java Developer,PixelWorks,Delhi,0-2 years,Product Technology,OOP
+SG0006,Java Developer,PixelWorks,Delhi,0-2 years,Product Technology,Git
+SG0006,Java Developer,PixelWorks,Delhi,0-2 years,Product Technology,Spring Boot
+SG0006,Java Developer,PixelWorks,Delhi,0-2 years,Product Technology,SQL
+SG0006,Java Developer,PixelWorks,Delhi,0-2 years,Product Technology,Java
+SG0006,Java Developer,PixelWorks,Delhi,0-2 years,Product Technology,REST API
+SG0007,Cybersecurity Analyst,TechOrbit,Kochi,2-4 years,E-commerce,SIEM
+SG0007,Cybersecurity Analyst,TechOrbit,Kochi,2-4 years,E-commerce,Linux
+SG0007,Cybersecurity Analyst,TechOrbit,Kochi,2-4 years,E-commerce,Python
+SG0007,Cybersecurity Analyst,TechOrbit,Kochi,2-4 years,E-commerce,Security
+SG0007,Cybersecurity Analyst,TechOrbit,Kochi,2-4 years,E-commerce,Networking
+SG0007,Cybersecurity Analyst,TechOrbit,Kochi,2-4 years,E-commerce,SQL
+SG0008,Full Stack Developer,TechOrbit,Coimbatore,Fresher,IT Services,SQL
+SG0008,Full Stack Developer,TechOrbit,Coimbatore,Fresher,IT Services,CSS
+SG0008,Full Stack Developer,TechOrbit,Coimbatore,Fresher,IT Services,React
+SG0008,Full Stack Developer,TechOrbit,Coimbatore,Fresher,IT Services,HTML
+SG0009,Business Analyst,Northstar Labs,Mumbai,6+ years,Product Technology,SQL
+SG0009,Business Analyst,Northstar Labs,Mumbai,6+ years,Product Technology,Power BI
+SG0009,Business Analyst,Northstar Labs,Mumbai,6+ years,Product Technology,Business Analysis
+SG0009,Business Analyst,Northstar Labs,Mumbai,6+ years,Product Technology,Excel
+SG0009,Business Analyst,Northstar Labs,Mumbai,6+ years,Product Technology,Communication
+SG0010,Cloud Engineer,PixelWorks,Chennai,Fresher,IT Services,Kubernetes
+SG0010,Cloud Engineer,PixelWorks,Chennai,Fresher,IT Services,Python
+SG0010,Cloud Engineer,PixelWorks,Chennai,Fresher,IT Services,Azure
+SG0010,Cloud Engineer,PixelWorks,Chennai,Fresher,IT Services,Networking
+SG0010,Cloud Engineer,PixelWorks,Chennai,Fresher,IT Services,Docker
+SG0010,Cloud Engineer,PixelWorks,Chennai,Fresher,IT Services,AWS
+SG0011,Business Analyst,QuantumEdge,Bengaluru,2-4 years,Product Technology,Excel
+SG0011,Business Analyst,QuantumEdge,Bengaluru,2-4 years,Product Technology,SQL
+SG0011,Business Analyst,QuantumEdge,Bengaluru,2-4 years,Product Technology,JIRA
+SG0011,Business Analyst,QuantumEdge,Bengaluru,2-4 years,Product Technology,Agile
+SG0011,Business Analyst,QuantumEdge,Bengaluru,2-4 years,Product Technology,Business Analysis
+SG0012,Python Developer,TechOrbit,Delhi,4-6 years,Healthcare Technology,OOP
+SG0012,Python Developer,TechOrbit,Delhi,4-6 years,Healthcare Technology,Git
+SG0012,Python Developer,TechOrbit,Delhi,4-6 years,Healthcare Technology,REST API
+SG0012,Python Developer,TechOrbit,Delhi,4-6 years,Healthcare Technology,Django
+SG0012,Python Developer,TechOrbit,Delhi,4-6 years,Healthcare Technology,Flask
+SG0012,Python Developer,TechOrbit,Delhi,4-6 years,Healthcare Technology,Python
+SG0013,Business Analyst,Aster Digital,Pune,0-2 years,FinTech,Communication
+SG0013,Business Analyst,Aster Digital,Pune,0-2 years,FinTech,Excel
+SG0013,Business Analyst,Aster Digital,Pune,0-2 years,FinTech,JIRA
+SG0013,Business Analyst,Aster Digital,Pune,0-2 years,FinTech,Agile
+SG0013,Business Analyst,Aster Digital,Pune,0-2 years,FinTech,SQL
+SG0013,Business Analyst,Aster Digital,Pune,0-2 years,FinTech,Power BI
+SG0014,Business Analyst,PixelWorks,Coimbatore,6+ years,IT Services,Communication
+SG0014,Business Analyst,PixelWorks,Coimbatore,6+ years,IT Services,Excel
+SG0014,Business Analyst,PixelWorks,Coimbatore,6+ years,IT Services,JIRA
+SG0014,Business Analyst,PixelWorks,Coimbatore,6+ years,IT Services,Business Analysis
+SG0015,Business Analyst,Vertex Systems,Pune,4-6 years,Product Technology,SQL
+SG0015,Business Analyst,Vertex Systems,Pune,4-6 years,Product Technology,Agile
+SG0015,Business Analyst,Vertex Systems,Pune,4-6 years,Product Technology,JIRA
+SG0015,Business Analyst,Vertex Systems,Pune,4-6 years,Product Technology,Communication
+SG0015,Business Analyst,Vertex Systems,Pune,4-6 years,Product Technology,Excel
+SG0015,Business Analyst,Vertex Systems,Pune,4-6 years,Product Technology,Power BI
+SG0016,Frontend Developer,BrightPath Solutions,Chennai,0-2 years,Product Technology,React
+SG0016,Frontend Developer,BrightPath Solutions,Chennai,0-2 years,Product Technology,Git
+SG0016,Frontend Developer,BrightPath Solutions,Chennai,0-2 years,Product Technology,HTML
+SG0016,Frontend Developer,BrightPath Solutions,Chennai,0-2 years,Product Technology,Responsive Design
+SG0017,Python Developer,Skyline Tech,Coimbatore,4-6 years,Consulting,Python
+SG0017,Python Developer,Skyline Tech,Coimbatore,4-6 years,Consulting,Django
+SG0017,Python Developer,Skyline Tech,Coimbatore,4-6 years,Consulting,REST API
+SG0017,Python Developer,Skyline Tech,Coimbatore,4-6 years,Consulting,OOP
+SG0017,Python Developer,Skyline Tech,Coimbatore,4-6 years,Consulting,SQL
+SG0018,Cloud Engineer,Aster Digital,Chennai,4-6 years,E-commerce,Kubernetes
+SG0018,Cloud Engineer,Aster Digital,Chennai,4-6 years,E-commerce,Networking
+SG0018,Cloud Engineer,Aster Digital,Chennai,4-6 years,E-commerce,Python
+SG0018,Cloud Engineer,Aster Digital,Chennai,4-6 years,E-commerce,AWS
+SG0019,Python Developer,BluePeak Technologies,Pune,Fresher,E-commerce,Python
+SG0019,Python Developer,BluePeak Technologies,Pune,Fresher,E-commerce,Git
+SG0019,Python Developer,BluePeak Technologies,Pune,Fresher,E-commerce,OOP
+SG0019,Python Developer,BluePeak Technologies,Pune,Fresher,E-commerce,Django
+SG0020,Business Analyst,NexaSoft,Mumbai,4-6 years,IT Services,Power BI
+SG0020,Business Analyst,NexaSoft,Mumbai,4-6 years,IT Services,Excel
+SG0020,Business Analyst,NexaSoft,Mumbai,4-6 years,IT Services,JIRA
+SG0020,Business Analyst,NexaSoft,Mumbai,4-6 years,IT Services,Agile
+SG0020,Business Analyst,NexaSoft,Mumbai,4-6 years,IT Services,Business Analysis
+SG0021,Data Analyst,Skyline Tech,Delhi,4-6 years,FinTech,Python
+SG0021,Data Analyst,Skyline Tech,Delhi,4-6 years,FinTech,Tableau
+SG0021,Data Analyst,Skyline Tech,Delhi,4-6 years,FinTech,SQL
+SG0021,Data Analyst,Skyline Tech,Delhi,4-6 years,FinTech,Excel
+SG0022,Data Scientist,CloudNova,Bengaluru,0-2 years,FinTech,Pandas
+SG0022,Data Scientist,CloudNova,Bengaluru,0-2 years,FinTech,NumPy
+SG0022,Data Scientist,CloudNova,Bengaluru,0-2 years,FinTech,TensorFlow
+SG0022,Data Scientist,CloudNova,Bengaluru,0-2 years,FinTech,Python
+SG0022,Data Scientist,CloudNova,Bengaluru,0-2 years,FinTech,Machine Learning
+SG0023,Business Analyst,QuantumEdge,Mumbai,Fresher,IT Services,Communication
+SG0023,Business Analyst,QuantumEdge,Mumbai,Fresher,IT Services,Excel
+SG0023,Business Analyst,QuantumEdge,Mumbai,Fresher,IT Services,Power BI
+SG0023,Business Analyst,QuantumEdge,Mumbai,Fresher,IT Services,Agile
+SG0023,Business Analyst,QuantumEdge,Mumbai,Fresher,IT Services,JIRA
+SG0024,Business Analyst,BrightPath Solutions,Kochi,4-6 years,IT Services,JIRA
+SG0024,Business Analyst,BrightPath Solutions,Kochi,4-6 years,IT Services,Excel
+SG0024,Business Analyst,BrightPath Solutions,Kochi,4-6 years,IT Services,Power BI
+SG0024,Business Analyst,BrightPath Solutions,Kochi,4-6 years,IT Services,Agile
+SG0024,Business Analyst,BrightPath Solutions,Kochi,4-6 years,IT Services,Communication
+SG0025,Python Developer,Skyline Tech,Delhi,6+ years,Consulting,Django
+SG0025,Python Developer,Skyline Tech,Delhi,6+ years,Consulting,REST API
+SG0025,Python Developer,Skyline Tech,Delhi,6+ years,Consulting,OOP
+SG0025,Python Developer,Skyline Tech,Delhi,6+ years,Consulting,Python
+SG0025,Python Developer,Skyline Tech,Delhi,6+ years,Consulting,Git
+SG0025,Python Developer,Skyline Tech,Delhi,6+ years,Consulting,Flask
+SG0026,Business Analyst,Skyline Tech,Kochi,2-4 years,FinTech,Communication
+SG0026,Business Analyst,Skyline Tech,Kochi,2-4 years,FinTech,Agile
+SG0026,Business Analyst,Skyline Tech,Kochi,2-4 years,FinTech,Excel
+SG0026,Business Analyst,Skyline Tech,Kochi,2-4 years,FinTech,JIRA
+SG0026,Business Analyst,Skyline Tech,Kochi,2-4 years,FinTech,SQL
+SG0027,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Product Technology,React
+SG0027,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Product Technology,HTML
+SG0027,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Product Technology,REST API
+SG0027,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Product Technology,CSS
+SG0028,Java Developer,TechOrbit,Delhi,Fresher,FinTech,Microservices
+SG0028,Java Developer,TechOrbit,Delhi,Fresher,FinTech,Java
+SG0028,Java Developer,TechOrbit,Delhi,Fresher,FinTech,SQL
+SG0028,Java Developer,TechOrbit,Delhi,Fresher,FinTech,Git
+SG0028,Java Developer,TechOrbit,Delhi,Fresher,FinTech,REST API
+SG0029,Python Developer,CodeCraft,Bengaluru,6+ years,Product Technology,Git
+SG0029,Python Developer,CodeCraft,Bengaluru,6+ years,Product Technology,REST API
+SG0029,Python Developer,CodeCraft,Bengaluru,6+ years,Product Technology,Flask
+SG0029,Python Developer,CodeCraft,Bengaluru,6+ years,Product Technology,OOP
+SG0030,Data Scientist,Skyline Tech,Delhi,Fresher,IT Services,NumPy
+SG0030,Data Scientist,Skyline Tech,Delhi,Fresher,IT Services,TensorFlow
+SG0030,Data Scientist,Skyline Tech,Delhi,Fresher,IT Services,SQL
+SG0030,Data Scientist,Skyline Tech,Delhi,Fresher,IT Services,Machine Learning
+SG0030,Data Scientist,Skyline Tech,Delhi,Fresher,IT Services,Pandas
+SG0030,Data Scientist,Skyline Tech,Delhi,Fresher,IT Services,Python
+SG0031,Data Scientist,Apex Infotech,Kochi,6+ years,E-commerce,NumPy
+SG0031,Data Scientist,Apex Infotech,Kochi,6+ years,E-commerce,Machine Learning
+SG0031,Data Scientist,Apex Infotech,Kochi,6+ years,E-commerce,Pandas
+SG0031,Data Scientist,Apex Infotech,Kochi,6+ years,E-commerce,SQL
+SG0031,Data Scientist,Apex Infotech,Kochi,6+ years,E-commerce,Python
+SG0032,Cybersecurity Analyst,DataSpring,Pune,2-4 years,Consulting,Python
+SG0032,Cybersecurity Analyst,DataSpring,Pune,2-4 years,Consulting,Linux
+SG0032,Cybersecurity Analyst,DataSpring,Pune,2-4 years,Consulting,SIEM
+SG0032,Cybersecurity Analyst,DataSpring,Pune,2-4 years,Consulting,SQL
+SG0032,Cybersecurity Analyst,DataSpring,Pune,2-4 years,Consulting,Security
+SG0033,Python Developer,Aster Digital,Chennai,Fresher,E-commerce,Flask
+SG0033,Python Developer,Aster Digital,Chennai,Fresher,E-commerce,Python
+SG0033,Python Developer,Aster Digital,Chennai,Fresher,E-commerce,Django
+SG0033,Python Developer,Aster Digital,Chennai,Fresher,E-commerce,OOP
+SG0033,Python Developer,Aster Digital,Chennai,Fresher,E-commerce,SQL
+SG0033,Python Developer,Aster Digital,Chennai,Fresher,E-commerce,REST API
+SG0034,Business Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,Agile
+SG0034,Business Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,JIRA
+SG0034,Business Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,Business Analysis
+SG0034,Business Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,Communication
+SG0035,Frontend Developer,PixelWorks,Coimbatore,0-2 years,E-commerce,React
+SG0035,Frontend Developer,PixelWorks,Coimbatore,0-2 years,E-commerce,HTML
+SG0035,Frontend Developer,PixelWorks,Coimbatore,0-2 years,E-commerce,Git
+SG0035,Frontend Developer,PixelWorks,Coimbatore,0-2 years,E-commerce,CSS
+SG0035,Frontend Developer,PixelWorks,Coimbatore,0-2 years,E-commerce,Responsive Design
+SG0035,Frontend Developer,PixelWorks,Coimbatore,0-2 years,E-commerce,REST API
+SG0036,ML Engineer,CloudNova,Pune,4-6 years,E-commerce,TensorFlow
+SG0036,ML Engineer,CloudNova,Pune,4-6 years,E-commerce,Docker
+SG0036,ML Engineer,CloudNova,Pune,4-6 years,E-commerce,Deep Learning
+SG0036,ML Engineer,CloudNova,Pune,4-6 years,E-commerce,Machine Learning
+SG0036,ML Engineer,CloudNova,Pune,4-6 years,E-commerce,Scikit-learn
+SG0036,ML Engineer,CloudNova,Pune,4-6 years,E-commerce,SQL
+SG0037,Full Stack Developer,NexaSoft,Hyderabad,0-2 years,Product Technology,CSS
+SG0037,Full Stack Developer,NexaSoft,Hyderabad,0-2 years,Product Technology,JavaScript
+SG0037,Full Stack Developer,NexaSoft,Hyderabad,0-2 years,Product Technology,SQL
+SG0037,Full Stack Developer,NexaSoft,Hyderabad,0-2 years,Product Technology,Node.js
+SG0037,Full Stack Developer,NexaSoft,Hyderabad,0-2 years,Product Technology,React
+SG0038,Java Developer,Northstar Labs,Chennai,Fresher,E-commerce,REST API
+SG0038,Java Developer,Northstar Labs,Chennai,Fresher,E-commerce,Java
+SG0038,Java Developer,Northstar Labs,Chennai,Fresher,E-commerce,Spring Boot
+SG0038,Java Developer,Northstar Labs,Chennai,Fresher,E-commerce,Microservices
+SG0038,Java Developer,Northstar Labs,Chennai,Fresher,E-commerce,Git
+SG0039,Frontend Developer,CloudNova,Kochi,4-6 years,FinTech,REST API
+SG0039,Frontend Developer,CloudNova,Kochi,4-6 years,FinTech,React
+SG0039,Frontend Developer,CloudNova,Kochi,4-6 years,FinTech,Git
+SG0039,Frontend Developer,CloudNova,Kochi,4-6 years,FinTech,CSS
+SG0039,Frontend Developer,CloudNova,Kochi,4-6 years,FinTech,Responsive Design
+SG0040,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Healthcare Technology,Git
+SG0040,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Healthcare Technology,HTML
+SG0040,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Healthcare Technology,React
+SG0040,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Healthcare Technology,Responsive Design
+SG0040,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Healthcare Technology,REST API
+SG0040,Frontend Developer,QuantumEdge,Coimbatore,0-2 years,Healthcare Technology,CSS
+SG0041,ML Engineer,Northstar Labs,Chennai,0-2 years,Product Technology,Scikit-learn
+SG0041,ML Engineer,Northstar Labs,Chennai,0-2 years,Product Technology,TensorFlow
+SG0041,ML Engineer,Northstar Labs,Chennai,0-2 years,Product Technology,Deep Learning
+SG0041,ML Engineer,Northstar Labs,Chennai,0-2 years,Product Technology,Python
+SG0041,ML Engineer,Northstar Labs,Chennai,0-2 years,Product Technology,Machine Learning
+SG0042,Business Analyst,NexaSoft,Coimbatore,Fresher,Product Technology,JIRA
+SG0042,Business Analyst,NexaSoft,Coimbatore,Fresher,Product Technology,SQL
+SG0042,Business Analyst,NexaSoft,Coimbatore,Fresher,Product Technology,Communication
+SG0042,Business Analyst,NexaSoft,Coimbatore,Fresher,Product Technology,Excel
+SG0043,Full Stack Developer,Aster Digital,Mumbai,2-4 years,Healthcare Technology,SQL
+SG0043,Full Stack Developer,Aster Digital,Mumbai,2-4 years,Healthcare Technology,REST API
+SG0043,Full Stack Developer,Aster Digital,Mumbai,2-4 years,Healthcare Technology,HTML
+SG0043,Full Stack Developer,Aster Digital,Mumbai,2-4 years,Healthcare Technology,CSS
+SG0043,Full Stack Developer,Aster Digital,Mumbai,2-4 years,Healthcare Technology,React
+SG0043,Full Stack Developer,Aster Digital,Mumbai,2-4 years,Healthcare Technology,Node.js
+SG0044,Java Developer,PixelWorks,Chennai,Fresher,Consulting,Java
+SG0044,Java Developer,PixelWorks,Chennai,Fresher,Consulting,OOP
+SG0044,Java Developer,PixelWorks,Chennai,Fresher,Consulting,SQL
+SG0044,Java Developer,PixelWorks,Chennai,Fresher,Consulting,Microservices
+SG0045,ML Engineer,Skyline Tech,Coimbatore,Fresher,Product Technology,Deep Learning
+SG0045,ML Engineer,Skyline Tech,Coimbatore,Fresher,Product Technology,TensorFlow
+SG0045,ML Engineer,Skyline Tech,Coimbatore,Fresher,Product Technology,Python
+SG0045,ML Engineer,Skyline Tech,Coimbatore,Fresher,Product Technology,SQL
+SG0045,ML Engineer,Skyline Tech,Coimbatore,Fresher,Product Technology,Machine Learning
+SG0046,Cloud Engineer,QuantumEdge,Bengaluru,2-4 years,Product Technology,Docker
+SG0046,Cloud Engineer,QuantumEdge,Bengaluru,2-4 years,Product Technology,Python
+SG0046,Cloud Engineer,QuantumEdge,Bengaluru,2-4 years,Product Technology,Kubernetes
+SG0046,Cloud Engineer,QuantumEdge,Bengaluru,2-4 years,Product Technology,Linux
+SG0046,Cloud Engineer,QuantumEdge,Bengaluru,2-4 years,Product Technology,Azure
+SG0047,Full Stack Developer,InnoBridge,Mumbai,6+ years,Consulting,React
+SG0047,Full Stack Developer,InnoBridge,Mumbai,6+ years,Consulting,JavaScript
+SG0047,Full Stack Developer,InnoBridge,Mumbai,6+ years,Consulting,CSS
+SG0047,Full Stack Developer,InnoBridge,Mumbai,6+ years,Consulting,REST API
+SG0048,Data Scientist,PixelWorks,Pune,6+ years,Consulting,SQL
+SG0048,Data Scientist,PixelWorks,Pune,6+ years,Consulting,NumPy
+SG0048,Data Scientist,PixelWorks,Pune,6+ years,Consulting,Statistics
+SG0048,Data Scientist,PixelWorks,Pune,6+ years,Consulting,Pandas
+SG0049,Full Stack Developer,CodeCraft,Delhi,4-6 years,FinTech,React
+SG0049,Full Stack Developer,CodeCraft,Delhi,4-6 years,FinTech,SQL
+SG0049,Full Stack Developer,CodeCraft,Delhi,4-6 years,FinTech,CSS
+SG0049,Full Stack Developer,CodeCraft,Delhi,4-6 years,FinTech,JavaScript
+SG0050,Frontend Developer,InnoBridge,Bengaluru,6+ years,Consulting,JavaScript
+SG0050,Frontend Developer,InnoBridge,Bengaluru,6+ years,Consulting,REST API
+SG0050,Frontend Developer,InnoBridge,Bengaluru,6+ years,Consulting,CSS
+SG0050,Frontend Developer,InnoBridge,Bengaluru,6+ years,Consulting,HTML
+SG0050,Frontend Developer,InnoBridge,Bengaluru,6+ years,Consulting,Responsive Design
+SG0051,Python Developer,Vertex Systems,Delhi,0-2 years,Consulting,Git
+SG0051,Python Developer,Vertex Systems,Delhi,0-2 years,Consulting,OOP
+SG0051,Python Developer,Vertex Systems,Delhi,0-2 years,Consulting,SQL
+SG0051,Python Developer,Vertex Systems,Delhi,0-2 years,Consulting,Flask
+SG0051,Python Developer,Vertex Systems,Delhi,0-2 years,Consulting,Python
+SG0051,Python Developer,Vertex Systems,Delhi,0-2 years,Consulting,REST API
+SG0052,Cloud Engineer,CloudNova,Coimbatore,0-2 years,Product Technology,Linux
+SG0052,Cloud Engineer,CloudNova,Coimbatore,0-2 years,Product Technology,Networking
+SG0052,Cloud Engineer,CloudNova,Coimbatore,0-2 years,Product Technology,Azure
+SG0052,Cloud Engineer,CloudNova,Coimbatore,0-2 years,Product Technology,Docker
+SG0052,Cloud Engineer,CloudNova,Coimbatore,0-2 years,Product Technology,AWS
+SG0052,Cloud Engineer,CloudNova,Coimbatore,0-2 years,Product Technology,Python
+SG0053,Data Analyst,NexaSoft,Mumbai,2-4 years,IT Services,Power BI
+SG0053,Data Analyst,NexaSoft,Mumbai,2-4 years,IT Services,Communication
+SG0053,Data Analyst,NexaSoft,Mumbai,2-4 years,IT Services,Python
+SG0053,Data Analyst,NexaSoft,Mumbai,2-4 years,IT Services,Tableau
+SG0054,Cloud Engineer,CloudNova,Kochi,4-6 years,IT Services,Python
+SG0054,Cloud Engineer,CloudNova,Kochi,4-6 years,IT Services,Kubernetes
+SG0054,Cloud Engineer,CloudNova,Kochi,4-6 years,IT Services,Docker
+SG0054,Cloud Engineer,CloudNova,Kochi,4-6 years,IT Services,Networking
+SG0055,Cybersecurity Analyst,NexaSoft,Bengaluru,Fresher,Healthcare Technology,Python
+SG0055,Cybersecurity Analyst,NexaSoft,Bengaluru,Fresher,Healthcare Technology,Security
+SG0055,Cybersecurity Analyst,NexaSoft,Bengaluru,Fresher,Healthcare Technology,Networking
+SG0055,Cybersecurity Analyst,NexaSoft,Bengaluru,Fresher,Healthcare Technology,Linux
+SG0056,Cybersecurity Analyst,PixelWorks,Pune,4-6 years,Product Technology,Python
+SG0056,Cybersecurity Analyst,PixelWorks,Pune,4-6 years,Product Technology,Security
+SG0056,Cybersecurity Analyst,PixelWorks,Pune,4-6 years,Product Technology,SIEM
+SG0056,Cybersecurity Analyst,PixelWorks,Pune,4-6 years,Product Technology,Networking
+SG0056,Cybersecurity Analyst,PixelWorks,Pune,4-6 years,Product Technology,SQL
+SG0056,Cybersecurity Analyst,PixelWorks,Pune,4-6 years,Product Technology,Vulnerability Assessment
+SG0057,Python Developer,BluePeak Technologies,Coimbatore,2-4 years,Healthcare Technology,OOP
+SG0057,Python Developer,BluePeak Technologies,Coimbatore,2-4 years,Healthcare Technology,Flask
+SG0057,Python Developer,BluePeak Technologies,Coimbatore,2-4 years,Healthcare Technology,Git
+SG0057,Python Developer,BluePeak Technologies,Coimbatore,2-4 years,Healthcare Technology,SQL
+SG0058,Data Scientist,Apex Infotech,Chennai,6+ years,FinTech,Python
+SG0058,Data Scientist,Apex Infotech,Chennai,6+ years,FinTech,Statistics
+SG0058,Data Scientist,Apex Infotech,Chennai,6+ years,FinTech,Machine Learning
+SG0058,Data Scientist,Apex Infotech,Chennai,6+ years,FinTech,Pandas
+SG0058,Data Scientist,Apex Infotech,Chennai,6+ years,FinTech,TensorFlow
+SG0058,Data Scientist,Apex Infotech,Chennai,6+ years,FinTech,NumPy
+SG0059,Cybersecurity Analyst,QuantumEdge,Coimbatore,Fresher,FinTech,Security
+SG0059,Cybersecurity Analyst,QuantumEdge,Coimbatore,Fresher,FinTech,SIEM
+SG0059,Cybersecurity Analyst,QuantumEdge,Coimbatore,Fresher,FinTech,Python
+SG0059,Cybersecurity Analyst,QuantumEdge,Coimbatore,Fresher,FinTech,Linux
+SG0059,Cybersecurity Analyst,QuantumEdge,Coimbatore,Fresher,FinTech,Vulnerability Assessment
+SG0059,Cybersecurity Analyst,QuantumEdge,Coimbatore,Fresher,FinTech,SQL
+SG0060,Frontend Developer,TechOrbit,Chennai,2-4 years,FinTech,JavaScript
+SG0060,Frontend Developer,TechOrbit,Chennai,2-4 years,FinTech,React
+SG0060,Frontend Developer,TechOrbit,Chennai,2-4 years,FinTech,Responsive Design
+SG0060,Frontend Developer,TechOrbit,Chennai,2-4 years,FinTech,REST API
+SG0061,ML Engineer,BrightPath Solutions,Delhi,Fresher,Consulting,Deep Learning
+SG0061,ML Engineer,BrightPath Solutions,Delhi,Fresher,Consulting,Python
+SG0061,ML Engineer,BrightPath Solutions,Delhi,Fresher,Consulting,Docker
+SG0061,ML Engineer,BrightPath Solutions,Delhi,Fresher,Consulting,TensorFlow
+SG0061,ML Engineer,BrightPath Solutions,Delhi,Fresher,Consulting,Machine Learning
+SG0061,ML Engineer,BrightPath Solutions,Delhi,Fresher,Consulting,SQL
+SG0062,Full Stack Developer,CodeCraft,Pune,Fresher,E-commerce,React
+SG0062,Full Stack Developer,CodeCraft,Pune,Fresher,E-commerce,SQL
+SG0062,Full Stack Developer,CodeCraft,Pune,Fresher,E-commerce,REST API
+SG0062,Full Stack Developer,CodeCraft,Pune,Fresher,E-commerce,HTML
+SG0062,Full Stack Developer,CodeCraft,Pune,Fresher,E-commerce,Node.js
+SG0063,Data Analyst,BrightPath Solutions,Mumbai,6+ years,Healthcare Technology,Power BI
+SG0063,Data Analyst,BrightPath Solutions,Mumbai,6+ years,Healthcare Technology,Python
+SG0063,Data Analyst,BrightPath Solutions,Mumbai,6+ years,Healthcare Technology,SQL
+SG0063,Data Analyst,BrightPath Solutions,Mumbai,6+ years,Healthcare Technology,Communication
+SG0064,Java Developer,Skyline Tech,Mumbai,4-6 years,Consulting,Git
+SG0064,Java Developer,Skyline Tech,Mumbai,4-6 years,Consulting,OOP
+SG0064,Java Developer,Skyline Tech,Mumbai,4-6 years,Consulting,Spring Boot
+SG0064,Java Developer,Skyline Tech,Mumbai,4-6 years,Consulting,Java
+SG0064,Java Developer,Skyline Tech,Mumbai,4-6 years,Consulting,Microservices
+SG0064,Java Developer,Skyline Tech,Mumbai,4-6 years,Consulting,SQL
+SG0065,Data Scientist,BrightPath Solutions,Kochi,6+ years,Product Technology,Statistics
+SG0065,Data Scientist,BrightPath Solutions,Kochi,6+ years,Product Technology,Pandas
+SG0065,Data Scientist,BrightPath Solutions,Kochi,6+ years,Product Technology,TensorFlow
+SG0065,Data Scientist,BrightPath Solutions,Kochi,6+ years,Product Technology,Machine Learning
+SG0066,Java Developer,PixelWorks,Hyderabad,6+ years,Product Technology,Java
+SG0066,Java Developer,PixelWorks,Hyderabad,6+ years,Product Technology,SQL
+SG0066,Java Developer,PixelWorks,Hyderabad,6+ years,Product Technology,REST API
+SG0066,Java Developer,PixelWorks,Hyderabad,6+ years,Product Technology,Git
+SG0066,Java Developer,PixelWorks,Hyderabad,6+ years,Product Technology,Spring Boot
+SG0067,Cloud Engineer,TechOrbit,Hyderabad,6+ years,FinTech,AWS
+SG0067,Cloud Engineer,TechOrbit,Hyderabad,6+ years,FinTech,Kubernetes
+SG0067,Cloud Engineer,TechOrbit,Hyderabad,6+ years,FinTech,Docker
+SG0067,Cloud Engineer,TechOrbit,Hyderabad,6+ years,FinTech,Python
+SG0067,Cloud Engineer,TechOrbit,Hyderabad,6+ years,FinTech,Linux
+SG0068,ML Engineer,Northstar Labs,Coimbatore,6+ years,E-commerce,Deep Learning
+SG0068,ML Engineer,Northstar Labs,Coimbatore,6+ years,E-commerce,SQL
+SG0068,ML Engineer,Northstar Labs,Coimbatore,6+ years,E-commerce,Docker
+SG0068,ML Engineer,Northstar Labs,Coimbatore,6+ years,E-commerce,TensorFlow
+SG0068,ML Engineer,Northstar Labs,Coimbatore,6+ years,E-commerce,Machine Learning
+SG0069,Business Analyst,Northstar Labs,Bengaluru,0-2 years,FinTech,Agile
+SG0069,Business Analyst,Northstar Labs,Bengaluru,0-2 years,FinTech,SQL
+SG0069,Business Analyst,Northstar Labs,Bengaluru,0-2 years,FinTech,Business Analysis
+SG0069,Business Analyst,Northstar Labs,Bengaluru,0-2 years,FinTech,JIRA
+SG0070,Data Analyst,CodeCraft,Hyderabad,Fresher,E-commerce,Excel
+SG0070,Data Analyst,CodeCraft,Hyderabad,Fresher,E-commerce,Power BI
+SG0070,Data Analyst,CodeCraft,Hyderabad,Fresher,E-commerce,SQL
+SG0070,Data Analyst,CodeCraft,Hyderabad,Fresher,E-commerce,Tableau
+SG0070,Data Analyst,CodeCraft,Hyderabad,Fresher,E-commerce,Communication
+SG0071,Frontend Developer,Aster Digital,Coimbatore,6+ years,E-commerce,CSS
+SG0071,Frontend Developer,Aster Digital,Coimbatore,6+ years,E-commerce,REST API
+SG0071,Frontend Developer,Aster Digital,Coimbatore,6+ years,E-commerce,React
+SG0071,Frontend Developer,Aster Digital,Coimbatore,6+ years,E-commerce,JavaScript
+SG0071,Frontend Developer,Aster Digital,Coimbatore,6+ years,E-commerce,Responsive Design
+SG0071,Frontend Developer,Aster Digital,Coimbatore,6+ years,E-commerce,Git
+SG0072,Python Developer,TechOrbit,Coimbatore,Fresher,E-commerce,Flask
+SG0072,Python Developer,TechOrbit,Coimbatore,Fresher,E-commerce,SQL
+SG0072,Python Developer,TechOrbit,Coimbatore,Fresher,E-commerce,REST API
+SG0072,Python Developer,TechOrbit,Coimbatore,Fresher,E-commerce,OOP
+SG0072,Python Developer,TechOrbit,Coimbatore,Fresher,E-commerce,Django
+SG0072,Python Developer,TechOrbit,Coimbatore,Fresher,E-commerce,Git
+SG0073,ML Engineer,CodeCraft,Chennai,6+ years,Healthcare Technology,Deep Learning
+SG0073,ML Engineer,CodeCraft,Chennai,6+ years,Healthcare Technology,SQL
+SG0073,ML Engineer,CodeCraft,Chennai,6+ years,Healthcare Technology,TensorFlow
+SG0073,ML Engineer,CodeCraft,Chennai,6+ years,Healthcare Technology,Scikit-learn
+SG0074,Data Scientist,Apex Infotech,Chennai,0-2 years,IT Services,SQL
+SG0074,Data Scientist,Apex Infotech,Chennai,0-2 years,IT Services,Pandas
+SG0074,Data Scientist,Apex Infotech,Chennai,0-2 years,IT Services,Machine Learning
+SG0074,Data Scientist,Apex Infotech,Chennai,0-2 years,IT Services,TensorFlow
+SG0074,Data Scientist,Apex Infotech,Chennai,0-2 years,IT Services,NumPy
+SG0074,Data Scientist,Apex Infotech,Chennai,0-2 years,IT Services,Python
+SG0075,Cybersecurity Analyst,PixelWorks,Delhi,2-4 years,Product Technology,Python
+SG0075,Cybersecurity Analyst,PixelWorks,Delhi,2-4 years,Product Technology,Security
+SG0075,Cybersecurity Analyst,PixelWorks,Delhi,2-4 years,Product Technology,SIEM
+SG0075,Cybersecurity Analyst,PixelWorks,Delhi,2-4 years,Product Technology,Linux
+SG0075,Cybersecurity Analyst,PixelWorks,Delhi,2-4 years,Product Technology,Networking
+SG0076,Data Scientist,QuantumEdge,Kochi,4-6 years,E-commerce,TensorFlow
+SG0076,Data Scientist,QuantumEdge,Kochi,4-6 years,E-commerce,Python
+SG0076,Data Scientist,QuantumEdge,Kochi,4-6 years,E-commerce,Statistics
+SG0076,Data Scientist,QuantumEdge,Kochi,4-6 years,E-commerce,NumPy
+SG0076,Data Scientist,QuantumEdge,Kochi,4-6 years,E-commerce,Pandas
+SG0077,ML Engineer,InnoBridge,Bengaluru,Fresher,IT Services,Python
+SG0077,ML Engineer,InnoBridge,Bengaluru,Fresher,IT Services,TensorFlow
+SG0077,ML Engineer,InnoBridge,Bengaluru,Fresher,IT Services,Scikit-learn
+SG0077,ML Engineer,InnoBridge,Bengaluru,Fresher,IT Services,Docker
+SG0077,ML Engineer,InnoBridge,Bengaluru,Fresher,IT Services,SQL
+SG0077,ML Engineer,InnoBridge,Bengaluru,Fresher,IT Services,Machine Learning
+SG0078,Cybersecurity Analyst,NexaSoft,Chennai,6+ years,Healthcare Technology,Networking
+SG0078,Cybersecurity Analyst,NexaSoft,Chennai,6+ years,Healthcare Technology,Security
+SG0078,Cybersecurity Analyst,NexaSoft,Chennai,6+ years,Healthcare Technology,SIEM
+SG0078,Cybersecurity Analyst,NexaSoft,Chennai,6+ years,Healthcare Technology,Python
+SG0078,Cybersecurity Analyst,NexaSoft,Chennai,6+ years,Healthcare Technology,Vulnerability Assessment
+SG0078,Cybersecurity Analyst,NexaSoft,Chennai,6+ years,Healthcare Technology,Linux
+SG0079,Business Analyst,Skyline Tech,Kochi,Fresher,Healthcare Technology,Business Analysis
+SG0079,Business Analyst,Skyline Tech,Kochi,Fresher,Healthcare Technology,Power BI
+SG0079,Business Analyst,Skyline Tech,Kochi,Fresher,Healthcare Technology,Communication
+SG0079,Business Analyst,Skyline Tech,Kochi,Fresher,Healthcare Technology,JIRA
+SG0079,Business Analyst,Skyline Tech,Kochi,Fresher,Healthcare Technology,Agile
+SG0080,Cybersecurity Analyst,Apex Infotech,Delhi,4-6 years,FinTech,Python
+SG0080,Cybersecurity Analyst,Apex Infotech,Delhi,4-6 years,FinTech,Linux
+SG0080,Cybersecurity Analyst,Apex Infotech,Delhi,4-6 years,FinTech,SIEM
+SG0080,Cybersecurity Analyst,Apex Infotech,Delhi,4-6 years,FinTech,Vulnerability Assessment
+SG0080,Cybersecurity Analyst,Apex Infotech,Delhi,4-6 years,FinTech,Networking
+SG0080,Cybersecurity Analyst,Apex Infotech,Delhi,4-6 years,FinTech,Security
+SG0081,Data Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,Python
+SG0081,Data Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,Statistics
+SG0081,Data Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,SQL
+SG0081,Data Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,Communication
+SG0081,Data Analyst,Vertex Systems,Hyderabad,4-6 years,IT Services,Power BI
+SG0082,Cloud Engineer,QuantumEdge,Hyderabad,0-2 years,FinTech,Linux
+SG0082,Cloud Engineer,QuantumEdge,Hyderabad,0-2 years,FinTech,Azure
+SG0082,Cloud Engineer,QuantumEdge,Hyderabad,0-2 years,FinTech,Kubernetes
+SG0082,Cloud Engineer,QuantumEdge,Hyderabad,0-2 years,FinTech,AWS
+SG0083,Python Developer,NexaSoft,Mumbai,Fresher,Healthcare Technology,Flask
+SG0083,Python Developer,NexaSoft,Mumbai,Fresher,Healthcare Technology,Django
+SG0083,Python Developer,NexaSoft,Mumbai,Fresher,Healthcare Technology,Git
+SG0083,Python Developer,NexaSoft,Mumbai,Fresher,Healthcare Technology,OOP
+SG0084,Cloud Engineer,CodeCraft,Chennai,Fresher,Consulting,Kubernetes
+SG0084,Cloud Engineer,CodeCraft,Chennai,Fresher,Consulting,Python
+SG0084,Cloud Engineer,CodeCraft,Chennai,Fresher,Consulting,AWS
+SG0084,Cloud Engineer,CodeCraft,Chennai,Fresher,Consulting,Docker
+SG0084,Cloud Engineer,CodeCraft,Chennai,Fresher,Consulting,Linux
+SG0085,Cloud Engineer,Northstar Labs,Coimbatore,2-4 years,FinTech,Docker
+SG0085,Cloud Engineer,Northstar Labs,Coimbatore,2-4 years,FinTech,Python
+SG0085,Cloud Engineer,Northstar Labs,Coimbatore,2-4 years,FinTech,Networking
+SG0085,Cloud Engineer,Northstar Labs,Coimbatore,2-4 years,FinTech,AWS
+SG0086,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,IT Services,Vulnerability Assessment
+SG0086,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,IT Services,SQL
+SG0086,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,IT Services,Python
+SG0086,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,IT Services,SIEM
+SG0086,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,IT Services,Security
+SG0086,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,IT Services,Linux
+SG0087,Cloud Engineer,InnoBridge,Kochi,0-2 years,FinTech,Linux
+SG0087,Cloud Engineer,InnoBridge,Kochi,0-2 years,FinTech,Docker
+SG0087,Cloud Engineer,InnoBridge,Kochi,0-2 years,FinTech,Networking
+SG0087,Cloud Engineer,InnoBridge,Kochi,0-2 years,FinTech,Kubernetes
+SG0087,Cloud Engineer,InnoBridge,Kochi,0-2 years,FinTech,Python
+SG0088,Python Developer,Aster Digital,Delhi,4-6 years,FinTech,REST API
+SG0088,Python Developer,Aster Digital,Delhi,4-6 years,FinTech,Python
+SG0088,Python Developer,Aster Digital,Delhi,4-6 years,FinTech,Flask
+SG0088,Python Developer,Aster Digital,Delhi,4-6 years,FinTech,Django
+SG0089,Frontend Developer,DataSpring,Pune,Fresher,E-commerce,HTML
+SG0089,Frontend Developer,DataSpring,Pune,Fresher,E-commerce,Git
+SG0089,Frontend Developer,DataSpring,Pune,Fresher,E-commerce,Responsive Design
+SG0089,Frontend Developer,DataSpring,Pune,Fresher,E-commerce,CSS
+SG0089,Frontend Developer,DataSpring,Pune,Fresher,E-commerce,REST API
+SG0090,ML Engineer,QuantumEdge,Mumbai,Fresher,Consulting,Deep Learning
+SG0090,ML Engineer,QuantumEdge,Mumbai,Fresher,Consulting,Docker
+SG0090,ML Engineer,QuantumEdge,Mumbai,Fresher,Consulting,SQL
+SG0090,ML Engineer,QuantumEdge,Mumbai,Fresher,Consulting,Python
+SG0090,ML Engineer,QuantumEdge,Mumbai,Fresher,Consulting,Scikit-learn
+SG0091,Data Scientist,Northstar Labs,Chennai,2-4 years,Product Technology,Pandas
+SG0091,Data Scientist,Northstar Labs,Chennai,2-4 years,Product Technology,NumPy
+SG0091,Data Scientist,Northstar Labs,Chennai,2-4 years,Product Technology,Statistics
+SG0091,Data Scientist,Northstar Labs,Chennai,2-4 years,Product Technology,Python
+SG0092,Frontend Developer,NexaSoft,Chennai,4-6 years,Healthcare Technology,Responsive Design
+SG0092,Frontend Developer,NexaSoft,Chennai,4-6 years,Healthcare Technology,JavaScript
+SG0092,Frontend Developer,NexaSoft,Chennai,4-6 years,Healthcare Technology,Git
+SG0092,Frontend Developer,NexaSoft,Chennai,4-6 years,Healthcare Technology,HTML
+SG0092,Frontend Developer,NexaSoft,Chennai,4-6 years,Healthcare Technology,React
+SG0093,Frontend Developer,BluePeak Technologies,Mumbai,4-6 years,Healthcare Technology,REST API
+SG0093,Frontend Developer,BluePeak Technologies,Mumbai,4-6 years,Healthcare Technology,Git
+SG0093,Frontend Developer,BluePeak Technologies,Mumbai,4-6 years,Healthcare Technology,HTML
+SG0093,Frontend Developer,BluePeak Technologies,Mumbai,4-6 years,Healthcare Technology,JavaScript
+SG0094,Cloud Engineer,CloudNova,Delhi,2-4 years,Consulting,AWS
+SG0094,Cloud Engineer,CloudNova,Delhi,2-4 years,Consulting,Python
+SG0094,Cloud Engineer,CloudNova,Delhi,2-4 years,Consulting,Azure
+SG0094,Cloud Engineer,CloudNova,Delhi,2-4 years,Consulting,Linux
+SG0094,Cloud Engineer,CloudNova,Delhi,2-4 years,Consulting,Networking
+SG0094,Cloud Engineer,CloudNova,Delhi,2-4 years,Consulting,Docker
+SG0095,Frontend Developer,QuantumEdge,Chennai,0-2 years,IT Services,Git
+SG0095,Frontend Developer,QuantumEdge,Chennai,0-2 years,IT Services,REST API
+SG0095,Frontend Developer,QuantumEdge,Chennai,0-2 years,IT Services,JavaScript
+SG0095,Frontend Developer,QuantumEdge,Chennai,0-2 years,IT Services,HTML
+SG0096,ML Engineer,PixelWorks,Coimbatore,6+ years,IT Services,TensorFlow
+SG0096,ML Engineer,PixelWorks,Coimbatore,6+ years,IT Services,Scikit-learn
+SG0096,ML Engineer,PixelWorks,Coimbatore,6+ years,IT Services,Python
+SG0096,ML Engineer,PixelWorks,Coimbatore,6+ years,IT Services,Deep Learning
+SG0096,ML Engineer,PixelWorks,Coimbatore,6+ years,IT Services,Docker
+SG0096,ML Engineer,PixelWorks,Coimbatore,6+ years,IT Services,Machine Learning
+SG0097,Frontend Developer,BluePeak Technologies,Bengaluru,Fresher,FinTech,HTML
+SG0097,Frontend Developer,BluePeak Technologies,Bengaluru,Fresher,FinTech,React
+SG0097,Frontend Developer,BluePeak Technologies,Bengaluru,Fresher,FinTech,JavaScript
+SG0097,Frontend Developer,BluePeak Technologies,Bengaluru,Fresher,FinTech,Git
+SG0097,Frontend Developer,BluePeak Technologies,Bengaluru,Fresher,FinTech,REST API
+SG0097,Frontend Developer,BluePeak Technologies,Bengaluru,Fresher,FinTech,CSS
+SG0098,ML Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Machine Learning
+SG0098,ML Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Docker
+SG0098,ML Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Deep Learning
+SG0098,ML Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Python
+SG0099,Full Stack Developer,DataSpring,Coimbatore,6+ years,FinTech,REST API
+SG0099,Full Stack Developer,DataSpring,Coimbatore,6+ years,FinTech,SQL
+SG0099,Full Stack Developer,DataSpring,Coimbatore,6+ years,FinTech,JavaScript
+SG0099,Full Stack Developer,DataSpring,Coimbatore,6+ years,FinTech,CSS
+SG0099,Full Stack Developer,DataSpring,Coimbatore,6+ years,FinTech,React
+SG0100,Cybersecurity Analyst,Apex Infotech,Bengaluru,Fresher,Healthcare Technology,SIEM
+SG0100,Cybersecurity Analyst,Apex Infotech,Bengaluru,Fresher,Healthcare Technology,Networking
+SG0100,Cybersecurity Analyst,Apex Infotech,Bengaluru,Fresher,Healthcare Technology,Security
+SG0100,Cybersecurity Analyst,Apex Infotech,Bengaluru,Fresher,Healthcare Technology,Python
+SG0100,Cybersecurity Analyst,Apex Infotech,Bengaluru,Fresher,Healthcare Technology,Linux
+SG0101,Full Stack Developer,DataSpring,Hyderabad,6+ years,IT Services,React
+SG0101,Full Stack Developer,DataSpring,Hyderabad,6+ years,IT Services,Node.js
+SG0101,Full Stack Developer,DataSpring,Hyderabad,6+ years,IT Services,CSS
+SG0101,Full Stack Developer,DataSpring,Hyderabad,6+ years,IT Services,JavaScript
+SG0102,ML Engineer,InnoBridge,Mumbai,Fresher,FinTech,SQL
+SG0102,ML Engineer,InnoBridge,Mumbai,Fresher,FinTech,TensorFlow
+SG0102,ML Engineer,InnoBridge,Mumbai,Fresher,FinTech,Deep Learning
+SG0102,ML Engineer,InnoBridge,Mumbai,Fresher,FinTech,Machine Learning
+SG0103,Cybersecurity Analyst,CloudNova,Hyderabad,Fresher,Consulting,Python
+SG0103,Cybersecurity Analyst,CloudNova,Hyderabad,Fresher,Consulting,Networking
+SG0103,Cybersecurity Analyst,CloudNova,Hyderabad,Fresher,Consulting,Vulnerability Assessment
+SG0103,Cybersecurity Analyst,CloudNova,Hyderabad,Fresher,Consulting,SIEM
+SG0104,Python Developer,PixelWorks,Delhi,2-4 years,Consulting,REST API
+SG0104,Python Developer,PixelWorks,Delhi,2-4 years,Consulting,Django
+SG0104,Python Developer,PixelWorks,Delhi,2-4 years,Consulting,Git
+SG0104,Python Developer,PixelWorks,Delhi,2-4 years,Consulting,Python
+SG0104,Python Developer,PixelWorks,Delhi,2-4 years,Consulting,SQL
+SG0104,Python Developer,PixelWorks,Delhi,2-4 years,Consulting,Flask
+SG0105,Cloud Engineer,PixelWorks,Coimbatore,Fresher,Product Technology,AWS
+SG0105,Cloud Engineer,PixelWorks,Coimbatore,Fresher,Product Technology,Linux
+SG0105,Cloud Engineer,PixelWorks,Coimbatore,Fresher,Product Technology,Networking
+SG0105,Cloud Engineer,PixelWorks,Coimbatore,Fresher,Product Technology,Azure
+SG0105,Cloud Engineer,PixelWorks,Coimbatore,Fresher,Product Technology,Python
+SG0106,Business Analyst,NexaSoft,Kochi,2-4 years,Consulting,JIRA
+SG0106,Business Analyst,NexaSoft,Kochi,2-4 years,Consulting,Agile
+SG0106,Business Analyst,NexaSoft,Kochi,2-4 years,Consulting,Communication
+SG0106,Business Analyst,NexaSoft,Kochi,2-4 years,Consulting,SQL
+SG0106,Business Analyst,NexaSoft,Kochi,2-4 years,Consulting,Power BI
+SG0106,Business Analyst,NexaSoft,Kochi,2-4 years,Consulting,Excel
+SG0107,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,Security
+SG0107,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,SQL
+SG0107,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,Linux
+SG0107,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,SIEM
+SG0107,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,Python
+SG0108,Full Stack Developer,PixelWorks,Hyderabad,0-2 years,Consulting,React
+SG0108,Full Stack Developer,PixelWorks,Hyderabad,0-2 years,Consulting,JavaScript
+SG0108,Full Stack Developer,PixelWorks,Hyderabad,0-2 years,Consulting,REST API
+SG0108,Full Stack Developer,PixelWorks,Hyderabad,0-2 years,Consulting,Node.js
+SG0108,Full Stack Developer,PixelWorks,Hyderabad,0-2 years,Consulting,HTML
+SG0109,Full Stack Developer,Skyline Tech,Hyderabad,2-4 years,Product Technology,REST API
+SG0109,Full Stack Developer,Skyline Tech,Hyderabad,2-4 years,Product Technology,HTML
+SG0109,Full Stack Developer,Skyline Tech,Hyderabad,2-4 years,Product Technology,JavaScript
+SG0109,Full Stack Developer,Skyline Tech,Hyderabad,2-4 years,Product Technology,SQL
+SG0109,Full Stack Developer,Skyline Tech,Hyderabad,2-4 years,Product Technology,React
+SG0109,Full Stack Developer,Skyline Tech,Hyderabad,2-4 years,Product Technology,CSS
+SG0110,Full Stack Developer,Vertex Systems,Chennai,2-4 years,Consulting,Node.js
+SG0110,Full Stack Developer,Vertex Systems,Chennai,2-4 years,Consulting,JavaScript
+SG0110,Full Stack Developer,Vertex Systems,Chennai,2-4 years,Consulting,CSS
+SG0110,Full Stack Developer,Vertex Systems,Chennai,2-4 years,Consulting,React
+SG0110,Full Stack Developer,Vertex Systems,Chennai,2-4 years,Consulting,HTML
+SG0111,ML Engineer,Skyline Tech,Bengaluru,0-2 years,Product Technology,SQL
+SG0111,ML Engineer,Skyline Tech,Bengaluru,0-2 years,Product Technology,Machine Learning
+SG0111,ML Engineer,Skyline Tech,Bengaluru,0-2 years,Product Technology,TensorFlow
+SG0111,ML Engineer,Skyline Tech,Bengaluru,0-2 years,Product Technology,Docker
+SG0111,ML Engineer,Skyline Tech,Bengaluru,0-2 years,Product Technology,Scikit-learn
+SG0112,Cloud Engineer,Apex Infotech,Coimbatore,6+ years,Healthcare Technology,Azure
+SG0112,Cloud Engineer,Apex Infotech,Coimbatore,6+ years,Healthcare Technology,Linux
+SG0112,Cloud Engineer,Apex Infotech,Coimbatore,6+ years,Healthcare Technology,AWS
+SG0112,Cloud Engineer,Apex Infotech,Coimbatore,6+ years,Healthcare Technology,Kubernetes
+SG0112,Cloud Engineer,Apex Infotech,Coimbatore,6+ years,Healthcare Technology,Docker
+SG0113,Cybersecurity Analyst,CodeCraft,Delhi,6+ years,Product Technology,Security
+SG0113,Cybersecurity Analyst,CodeCraft,Delhi,6+ years,Product Technology,Linux
+SG0113,Cybersecurity Analyst,CodeCraft,Delhi,6+ years,Product Technology,Python
+SG0113,Cybersecurity Analyst,CodeCraft,Delhi,6+ years,Product Technology,SIEM
+SG0114,Business Analyst,Apex Infotech,Kochi,6+ years,Consulting,Communication
+SG0114,Business Analyst,Apex Infotech,Kochi,6+ years,Consulting,JIRA
+SG0114,Business Analyst,Apex Infotech,Kochi,6+ years,Consulting,Agile
+SG0114,Business Analyst,Apex Infotech,Kochi,6+ years,Consulting,SQL
+SG0114,Business Analyst,Apex Infotech,Kochi,6+ years,Consulting,Excel
+SG0114,Business Analyst,Apex Infotech,Kochi,6+ years,Consulting,Power BI
+SG0115,Data Analyst,BrightPath Solutions,Delhi,2-4 years,Consulting,Statistics
+SG0115,Data Analyst,BrightPath Solutions,Delhi,2-4 years,Consulting,Communication
+SG0115,Data Analyst,BrightPath Solutions,Delhi,2-4 years,Consulting,Python
+SG0115,Data Analyst,BrightPath Solutions,Delhi,2-4 years,Consulting,Excel
+SG0115,Data Analyst,BrightPath Solutions,Delhi,2-4 years,Consulting,Tableau
+SG0115,Data Analyst,BrightPath Solutions,Delhi,2-4 years,Consulting,Power BI
+SG0116,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,SQL
+SG0116,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,React
+SG0116,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,HTML
+SG0116,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,JavaScript
+SG0117,Cloud Engineer,QuantumEdge,Delhi,4-6 years,FinTech,AWS
+SG0117,Cloud Engineer,QuantumEdge,Delhi,4-6 years,FinTech,Networking
+SG0117,Cloud Engineer,QuantumEdge,Delhi,4-6 years,FinTech,Azure
+SG0117,Cloud Engineer,QuantumEdge,Delhi,4-6 years,FinTech,Linux
+SG0117,Cloud Engineer,QuantumEdge,Delhi,4-6 years,FinTech,Kubernetes
+SG0118,Frontend Developer,CloudNova,Bengaluru,4-6 years,Healthcare Technology,JavaScript
+SG0118,Frontend Developer,CloudNova,Bengaluru,4-6 years,Healthcare Technology,CSS
+SG0118,Frontend Developer,CloudNova,Bengaluru,4-6 years,Healthcare Technology,React
+SG0118,Frontend Developer,CloudNova,Bengaluru,4-6 years,Healthcare Technology,Git
+SG0118,Frontend Developer,CloudNova,Bengaluru,4-6 years,Healthcare Technology,Responsive Design
+SG0119,Cybersecurity Analyst,CodeCraft,Kochi,0-2 years,FinTech,Python
+SG0119,Cybersecurity Analyst,CodeCraft,Kochi,0-2 years,FinTech,Security
+SG0119,Cybersecurity Analyst,CodeCraft,Kochi,0-2 years,FinTech,SQL
+SG0119,Cybersecurity Analyst,CodeCraft,Kochi,0-2 years,FinTech,Vulnerability Assessment
+SG0120,Full Stack Developer,BrightPath Solutions,Hyderabad,Fresher,E-commerce,React
+SG0120,Full Stack Developer,BrightPath Solutions,Hyderabad,Fresher,E-commerce,JavaScript
+SG0120,Full Stack Developer,BrightPath Solutions,Hyderabad,Fresher,E-commerce,HTML
+SG0120,Full Stack Developer,BrightPath Solutions,Hyderabad,Fresher,E-commerce,Node.js
+SG0120,Full Stack Developer,BrightPath Solutions,Hyderabad,Fresher,E-commerce,SQL
+SG0120,Full Stack Developer,BrightPath Solutions,Hyderabad,Fresher,E-commerce,CSS
+SG0121,Full Stack Developer,DataSpring,Delhi,Fresher,IT Services,JavaScript
+SG0121,Full Stack Developer,DataSpring,Delhi,Fresher,IT Services,REST API
+SG0121,Full Stack Developer,DataSpring,Delhi,Fresher,IT Services,React
+SG0121,Full Stack Developer,DataSpring,Delhi,Fresher,IT Services,HTML
+SG0121,Full Stack Developer,DataSpring,Delhi,Fresher,IT Services,SQL
+SG0121,Full Stack Developer,DataSpring,Delhi,Fresher,IT Services,Node.js
+SG0122,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,FinTech,Python
+SG0122,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,FinTech,Linux
+SG0122,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,FinTech,Networking
+SG0122,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,FinTech,Vulnerability Assessment
+SG0122,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,FinTech,SQL
+SG0122,Cybersecurity Analyst,BrightPath Solutions,Kochi,0-2 years,FinTech,SIEM
+SG0123,Data Scientist,Skyline Tech,Coimbatore,4-6 years,Consulting,Statistics
+SG0123,Data Scientist,Skyline Tech,Coimbatore,4-6 years,Consulting,SQL
+SG0123,Data Scientist,Skyline Tech,Coimbatore,4-6 years,Consulting,Python
+SG0123,Data Scientist,Skyline Tech,Coimbatore,4-6 years,Consulting,NumPy
+SG0123,Data Scientist,Skyline Tech,Coimbatore,4-6 years,Consulting,Pandas
+SG0123,Data Scientist,Skyline Tech,Coimbatore,4-6 years,Consulting,TensorFlow
+SG0124,ML Engineer,BluePeak Technologies,Pune,2-4 years,Healthcare Technology,Scikit-learn
+SG0124,ML Engineer,BluePeak Technologies,Pune,2-4 years,Healthcare Technology,Machine Learning
+SG0124,ML Engineer,BluePeak Technologies,Pune,2-4 years,Healthcare Technology,SQL
+SG0124,ML Engineer,BluePeak Technologies,Pune,2-4 years,Healthcare Technology,Deep Learning
+SG0124,ML Engineer,BluePeak Technologies,Pune,2-4 years,Healthcare Technology,TensorFlow
+SG0125,Data Analyst,BrightPath Solutions,Kochi,2-4 years,E-commerce,SQL
+SG0125,Data Analyst,BrightPath Solutions,Kochi,2-4 years,E-commerce,Tableau
+SG0125,Data Analyst,BrightPath Solutions,Kochi,2-4 years,E-commerce,Python
+SG0125,Data Analyst,BrightPath Solutions,Kochi,2-4 years,E-commerce,Statistics
+SG0125,Data Analyst,BrightPath Solutions,Kochi,2-4 years,E-commerce,Communication
+SG0125,Data Analyst,BrightPath Solutions,Kochi,2-4 years,E-commerce,Excel
+SG0126,Business Analyst,Apex Infotech,Hyderabad,0-2 years,Healthcare Technology,Business Analysis
+SG0126,Business Analyst,Apex Infotech,Hyderabad,0-2 years,Healthcare Technology,Agile
+SG0126,Business Analyst,Apex Infotech,Hyderabad,0-2 years,Healthcare Technology,Communication
+SG0126,Business Analyst,Apex Infotech,Hyderabad,0-2 years,Healthcare Technology,Power BI
+SG0126,Business Analyst,Apex Infotech,Hyderabad,0-2 years,Healthcare Technology,SQL
+SG0127,Cloud Engineer,Skyline Tech,Mumbai,Fresher,Product Technology,Azure
+SG0127,Cloud Engineer,Skyline Tech,Mumbai,Fresher,Product Technology,Python
+SG0127,Cloud Engineer,Skyline Tech,Mumbai,Fresher,Product Technology,Linux
+SG0127,Cloud Engineer,Skyline Tech,Mumbai,Fresher,Product Technology,Networking
+SG0127,Cloud Engineer,Skyline Tech,Mumbai,Fresher,Product Technology,Docker
+SG0128,Cloud Engineer,Aster Digital,Chennai,2-4 years,E-commerce,AWS
+SG0128,Cloud Engineer,Aster Digital,Chennai,2-4 years,E-commerce,Kubernetes
+SG0128,Cloud Engineer,Aster Digital,Chennai,2-4 years,E-commerce,Azure
+SG0128,Cloud Engineer,Aster Digital,Chennai,2-4 years,E-commerce,Networking
+SG0128,Cloud Engineer,Aster Digital,Chennai,2-4 years,E-commerce,Python
+SG0128,Cloud Engineer,Aster Digital,Chennai,2-4 years,E-commerce,Docker
+SG0129,Data Scientist,Vertex Systems,Kochi,0-2 years,Consulting,Python
+SG0129,Data Scientist,Vertex Systems,Kochi,0-2 years,Consulting,Statistics
+SG0129,Data Scientist,Vertex Systems,Kochi,0-2 years,Consulting,Pandas
+SG0129,Data Scientist,Vertex Systems,Kochi,0-2 years,Consulting,Machine Learning
+SG0129,Data Scientist,Vertex Systems,Kochi,0-2 years,Consulting,NumPy
+SG0129,Data Scientist,Vertex Systems,Kochi,0-2 years,Consulting,SQL
+SG0130,Data Analyst,Northstar Labs,Delhi,0-2 years,FinTech,Excel
+SG0130,Data Analyst,Northstar Labs,Delhi,0-2 years,FinTech,Tableau
+SG0130,Data Analyst,Northstar Labs,Delhi,0-2 years,FinTech,SQL
+SG0130,Data Analyst,Northstar Labs,Delhi,0-2 years,FinTech,Communication
+SG0131,Cloud Engineer,Aster Digital,Mumbai,6+ years,E-commerce,Linux
+SG0131,Cloud Engineer,Aster Digital,Mumbai,6+ years,E-commerce,Docker
+SG0131,Cloud Engineer,Aster Digital,Mumbai,6+ years,E-commerce,Azure
+SG0131,Cloud Engineer,Aster Digital,Mumbai,6+ years,E-commerce,Kubernetes
+SG0132,Frontend Developer,BrightPath Solutions,Coimbatore,0-2 years,Healthcare Technology,Git
+SG0132,Frontend Developer,BrightPath Solutions,Coimbatore,0-2 years,Healthcare Technology,Responsive Design
+SG0132,Frontend Developer,BrightPath Solutions,Coimbatore,0-2 years,Healthcare Technology,JavaScript
+SG0132,Frontend Developer,BrightPath Solutions,Coimbatore,0-2 years,Healthcare Technology,CSS
+SG0132,Frontend Developer,BrightPath Solutions,Coimbatore,0-2 years,Healthcare Technology,HTML
+SG0133,Data Analyst,CloudNova,Coimbatore,Fresher,Consulting,SQL
+SG0133,Data Analyst,CloudNova,Coimbatore,Fresher,Consulting,Tableau
+SG0133,Data Analyst,CloudNova,Coimbatore,Fresher,Consulting,Excel
+SG0133,Data Analyst,CloudNova,Coimbatore,Fresher,Consulting,Python
+SG0134,Full Stack Developer,TechOrbit,Chennai,2-4 years,FinTech,CSS
+SG0134,Full Stack Developer,TechOrbit,Chennai,2-4 years,FinTech,JavaScript
+SG0134,Full Stack Developer,TechOrbit,Chennai,2-4 years,FinTech,SQL
+SG0134,Full Stack Developer,TechOrbit,Chennai,2-4 years,FinTech,React
+SG0134,Full Stack Developer,TechOrbit,Chennai,2-4 years,FinTech,REST API
+SG0135,Cloud Engineer,InnoBridge,Delhi,2-4 years,Product Technology,Linux
+SG0135,Cloud Engineer,InnoBridge,Delhi,2-4 years,Product Technology,Kubernetes
+SG0135,Cloud Engineer,InnoBridge,Delhi,2-4 years,Product Technology,Networking
+SG0135,Cloud Engineer,InnoBridge,Delhi,2-4 years,Product Technology,AWS
+SG0135,Cloud Engineer,InnoBridge,Delhi,2-4 years,Product Technology,Docker
+SG0135,Cloud Engineer,InnoBridge,Delhi,2-4 years,Product Technology,Python
+SG0136,Java Developer,DataSpring,Hyderabad,6+ years,Product Technology,Java
+SG0136,Java Developer,DataSpring,Hyderabad,6+ years,Product Technology,Spring Boot
+SG0136,Java Developer,DataSpring,Hyderabad,6+ years,Product Technology,SQL
+SG0136,Java Developer,DataSpring,Hyderabad,6+ years,Product Technology,REST API
+SG0137,ML Engineer,CloudNova,Coimbatore,6+ years,FinTech,SQL
+SG0137,ML Engineer,CloudNova,Coimbatore,6+ years,FinTech,Scikit-learn
+SG0137,ML Engineer,CloudNova,Coimbatore,6+ years,FinTech,Docker
+SG0137,ML Engineer,CloudNova,Coimbatore,6+ years,FinTech,Deep Learning
+SG0137,ML Engineer,CloudNova,Coimbatore,6+ years,FinTech,TensorFlow
+SG0137,ML Engineer,CloudNova,Coimbatore,6+ years,FinTech,Machine Learning
+SG0138,Business Analyst,CodeCraft,Coimbatore,4-6 years,Consulting,JIRA
+SG0138,Business Analyst,CodeCraft,Coimbatore,4-6 years,Consulting,Agile
+SG0138,Business Analyst,CodeCraft,Coimbatore,4-6 years,Consulting,SQL
+SG0138,Business Analyst,CodeCraft,Coimbatore,4-6 years,Consulting,Business Analysis
+SG0138,Business Analyst,CodeCraft,Coimbatore,4-6 years,Consulting,Excel
+SG0138,Business Analyst,CodeCraft,Coimbatore,4-6 years,Consulting,Communication
+SG0139,Cybersecurity Analyst,DataSpring,Delhi,4-6 years,Consulting,Vulnerability Assessment
+SG0139,Cybersecurity Analyst,DataSpring,Delhi,4-6 years,Consulting,Security
+SG0139,Cybersecurity Analyst,DataSpring,Delhi,4-6 years,Consulting,Networking
+SG0139,Cybersecurity Analyst,DataSpring,Delhi,4-6 years,Consulting,Linux
+SG0140,Java Developer,BrightPath Solutions,Delhi,4-6 years,E-commerce,Microservices
+SG0140,Java Developer,BrightPath Solutions,Delhi,4-6 years,E-commerce,OOP
+SG0140,Java Developer,BrightPath Solutions,Delhi,4-6 years,E-commerce,Java
+SG0140,Java Developer,BrightPath Solutions,Delhi,4-6 years,E-commerce,Spring Boot
+SG0140,Java Developer,BrightPath Solutions,Delhi,4-6 years,E-commerce,SQL
+SG0141,Frontend Developer,Vertex Systems,Mumbai,2-4 years,FinTech,JavaScript
+SG0141,Frontend Developer,Vertex Systems,Mumbai,2-4 years,FinTech,Git
+SG0141,Frontend Developer,Vertex Systems,Mumbai,2-4 years,FinTech,REST API
+SG0141,Frontend Developer,Vertex Systems,Mumbai,2-4 years,FinTech,Responsive Design
+SG0141,Frontend Developer,Vertex Systems,Mumbai,2-4 years,FinTech,React
+SG0141,Frontend Developer,Vertex Systems,Mumbai,2-4 years,FinTech,CSS
+SG0142,Data Scientist,Apex Infotech,Kochi,0-2 years,FinTech,Machine Learning
+SG0142,Data Scientist,Apex Infotech,Kochi,0-2 years,FinTech,Pandas
+SG0142,Data Scientist,Apex Infotech,Kochi,0-2 years,FinTech,TensorFlow
+SG0142,Data Scientist,Apex Infotech,Kochi,0-2 years,FinTech,NumPy
+SG0142,Data Scientist,Apex Infotech,Kochi,0-2 years,FinTech,Python
+SG0143,Python Developer,Vertex Systems,Mumbai,2-4 years,FinTech,Flask
+SG0143,Python Developer,Vertex Systems,Mumbai,2-4 years,FinTech,REST API
+SG0143,Python Developer,Vertex Systems,Mumbai,2-4 years,FinTech,OOP
+SG0143,Python Developer,Vertex Systems,Mumbai,2-4 years,FinTech,SQL
+SG0144,Python Developer,Vertex Systems,Chennai,Fresher,Consulting,Python
+SG0144,Python Developer,Vertex Systems,Chennai,Fresher,Consulting,SQL
+SG0144,Python Developer,Vertex Systems,Chennai,Fresher,Consulting,Git
+SG0144,Python Developer,Vertex Systems,Chennai,Fresher,Consulting,Django
+SG0145,Full Stack Developer,InnoBridge,Mumbai,Fresher,IT Services,CSS
+SG0145,Full Stack Developer,InnoBridge,Mumbai,Fresher,IT Services,React
+SG0145,Full Stack Developer,InnoBridge,Mumbai,Fresher,IT Services,SQL
+SG0145,Full Stack Developer,InnoBridge,Mumbai,Fresher,IT Services,Node.js
+SG0145,Full Stack Developer,InnoBridge,Mumbai,Fresher,IT Services,JavaScript
+SG0145,Full Stack Developer,InnoBridge,Mumbai,Fresher,IT Services,HTML
+SG0146,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,Linux
+SG0146,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,SIEM
+SG0146,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,SQL
+SG0146,Cybersecurity Analyst,PixelWorks,Coimbatore,0-2 years,FinTech,Networking
+SG0147,Data Analyst,DataSpring,Mumbai,Fresher,FinTech,Excel
+SG0147,Data Analyst,DataSpring,Mumbai,Fresher,FinTech,Power BI
+SG0147,Data Analyst,DataSpring,Mumbai,Fresher,FinTech,Tableau
+SG0147,Data Analyst,DataSpring,Mumbai,Fresher,FinTech,Statistics
+SG0147,Data Analyst,DataSpring,Mumbai,Fresher,FinTech,Python
+SG0148,Python Developer,CodeCraft,Kochi,4-6 years,FinTech,SQL
+SG0148,Python Developer,CodeCraft,Kochi,4-6 years,FinTech,Flask
+SG0148,Python Developer,CodeCraft,Kochi,4-6 years,FinTech,OOP
+SG0148,Python Developer,CodeCraft,Kochi,4-6 years,FinTech,Django
+SG0149,Business Analyst,TechOrbit,Pune,4-6 years,FinTech,Business Analysis
+SG0149,Business Analyst,TechOrbit,Pune,4-6 years,FinTech,Power BI
+SG0149,Business Analyst,TechOrbit,Pune,4-6 years,FinTech,Excel
+SG0149,Business Analyst,TechOrbit,Pune,4-6 years,FinTech,SQL
+SG0150,Data Scientist,CloudNova,Hyderabad,6+ years,Consulting,Machine Learning
+SG0150,Data Scientist,CloudNova,Hyderabad,6+ years,Consulting,NumPy
+SG0150,Data Scientist,CloudNova,Hyderabad,6+ years,Consulting,SQL
+SG0150,Data Scientist,CloudNova,Hyderabad,6+ years,Consulting,Python
+SG0150,Data Scientist,CloudNova,Hyderabad,6+ years,Consulting,TensorFlow
+SG0150,Data Scientist,CloudNova,Hyderabad,6+ years,Consulting,Statistics
+SG0151,Data Scientist,DataSpring,Delhi,Fresher,Healthcare Technology,Pandas
+SG0151,Data Scientist,DataSpring,Delhi,Fresher,Healthcare Technology,SQL
+SG0151,Data Scientist,DataSpring,Delhi,Fresher,Healthcare Technology,NumPy
+SG0151,Data Scientist,DataSpring,Delhi,Fresher,Healthcare Technology,TensorFlow
+SG0151,Data Scientist,DataSpring,Delhi,Fresher,Healthcare Technology,Statistics
+SG0152,Cloud Engineer,Skyline Tech,Bengaluru,0-2 years,E-commerce,Python
+SG0152,Cloud Engineer,Skyline Tech,Bengaluru,0-2 years,E-commerce,AWS
+SG0152,Cloud Engineer,Skyline Tech,Bengaluru,0-2 years,E-commerce,Kubernetes
+SG0152,Cloud Engineer,Skyline Tech,Bengaluru,0-2 years,E-commerce,Docker
+SG0152,Cloud Engineer,Skyline Tech,Bengaluru,0-2 years,E-commerce,Linux
+SG0152,Cloud Engineer,Skyline Tech,Bengaluru,0-2 years,E-commerce,Azure
+SG0153,Java Developer,DataSpring,Hyderabad,6+ years,E-commerce,REST API
+SG0153,Java Developer,DataSpring,Hyderabad,6+ years,E-commerce,Java
+SG0153,Java Developer,DataSpring,Hyderabad,6+ years,E-commerce,Spring Boot
+SG0153,Java Developer,DataSpring,Hyderabad,6+ years,E-commerce,Microservices
+SG0153,Java Developer,DataSpring,Hyderabad,6+ years,E-commerce,OOP
+SG0153,Java Developer,DataSpring,Hyderabad,6+ years,E-commerce,Git
+SG0154,Data Analyst,BluePeak Technologies,Chennai,6+ years,IT Services,Python
+SG0154,Data Analyst,BluePeak Technologies,Chennai,6+ years,IT Services,Power BI
+SG0154,Data Analyst,BluePeak Technologies,Chennai,6+ years,IT Services,Excel
+SG0154,Data Analyst,BluePeak Technologies,Chennai,6+ years,IT Services,Communication
+SG0154,Data Analyst,BluePeak Technologies,Chennai,6+ years,IT Services,Tableau
+SG0154,Data Analyst,BluePeak Technologies,Chennai,6+ years,IT Services,Statistics
+SG0155,Cloud Engineer,Northstar Labs,Kochi,Fresher,Healthcare Technology,AWS
+SG0155,Cloud Engineer,Northstar Labs,Kochi,Fresher,Healthcare Technology,Linux
+SG0155,Cloud Engineer,Northstar Labs,Kochi,Fresher,Healthcare Technology,Docker
+SG0155,Cloud Engineer,Northstar Labs,Kochi,Fresher,Healthcare Technology,Azure
+SG0155,Cloud Engineer,Northstar Labs,Kochi,Fresher,Healthcare Technology,Python
+SG0156,Frontend Developer,NexaSoft,Pune,4-6 years,IT Services,CSS
+SG0156,Frontend Developer,NexaSoft,Pune,4-6 years,IT Services,Responsive Design
+SG0156,Frontend Developer,NexaSoft,Pune,4-6 years,IT Services,JavaScript
+SG0156,Frontend Developer,NexaSoft,Pune,4-6 years,IT Services,HTML
+SG0156,Frontend Developer,NexaSoft,Pune,4-6 years,IT Services,React
+SG0156,Frontend Developer,NexaSoft,Pune,4-6 years,IT Services,REST API
+SG0157,Data Scientist,Vertex Systems,Bengaluru,4-6 years,Healthcare Technology,Statistics
+SG0157,Data Scientist,Vertex Systems,Bengaluru,4-6 years,Healthcare Technology,SQL
+SG0157,Data Scientist,Vertex Systems,Bengaluru,4-6 years,Healthcare Technology,NumPy
+SG0157,Data Scientist,Vertex Systems,Bengaluru,4-6 years,Healthcare Technology,TensorFlow
+SG0157,Data Scientist,Vertex Systems,Bengaluru,4-6 years,Healthcare Technology,Pandas
+SG0157,Data Scientist,Vertex Systems,Bengaluru,4-6 years,Healthcare Technology,Python
+SG0158,Cybersecurity Analyst,DataSpring,Pune,Fresher,IT Services,Networking
+SG0158,Cybersecurity Analyst,DataSpring,Pune,Fresher,IT Services,SIEM
+SG0158,Cybersecurity Analyst,DataSpring,Pune,Fresher,IT Services,Vulnerability Assessment
+SG0158,Cybersecurity Analyst,DataSpring,Pune,Fresher,IT Services,SQL
+SG0158,Cybersecurity Analyst,DataSpring,Pune,Fresher,IT Services,Security
+SG0158,Cybersecurity Analyst,DataSpring,Pune,Fresher,IT Services,Python
+SG0159,Python Developer,Apex Infotech,Pune,6+ years,IT Services,Git
+SG0159,Python Developer,Apex Infotech,Pune,6+ years,IT Services,Flask
+SG0159,Python Developer,Apex Infotech,Pune,6+ years,IT Services,OOP
+SG0159,Python Developer,Apex Infotech,Pune,6+ years,IT Services,SQL
+SG0159,Python Developer,Apex Infotech,Pune,6+ years,IT Services,Python
+SG0159,Python Developer,Apex Infotech,Pune,6+ years,IT Services,Django
+SG0160,Cloud Engineer,Apex Infotech,Kochi,6+ years,Consulting,Networking
+SG0160,Cloud Engineer,Apex Infotech,Kochi,6+ years,Consulting,Docker
+SG0160,Cloud Engineer,Apex Infotech,Kochi,6+ years,Consulting,Kubernetes
+SG0160,Cloud Engineer,Apex Infotech,Kochi,6+ years,Consulting,Python
+SG0160,Cloud Engineer,Apex Infotech,Kochi,6+ years,Consulting,AWS
+SG0160,Cloud Engineer,Apex Infotech,Kochi,6+ years,Consulting,Azure
+SG0161,Frontend Developer,Skyline Tech,Chennai,4-6 years,E-commerce,React
+SG0161,Frontend Developer,Skyline Tech,Chennai,4-6 years,E-commerce,CSS
+SG0161,Frontend Developer,Skyline Tech,Chennai,4-6 years,E-commerce,Responsive Design
+SG0161,Frontend Developer,Skyline Tech,Chennai,4-6 years,E-commerce,JavaScript
+SG0161,Frontend Developer,Skyline Tech,Chennai,4-6 years,E-commerce,REST API
+SG0161,Frontend Developer,Skyline Tech,Chennai,4-6 years,E-commerce,HTML
+SG0162,Cloud Engineer,Northstar Labs,Pune,0-2 years,Consulting,Networking
+SG0162,Cloud Engineer,Northstar Labs,Pune,0-2 years,Consulting,AWS
+SG0162,Cloud Engineer,Northstar Labs,Pune,0-2 years,Consulting,Docker
+SG0162,Cloud Engineer,Northstar Labs,Pune,0-2 years,Consulting,Linux
+SG0162,Cloud Engineer,Northstar Labs,Pune,0-2 years,Consulting,Python
+SG0163,Cybersecurity Analyst,CloudNova,Chennai,6+ years,Consulting,Security
+SG0163,Cybersecurity Analyst,CloudNova,Chennai,6+ years,Consulting,SQL
+SG0163,Cybersecurity Analyst,CloudNova,Chennai,6+ years,Consulting,Vulnerability Assessment
+SG0163,Cybersecurity Analyst,CloudNova,Chennai,6+ years,Consulting,Linux
+SG0163,Cybersecurity Analyst,CloudNova,Chennai,6+ years,Consulting,SIEM
+SG0163,Cybersecurity Analyst,CloudNova,Chennai,6+ years,Consulting,Networking
+SG0164,Business Analyst,BrightPath Solutions,Delhi,4-6 years,E-commerce,Excel
+SG0164,Business Analyst,BrightPath Solutions,Delhi,4-6 years,E-commerce,Business Analysis
+SG0164,Business Analyst,BrightPath Solutions,Delhi,4-6 years,E-commerce,JIRA
+SG0164,Business Analyst,BrightPath Solutions,Delhi,4-6 years,E-commerce,Power BI
+SG0164,Business Analyst,BrightPath Solutions,Delhi,4-6 years,E-commerce,Communication
+SG0164,Business Analyst,BrightPath Solutions,Delhi,4-6 years,E-commerce,Agile
+SG0165,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,REST API
+SG0165,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,JavaScript
+SG0165,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,CSS
+SG0165,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,SQL
+SG0165,Full Stack Developer,Aster Digital,Pune,4-6 years,FinTech,Node.js
+SG0166,Cloud Engineer,QuantumEdge,Pune,6+ years,Consulting,Azure
+SG0166,Cloud Engineer,QuantumEdge,Pune,6+ years,Consulting,Linux
+SG0166,Cloud Engineer,QuantumEdge,Pune,6+ years,Consulting,Python
+SG0166,Cloud Engineer,QuantumEdge,Pune,6+ years,Consulting,Docker
+SG0167,ML Engineer,NexaSoft,Coimbatore,2-4 years,Consulting,SQL
+SG0167,ML Engineer,NexaSoft,Coimbatore,2-4 years,Consulting,Deep Learning
+SG0167,ML Engineer,NexaSoft,Coimbatore,2-4 years,Consulting,TensorFlow
+SG0167,ML Engineer,NexaSoft,Coimbatore,2-4 years,Consulting,Docker
+SG0167,ML Engineer,NexaSoft,Coimbatore,2-4 years,Consulting,Python
+SG0167,ML Engineer,NexaSoft,Coimbatore,2-4 years,Consulting,Machine Learning
+SG0168,Data Analyst,Northstar Labs,Hyderabad,6+ years,Healthcare Technology,Python
+SG0168,Data Analyst,Northstar Labs,Hyderabad,6+ years,Healthcare Technology,Communication
+SG0168,Data Analyst,Northstar Labs,Hyderabad,6+ years,Healthcare Technology,Power BI
+SG0168,Data Analyst,Northstar Labs,Hyderabad,6+ years,Healthcare Technology,SQL
+SG0168,Data Analyst,Northstar Labs,Hyderabad,6+ years,Healthcare Technology,Excel
+SG0168,Data Analyst,Northstar Labs,Hyderabad,6+ years,Healthcare Technology,Statistics
+SG0169,ML Engineer,Aster Digital,Mumbai,Fresher,IT Services,TensorFlow
+SG0169,ML Engineer,Aster Digital,Mumbai,Fresher,IT Services,SQL
+SG0169,ML Engineer,Aster Digital,Mumbai,Fresher,IT Services,Deep Learning
+SG0169,ML Engineer,Aster Digital,Mumbai,Fresher,IT Services,Python
+SG0169,ML Engineer,Aster Digital,Mumbai,Fresher,IT Services,Docker
+SG0169,ML Engineer,Aster Digital,Mumbai,Fresher,IT Services,Machine Learning
+SG0170,Cloud Engineer,CodeCraft,Mumbai,4-6 years,Healthcare Technology,AWS
+SG0170,Cloud Engineer,CodeCraft,Mumbai,4-6 years,Healthcare Technology,Kubernetes
+SG0170,Cloud Engineer,CodeCraft,Mumbai,4-6 years,Healthcare Technology,Azure
+SG0170,Cloud Engineer,CodeCraft,Mumbai,4-6 years,Healthcare Technology,Networking
+SG0171,Business Analyst,QuantumEdge,Chennai,2-4 years,Healthcare Technology,Agile
+SG0171,Business Analyst,QuantumEdge,Chennai,2-4 years,Healthcare Technology,Excel
+SG0171,Business Analyst,QuantumEdge,Chennai,2-4 years,Healthcare Technology,Power BI
+SG0171,Business Analyst,QuantumEdge,Chennai,2-4 years,Healthcare Technology,SQL
+SG0172,Cloud Engineer,QuantumEdge,Bengaluru,4-6 years,Product Technology,AWS
+SG0172,Cloud Engineer,QuantumEdge,Bengaluru,4-6 years,Product Technology,Docker
+SG0172,Cloud Engineer,QuantumEdge,Bengaluru,4-6 years,Product Technology,Networking
+SG0172,Cloud Engineer,QuantumEdge,Bengaluru,4-6 years,Product Technology,Linux
+SG0173,Java Developer,Skyline Tech,Delhi,6+ years,E-commerce,OOP
+SG0173,Java Developer,Skyline Tech,Delhi,6+ years,E-commerce,SQL
+SG0173,Java Developer,Skyline Tech,Delhi,6+ years,E-commerce,Git
+SG0173,Java Developer,Skyline Tech,Delhi,6+ years,E-commerce,Java
+SG0174,Python Developer,BrightPath Solutions,Delhi,4-6 years,Product Technology,Django
+SG0174,Python Developer,BrightPath Solutions,Delhi,4-6 years,Product Technology,Git
+SG0174,Python Developer,BrightPath Solutions,Delhi,4-6 years,Product Technology,REST API
+SG0174,Python Developer,BrightPath Solutions,Delhi,4-6 years,Product Technology,Flask
+SG0174,Python Developer,BrightPath Solutions,Delhi,4-6 years,Product Technology,OOP
+SG0174,Python Developer,BrightPath Solutions,Delhi,4-6 years,Product Technology,Python
+SG0175,Business Analyst,InnoBridge,Kochi,2-4 years,E-commerce,Business Analysis
+SG0175,Business Analyst,InnoBridge,Kochi,2-4 years,E-commerce,Power BI
+SG0175,Business Analyst,InnoBridge,Kochi,2-4 years,E-commerce,SQL
+SG0175,Business Analyst,InnoBridge,Kochi,2-4 years,E-commerce,Agile
+SG0175,Business Analyst,InnoBridge,Kochi,2-4 years,E-commerce,Excel
+SG0175,Business Analyst,InnoBridge,Kochi,2-4 years,E-commerce,JIRA
+SG0176,Frontend Developer,TechOrbit,Hyderabad,Fresher,FinTech,Responsive Design
+SG0176,Frontend Developer,TechOrbit,Hyderabad,Fresher,FinTech,HTML
+SG0176,Frontend Developer,TechOrbit,Hyderabad,Fresher,FinTech,REST API
+SG0176,Frontend Developer,TechOrbit,Hyderabad,Fresher,FinTech,JavaScript
+SG0177,Business Analyst,TechOrbit,Coimbatore,Fresher,Healthcare Technology,JIRA
+SG0177,Business Analyst,TechOrbit,Coimbatore,Fresher,Healthcare Technology,Power BI
+SG0177,Business Analyst,TechOrbit,Coimbatore,Fresher,Healthcare Technology,SQL
+SG0177,Business Analyst,TechOrbit,Coimbatore,Fresher,Healthcare Technology,Excel
+SG0177,Business Analyst,TechOrbit,Coimbatore,Fresher,Healthcare Technology,Communication
+SG0178,Business Analyst,PixelWorks,Bengaluru,Fresher,Product Technology,Communication
+SG0178,Business Analyst,PixelWorks,Bengaluru,Fresher,Product Technology,Power BI
+SG0178,Business Analyst,PixelWorks,Bengaluru,Fresher,Product Technology,Business Analysis
+SG0178,Business Analyst,PixelWorks,Bengaluru,Fresher,Product Technology,SQL
+SG0178,Business Analyst,PixelWorks,Bengaluru,Fresher,Product Technology,Excel
+SG0178,Business Analyst,PixelWorks,Bengaluru,Fresher,Product Technology,Agile
+SG0179,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,6+ years,FinTech,Python
+SG0179,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,6+ years,FinTech,SQL
+SG0179,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,6+ years,FinTech,Security
+SG0179,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,6+ years,FinTech,SIEM
+SG0180,Full Stack Developer,CloudNova,Chennai,Fresher,E-commerce,SQL
+SG0180,Full Stack Developer,CloudNova,Chennai,Fresher,E-commerce,React
+SG0180,Full Stack Developer,CloudNova,Chennai,Fresher,E-commerce,Node.js
+SG0180,Full Stack Developer,CloudNova,Chennai,Fresher,E-commerce,CSS
+SG0180,Full Stack Developer,CloudNova,Chennai,Fresher,E-commerce,REST API
+SG0180,Full Stack Developer,CloudNova,Chennai,Fresher,E-commerce,HTML
+SG0181,Frontend Developer,InnoBridge,Hyderabad,2-4 years,FinTech,Git
+SG0181,Frontend Developer,InnoBridge,Hyderabad,2-4 years,FinTech,CSS
+SG0181,Frontend Developer,InnoBridge,Hyderabad,2-4 years,FinTech,JavaScript
+SG0181,Frontend Developer,InnoBridge,Hyderabad,2-4 years,FinTech,REST API
+SG0181,Frontend Developer,InnoBridge,Hyderabad,2-4 years,FinTech,React
+SG0181,Frontend Developer,InnoBridge,Hyderabad,2-4 years,FinTech,HTML
+SG0182,Full Stack Developer,CodeCraft,Hyderabad,6+ years,IT Services,REST API
+SG0182,Full Stack Developer,CodeCraft,Hyderabad,6+ years,IT Services,React
+SG0182,Full Stack Developer,CodeCraft,Hyderabad,6+ years,IT Services,JavaScript
+SG0182,Full Stack Developer,CodeCraft,Hyderabad,6+ years,IT Services,HTML
+SG0182,Full Stack Developer,CodeCraft,Hyderabad,6+ years,IT Services,Node.js
+SG0183,Full Stack Developer,CloudNova,Hyderabad,0-2 years,Healthcare Technology,HTML
+SG0183,Full Stack Developer,CloudNova,Hyderabad,0-2 years,Healthcare Technology,React
+SG0183,Full Stack Developer,CloudNova,Hyderabad,0-2 years,Healthcare Technology,SQL
+SG0183,Full Stack Developer,CloudNova,Hyderabad,0-2 years,Healthcare Technology,CSS
+SG0183,Full Stack Developer,CloudNova,Hyderabad,0-2 years,Healthcare Technology,JavaScript
+SG0183,Full Stack Developer,CloudNova,Hyderabad,0-2 years,Healthcare Technology,Node.js
+SG0184,Business Analyst,CodeCraft,Bengaluru,4-6 years,Consulting,Communication
+SG0184,Business Analyst,CodeCraft,Bengaluru,4-6 years,Consulting,JIRA
+SG0184,Business Analyst,CodeCraft,Bengaluru,4-6 years,Consulting,Business Analysis
+SG0184,Business Analyst,CodeCraft,Bengaluru,4-6 years,Consulting,SQL
+SG0184,Business Analyst,CodeCraft,Bengaluru,4-6 years,Consulting,Excel
+SG0185,ML Engineer,BluePeak Technologies,Mumbai,0-2 years,E-commerce,SQL
+SG0185,ML Engineer,BluePeak Technologies,Mumbai,0-2 years,E-commerce,Deep Learning
+SG0185,ML Engineer,BluePeak Technologies,Mumbai,0-2 years,E-commerce,TensorFlow
+SG0185,ML Engineer,BluePeak Technologies,Mumbai,0-2 years,E-commerce,Scikit-learn
+SG0185,ML Engineer,BluePeak Technologies,Mumbai,0-2 years,E-commerce,Machine Learning
+SG0185,ML Engineer,BluePeak Technologies,Mumbai,0-2 years,E-commerce,Python
+SG0186,Cloud Engineer,DataSpring,Bengaluru,6+ years,IT Services,Docker
+SG0186,Cloud Engineer,DataSpring,Bengaluru,6+ years,IT Services,Python
+SG0186,Cloud Engineer,DataSpring,Bengaluru,6+ years,IT Services,Kubernetes
+SG0186,Cloud Engineer,DataSpring,Bengaluru,6+ years,IT Services,Azure
+SG0186,Cloud Engineer,DataSpring,Bengaluru,6+ years,IT Services,Networking
+SG0187,Python Developer,DataSpring,Coimbatore,2-4 years,IT Services,Git
+SG0187,Python Developer,DataSpring,Coimbatore,2-4 years,IT Services,REST API
+SG0187,Python Developer,DataSpring,Coimbatore,2-4 years,IT Services,Flask
+SG0187,Python Developer,DataSpring,Coimbatore,2-4 years,IT Services,SQL
+SG0188,Business Analyst,BrightPath Solutions,Kochi,Fresher,Healthcare Technology,JIRA
+SG0188,Business Analyst,BrightPath Solutions,Kochi,Fresher,Healthcare Technology,Excel
+SG0188,Business Analyst,BrightPath Solutions,Kochi,Fresher,Healthcare Technology,Agile
+SG0188,Business Analyst,BrightPath Solutions,Kochi,Fresher,Healthcare Technology,Communication
+SG0188,Business Analyst,BrightPath Solutions,Kochi,Fresher,Healthcare Technology,Power BI
+SG0188,Business Analyst,BrightPath Solutions,Kochi,Fresher,Healthcare Technology,SQL
+SG0189,Python Developer,TechOrbit,Kochi,0-2 years,Product Technology,SQL
+SG0189,Python Developer,TechOrbit,Kochi,0-2 years,Product Technology,Git
+SG0189,Python Developer,TechOrbit,Kochi,0-2 years,Product Technology,Django
+SG0189,Python Developer,TechOrbit,Kochi,0-2 years,Product Technology,REST API
+SG0190,Data Scientist,Apex Infotech,Coimbatore,Fresher,FinTech,SQL
+SG0190,Data Scientist,Apex Infotech,Coimbatore,Fresher,FinTech,Machine Learning
+SG0190,Data Scientist,Apex Infotech,Coimbatore,Fresher,FinTech,NumPy
+SG0190,Data Scientist,Apex Infotech,Coimbatore,Fresher,FinTech,TensorFlow
+SG0190,Data Scientist,Apex Infotech,Coimbatore,Fresher,FinTech,Statistics
+SG0190,Data Scientist,Apex Infotech,Coimbatore,Fresher,FinTech,Python
+SG0191,Cybersecurity Analyst,Skyline Tech,Bengaluru,4-6 years,IT Services,Python
+SG0191,Cybersecurity Analyst,Skyline Tech,Bengaluru,4-6 years,IT Services,SIEM
+SG0191,Cybersecurity Analyst,Skyline Tech,Bengaluru,4-6 years,IT Services,Vulnerability Assessment
+SG0191,Cybersecurity Analyst,Skyline Tech,Bengaluru,4-6 years,IT Services,Linux
+SG0191,Cybersecurity Analyst,Skyline Tech,Bengaluru,4-6 years,IT Services,SQL
+SG0192,Java Developer,TechOrbit,Kochi,2-4 years,E-commerce,Git
+SG0192,Java Developer,TechOrbit,Kochi,2-4 years,E-commerce,REST API
+SG0192,Java Developer,TechOrbit,Kochi,2-4 years,E-commerce,OOP
+SG0192,Java Developer,TechOrbit,Kochi,2-4 years,E-commerce,Spring Boot
+SG0193,Python Developer,Aster Digital,Coimbatore,6+ years,Healthcare Technology,Flask
+SG0193,Python Developer,Aster Digital,Coimbatore,6+ years,Healthcare Technology,REST API
+SG0193,Python Developer,Aster Digital,Coimbatore,6+ years,Healthcare Technology,Git
+SG0193,Python Developer,Aster Digital,Coimbatore,6+ years,Healthcare Technology,Python
+SG0194,Cloud Engineer,CodeCraft,Chennai,6+ years,FinTech,Docker
+SG0194,Cloud Engineer,CodeCraft,Chennai,6+ years,FinTech,Networking
+SG0194,Cloud Engineer,CodeCraft,Chennai,6+ years,FinTech,Python
+SG0194,Cloud Engineer,CodeCraft,Chennai,6+ years,FinTech,Kubernetes
+SG0194,Cloud Engineer,CodeCraft,Chennai,6+ years,FinTech,AWS
+SG0195,Data Analyst,CloudNova,Delhi,2-4 years,IT Services,Tableau
+SG0195,Data Analyst,CloudNova,Delhi,2-4 years,IT Services,Statistics
+SG0195,Data Analyst,CloudNova,Delhi,2-4 years,IT Services,Power BI
+SG0195,Data Analyst,CloudNova,Delhi,2-4 years,IT Services,Python
+SG0195,Data Analyst,CloudNova,Delhi,2-4 years,IT Services,Excel
+SG0196,Full Stack Developer,InnoBridge,Bengaluru,6+ years,Product Technology,REST API
+SG0196,Full Stack Developer,InnoBridge,Bengaluru,6+ years,Product Technology,SQL
+SG0196,Full Stack Developer,InnoBridge,Bengaluru,6+ years,Product Technology,CSS
+SG0196,Full Stack Developer,InnoBridge,Bengaluru,6+ years,Product Technology,JavaScript
+SG0196,Full Stack Developer,InnoBridge,Bengaluru,6+ years,Product Technology,HTML
+SG0196,Full Stack Developer,InnoBridge,Bengaluru,6+ years,Product Technology,Node.js
+SG0197,Java Developer,CodeCraft,Delhi,6+ years,E-commerce,OOP
+SG0197,Java Developer,CodeCraft,Delhi,6+ years,E-commerce,REST API
+SG0197,Java Developer,CodeCraft,Delhi,6+ years,E-commerce,Spring Boot
+SG0197,Java Developer,CodeCraft,Delhi,6+ years,E-commerce,Git
+SG0197,Java Developer,CodeCraft,Delhi,6+ years,E-commerce,Java
+SG0197,Java Developer,CodeCraft,Delhi,6+ years,E-commerce,SQL
+SG0198,Python Developer,QuantumEdge,Hyderabad,2-4 years,Product Technology,Flask
+SG0198,Python Developer,QuantumEdge,Hyderabad,2-4 years,Product Technology,Git
+SG0198,Python Developer,QuantumEdge,Hyderabad,2-4 years,Product Technology,Python
+SG0198,Python Developer,QuantumEdge,Hyderabad,2-4 years,Product Technology,Django
+SG0198,Python Developer,QuantumEdge,Hyderabad,2-4 years,Product Technology,REST API
+SG0198,Python Developer,QuantumEdge,Hyderabad,2-4 years,Product Technology,SQL
+SG0199,Python Developer,DataSpring,Bengaluru,2-4 years,IT Services,REST API
+SG0199,Python Developer,DataSpring,Bengaluru,2-4 years,IT Services,OOP
+SG0199,Python Developer,DataSpring,Bengaluru,2-4 years,IT Services,Django
+SG0199,Python Developer,DataSpring,Bengaluru,2-4 years,IT Services,Flask
+SG0199,Python Developer,DataSpring,Bengaluru,2-4 years,IT Services,SQL
+SG0199,Python Developer,DataSpring,Bengaluru,2-4 years,IT Services,Git
+SG0200,Frontend Developer,Northstar Labs,Coimbatore,6+ years,FinTech,React
+SG0200,Frontend Developer,Northstar Labs,Coimbatore,6+ years,FinTech,REST API
+SG0200,Frontend Developer,Northstar Labs,Coimbatore,6+ years,FinTech,JavaScript
+SG0200,Frontend Developer,Northstar Labs,Coimbatore,6+ years,FinTech,HTML
+SG0200,Frontend Developer,Northstar Labs,Coimbatore,6+ years,FinTech,Git
+SG0201,Business Analyst,BrightPath Solutions,Hyderabad,6+ years,FinTech,Business Analysis
+SG0201,Business Analyst,BrightPath Solutions,Hyderabad,6+ years,FinTech,Power BI
+SG0201,Business Analyst,BrightPath Solutions,Hyderabad,6+ years,FinTech,Agile
+SG0201,Business Analyst,BrightPath Solutions,Hyderabad,6+ years,FinTech,Communication
+SG0202,Data Analyst,TechOrbit,Pune,Fresher,Consulting,Python
+SG0202,Data Analyst,TechOrbit,Pune,Fresher,Consulting,Communication
+SG0202,Data Analyst,TechOrbit,Pune,Fresher,Consulting,SQL
+SG0202,Data Analyst,TechOrbit,Pune,Fresher,Consulting,Power BI
+SG0202,Data Analyst,TechOrbit,Pune,Fresher,Consulting,Tableau
+SG0203,Data Scientist,Apex Infotech,Hyderabad,0-2 years,FinTech,NumPy
+SG0203,Data Scientist,Apex Infotech,Hyderabad,0-2 years,FinTech,Machine Learning
+SG0203,Data Scientist,Apex Infotech,Hyderabad,0-2 years,FinTech,TensorFlow
+SG0203,Data Scientist,Apex Infotech,Hyderabad,0-2 years,FinTech,Python
+SG0204,Java Developer,Vertex Systems,Coimbatore,4-6 years,FinTech,Spring Boot
+SG0204,Java Developer,Vertex Systems,Coimbatore,4-6 years,FinTech,REST API
+SG0204,Java Developer,Vertex Systems,Coimbatore,4-6 years,FinTech,Java
+SG0204,Java Developer,Vertex Systems,Coimbatore,4-6 years,FinTech,Microservices
+SG0205,Business Analyst,InnoBridge,Mumbai,4-6 years,Product Technology,Business Analysis
+SG0205,Business Analyst,InnoBridge,Mumbai,4-6 years,Product Technology,SQL
+SG0205,Business Analyst,InnoBridge,Mumbai,4-6 years,Product Technology,Agile
+SG0205,Business Analyst,InnoBridge,Mumbai,4-6 years,Product Technology,Communication
+SG0206,Python Developer,CodeCraft,Coimbatore,Fresher,IT Services,Django
+SG0206,Python Developer,CodeCraft,Coimbatore,Fresher,IT Services,REST API
+SG0206,Python Developer,CodeCraft,Coimbatore,Fresher,IT Services,Flask
+SG0206,Python Developer,CodeCraft,Coimbatore,Fresher,IT Services,OOP
+SG0206,Python Developer,CodeCraft,Coimbatore,Fresher,IT Services,Git
+SG0206,Python Developer,CodeCraft,Coimbatore,Fresher,IT Services,Python
+SG0207,Python Developer,Vertex Systems,Mumbai,Fresher,IT Services,Flask
+SG0207,Python Developer,Vertex Systems,Mumbai,Fresher,IT Services,Django
+SG0207,Python Developer,Vertex Systems,Mumbai,Fresher,IT Services,SQL
+SG0207,Python Developer,Vertex Systems,Mumbai,Fresher,IT Services,OOP
+SG0207,Python Developer,Vertex Systems,Mumbai,Fresher,IT Services,REST API
+SG0208,Data Scientist,Vertex Systems,Coimbatore,0-2 years,E-commerce,Statistics
+SG0208,Data Scientist,Vertex Systems,Coimbatore,0-2 years,E-commerce,Machine Learning
+SG0208,Data Scientist,Vertex Systems,Coimbatore,0-2 years,E-commerce,Python
+SG0208,Data Scientist,Vertex Systems,Coimbatore,0-2 years,E-commerce,SQL
+SG0208,Data Scientist,Vertex Systems,Coimbatore,0-2 years,E-commerce,TensorFlow
+SG0208,Data Scientist,Vertex Systems,Coimbatore,0-2 years,E-commerce,NumPy
+SG0209,Data Analyst,CodeCraft,Bengaluru,2-4 years,IT Services,Power BI
+SG0209,Data Analyst,CodeCraft,Bengaluru,2-4 years,IT Services,Excel
+SG0209,Data Analyst,CodeCraft,Bengaluru,2-4 years,IT Services,Tableau
+SG0209,Data Analyst,CodeCraft,Bengaluru,2-4 years,IT Services,SQL
+SG0209,Data Analyst,CodeCraft,Bengaluru,2-4 years,IT Services,Communication
+SG0209,Data Analyst,CodeCraft,Bengaluru,2-4 years,IT Services,Python
+SG0210,Data Analyst,BluePeak Technologies,Mumbai,4-6 years,Product Technology,Communication
+SG0210,Data Analyst,BluePeak Technologies,Mumbai,4-6 years,Product Technology,Power BI
+SG0210,Data Analyst,BluePeak Technologies,Mumbai,4-6 years,Product Technology,Statistics
+SG0210,Data Analyst,BluePeak Technologies,Mumbai,4-6 years,Product Technology,Tableau
+SG0210,Data Analyst,BluePeak Technologies,Mumbai,4-6 years,Product Technology,Python
+SG0210,Data Analyst,BluePeak Technologies,Mumbai,4-6 years,Product Technology,Excel
+SG0211,Cloud Engineer,Aster Digital,Pune,2-4 years,IT Services,Networking
+SG0211,Cloud Engineer,Aster Digital,Pune,2-4 years,IT Services,Python
+SG0211,Cloud Engineer,Aster Digital,Pune,2-4 years,IT Services,AWS
+SG0211,Cloud Engineer,Aster Digital,Pune,2-4 years,IT Services,Linux
+SG0211,Cloud Engineer,Aster Digital,Pune,2-4 years,IT Services,Docker
+SG0211,Cloud Engineer,Aster Digital,Pune,2-4 years,IT Services,Azure
+SG0212,Full Stack Developer,NexaSoft,Coimbatore,6+ years,E-commerce,SQL
+SG0212,Full Stack Developer,NexaSoft,Coimbatore,6+ years,E-commerce,REST API
+SG0212,Full Stack Developer,NexaSoft,Coimbatore,6+ years,E-commerce,CSS
+SG0212,Full Stack Developer,NexaSoft,Coimbatore,6+ years,E-commerce,HTML
+SG0212,Full Stack Developer,NexaSoft,Coimbatore,6+ years,E-commerce,React
+SG0212,Full Stack Developer,NexaSoft,Coimbatore,6+ years,E-commerce,JavaScript
+SG0213,Data Scientist,BrightPath Solutions,Bengaluru,0-2 years,Consulting,NumPy
+SG0213,Data Scientist,BrightPath Solutions,Bengaluru,0-2 years,Consulting,Python
+SG0213,Data Scientist,BrightPath Solutions,Bengaluru,0-2 years,Consulting,TensorFlow
+SG0213,Data Scientist,BrightPath Solutions,Bengaluru,0-2 years,Consulting,Machine Learning
+SG0213,Data Scientist,BrightPath Solutions,Bengaluru,0-2 years,Consulting,SQL
+SG0214,Business Analyst,PixelWorks,Bengaluru,4-6 years,Consulting,JIRA
+SG0214,Business Analyst,PixelWorks,Bengaluru,4-6 years,Consulting,Communication
+SG0214,Business Analyst,PixelWorks,Bengaluru,4-6 years,Consulting,Excel
+SG0214,Business Analyst,PixelWorks,Bengaluru,4-6 years,Consulting,Power BI
+SG0214,Business Analyst,PixelWorks,Bengaluru,4-6 years,Consulting,SQL
+SG0215,Business Analyst,Skyline Tech,Hyderabad,0-2 years,IT Services,Excel
+SG0215,Business Analyst,Skyline Tech,Hyderabad,0-2 years,IT Services,SQL
+SG0215,Business Analyst,Skyline Tech,Hyderabad,0-2 years,IT Services,Business Analysis
+SG0215,Business Analyst,Skyline Tech,Hyderabad,0-2 years,IT Services,Power BI
+SG0216,Cloud Engineer,Vertex Systems,Chennai,4-6 years,Healthcare Technology,Linux
+SG0216,Cloud Engineer,Vertex Systems,Chennai,4-6 years,Healthcare Technology,Python
+SG0216,Cloud Engineer,Vertex Systems,Chennai,4-6 years,Healthcare Technology,AWS
+SG0216,Cloud Engineer,Vertex Systems,Chennai,4-6 years,Healthcare Technology,Networking
+SG0216,Cloud Engineer,Vertex Systems,Chennai,4-6 years,Healthcare Technology,Kubernetes
+SG0216,Cloud Engineer,Vertex Systems,Chennai,4-6 years,Healthcare Technology,Docker
+SG0217,Data Scientist,Vertex Systems,Coimbatore,2-4 years,Product Technology,Machine Learning
+SG0217,Data Scientist,Vertex Systems,Coimbatore,2-4 years,Product Technology,SQL
+SG0217,Data Scientist,Vertex Systems,Coimbatore,2-4 years,Product Technology,TensorFlow
+SG0217,Data Scientist,Vertex Systems,Coimbatore,2-4 years,Product Technology,Pandas
+SG0218,Cloud Engineer,Aster Digital,Kochi,0-2 years,FinTech,Azure
+SG0218,Cloud Engineer,Aster Digital,Kochi,0-2 years,FinTech,Kubernetes
+SG0218,Cloud Engineer,Aster Digital,Kochi,0-2 years,FinTech,Linux
+SG0218,Cloud Engineer,Aster Digital,Kochi,0-2 years,FinTech,AWS
+SG0219,Business Analyst,Skyline Tech,Kochi,0-2 years,Healthcare Technology,SQL
+SG0219,Business Analyst,Skyline Tech,Kochi,0-2 years,Healthcare Technology,Excel
+SG0219,Business Analyst,Skyline Tech,Kochi,0-2 years,Healthcare Technology,Power BI
+SG0219,Business Analyst,Skyline Tech,Kochi,0-2 years,Healthcare Technology,JIRA
+SG0219,Business Analyst,Skyline Tech,Kochi,0-2 years,Healthcare Technology,Business Analysis
+SG0220,Business Analyst,NexaSoft,Pune,6+ years,FinTech,SQL
+SG0220,Business Analyst,NexaSoft,Pune,6+ years,FinTech,Communication
+SG0220,Business Analyst,NexaSoft,Pune,6+ years,FinTech,Agile
+SG0220,Business Analyst,NexaSoft,Pune,6+ years,FinTech,JIRA
+SG0220,Business Analyst,NexaSoft,Pune,6+ years,FinTech,Excel
+SG0221,Frontend Developer,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,CSS
+SG0221,Frontend Developer,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,REST API
+SG0221,Frontend Developer,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,Git
+SG0221,Frontend Developer,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,HTML
+SG0222,Business Analyst,PixelWorks,Mumbai,6+ years,E-commerce,Power BI
+SG0222,Business Analyst,PixelWorks,Mumbai,6+ years,E-commerce,Business Analysis
+SG0222,Business Analyst,PixelWorks,Mumbai,6+ years,E-commerce,JIRA
+SG0222,Business Analyst,PixelWorks,Mumbai,6+ years,E-commerce,SQL
+SG0222,Business Analyst,PixelWorks,Mumbai,6+ years,E-commerce,Agile
+SG0223,Data Analyst,Aster Digital,Mumbai,0-2 years,IT Services,Statistics
+SG0223,Data Analyst,Aster Digital,Mumbai,0-2 years,IT Services,SQL
+SG0223,Data Analyst,Aster Digital,Mumbai,0-2 years,IT Services,Excel
+SG0223,Data Analyst,Aster Digital,Mumbai,0-2 years,IT Services,Power BI
+SG0224,Frontend Developer,Aster Digital,Pune,4-6 years,Healthcare Technology,React
+SG0224,Frontend Developer,Aster Digital,Pune,4-6 years,Healthcare Technology,HTML
+SG0224,Frontend Developer,Aster Digital,Pune,4-6 years,Healthcare Technology,CSS
+SG0224,Frontend Developer,Aster Digital,Pune,4-6 years,Healthcare Technology,Responsive Design
+SG0225,ML Engineer,BluePeak Technologies,Delhi,Fresher,IT Services,Python
+SG0225,ML Engineer,BluePeak Technologies,Delhi,Fresher,IT Services,Deep Learning
+SG0225,ML Engineer,BluePeak Technologies,Delhi,Fresher,IT Services,Machine Learning
+SG0225,ML Engineer,BluePeak Technologies,Delhi,Fresher,IT Services,TensorFlow
+SG0226,Python Developer,Skyline Tech,Hyderabad,6+ years,Product Technology,Python
+SG0226,Python Developer,Skyline Tech,Hyderabad,6+ years,Product Technology,REST API
+SG0226,Python Developer,Skyline Tech,Hyderabad,6+ years,Product Technology,SQL
+SG0226,Python Developer,Skyline Tech,Hyderabad,6+ years,Product Technology,Django
+SG0226,Python Developer,Skyline Tech,Hyderabad,6+ years,Product Technology,Git
+SG0227,Data Analyst,CloudNova,Kochi,6+ years,Consulting,Power BI
+SG0227,Data Analyst,CloudNova,Kochi,6+ years,Consulting,Communication
+SG0227,Data Analyst,CloudNova,Kochi,6+ years,Consulting,Tableau
+SG0227,Data Analyst,CloudNova,Kochi,6+ years,Consulting,Statistics
+SG0227,Data Analyst,CloudNova,Kochi,6+ years,Consulting,Python
+SG0228,Cloud Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Docker
+SG0228,Cloud Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Networking
+SG0228,Cloud Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Linux
+SG0228,Cloud Engineer,PixelWorks,Coimbatore,0-2 years,E-commerce,Python
+SG0229,ML Engineer,Vertex Systems,Hyderabad,4-6 years,Product Technology,Machine Learning
+SG0229,ML Engineer,Vertex Systems,Hyderabad,4-6 years,Product Technology,Python
+SG0229,ML Engineer,Vertex Systems,Hyderabad,4-6 years,Product Technology,Scikit-learn
+SG0229,ML Engineer,Vertex Systems,Hyderabad,4-6 years,Product Technology,SQL
+SG0229,ML Engineer,Vertex Systems,Hyderabad,4-6 years,Product Technology,Deep Learning
+SG0229,ML Engineer,Vertex Systems,Hyderabad,4-6 years,Product Technology,Docker
+SG0230,Data Scientist,Skyline Tech,Hyderabad,6+ years,FinTech,TensorFlow
+SG0230,Data Scientist,Skyline Tech,Hyderabad,6+ years,FinTech,SQL
+SG0230,Data Scientist,Skyline Tech,Hyderabad,6+ years,FinTech,Pandas
+SG0230,Data Scientist,Skyline Tech,Hyderabad,6+ years,FinTech,Statistics
+SG0231,ML Engineer,DataSpring,Chennai,6+ years,E-commerce,Docker
+SG0231,ML Engineer,DataSpring,Chennai,6+ years,E-commerce,Machine Learning
+SG0231,ML Engineer,DataSpring,Chennai,6+ years,E-commerce,Deep Learning
+SG0231,ML Engineer,DataSpring,Chennai,6+ years,E-commerce,SQL
+SG0231,ML Engineer,DataSpring,Chennai,6+ years,E-commerce,TensorFlow
+SG0231,ML Engineer,DataSpring,Chennai,6+ years,E-commerce,Scikit-learn
+SG0232,Java Developer,NexaSoft,Hyderabad,Fresher,E-commerce,Spring Boot
+SG0232,Java Developer,NexaSoft,Hyderabad,Fresher,E-commerce,Microservices
+SG0232,Java Developer,NexaSoft,Hyderabad,Fresher,E-commerce,SQL
+SG0232,Java Developer,NexaSoft,Hyderabad,Fresher,E-commerce,OOP
+SG0232,Java Developer,NexaSoft,Hyderabad,Fresher,E-commerce,REST API
+SG0232,Java Developer,NexaSoft,Hyderabad,Fresher,E-commerce,Java
+SG0233,ML Engineer,NexaSoft,Kochi,Fresher,Consulting,Docker
+SG0233,ML Engineer,NexaSoft,Kochi,Fresher,Consulting,Python
+SG0233,ML Engineer,NexaSoft,Kochi,Fresher,Consulting,Scikit-learn
+SG0233,ML Engineer,NexaSoft,Kochi,Fresher,Consulting,Deep Learning
+SG0233,ML Engineer,NexaSoft,Kochi,Fresher,Consulting,Machine Learning
+SG0234,ML Engineer,NexaSoft,Hyderabad,0-2 years,E-commerce,Deep Learning
+SG0234,ML Engineer,NexaSoft,Hyderabad,0-2 years,E-commerce,Scikit-learn
+SG0234,ML Engineer,NexaSoft,Hyderabad,0-2 years,E-commerce,Machine Learning
+SG0234,ML Engineer,NexaSoft,Hyderabad,0-2 years,E-commerce,Docker
+SG0234,ML Engineer,NexaSoft,Hyderabad,0-2 years,E-commerce,TensorFlow
+SG0234,ML Engineer,NexaSoft,Hyderabad,0-2 years,E-commerce,SQL
+SG0235,Frontend Developer,Northstar Labs,Bengaluru,6+ years,Product Technology,CSS
+SG0235,Frontend Developer,Northstar Labs,Bengaluru,6+ years,Product Technology,Responsive Design
+SG0235,Frontend Developer,Northstar Labs,Bengaluru,6+ years,Product Technology,Git
+SG0235,Frontend Developer,Northstar Labs,Bengaluru,6+ years,Product Technology,HTML
+SG0235,Frontend Developer,Northstar Labs,Bengaluru,6+ years,Product Technology,REST API
+SG0235,Frontend Developer,Northstar Labs,Bengaluru,6+ years,Product Technology,React
+SG0236,Business Analyst,Northstar Labs,Chennai,2-4 years,Consulting,Agile
+SG0236,Business Analyst,Northstar Labs,Chennai,2-4 years,Consulting,SQL
+SG0236,Business Analyst,Northstar Labs,Chennai,2-4 years,Consulting,Power BI
+SG0236,Business Analyst,Northstar Labs,Chennai,2-4 years,Consulting,Communication
+SG0237,Frontend Developer,Apex Infotech,Pune,0-2 years,IT Services,JavaScript
+SG0237,Frontend Developer,Apex Infotech,Pune,0-2 years,IT Services,Git
+SG0237,Frontend Developer,Apex Infotech,Pune,0-2 years,IT Services,React
+SG0237,Frontend Developer,Apex Infotech,Pune,0-2 years,IT Services,HTML
+SG0237,Frontend Developer,Apex Infotech,Pune,0-2 years,IT Services,CSS
+SG0238,Data Scientist,BrightPath Solutions,Bengaluru,Fresher,Healthcare Technology,Machine Learning
+SG0238,Data Scientist,BrightPath Solutions,Bengaluru,Fresher,Healthcare Technology,SQL
+SG0238,Data Scientist,BrightPath Solutions,Bengaluru,Fresher,Healthcare Technology,Statistics
+SG0238,Data Scientist,BrightPath Solutions,Bengaluru,Fresher,Healthcare Technology,NumPy
+SG0239,Data Analyst,TechOrbit,Mumbai,4-6 years,Product Technology,SQL
+SG0239,Data Analyst,TechOrbit,Mumbai,4-6 years,Product Technology,Python
+SG0239,Data Analyst,TechOrbit,Mumbai,4-6 years,Product Technology,Statistics
+SG0239,Data Analyst,TechOrbit,Mumbai,4-6 years,Product Technology,Excel
+SG0239,Data Analyst,TechOrbit,Mumbai,4-6 years,Product Technology,Tableau
+SG0240,Business Analyst,CloudNova,Coimbatore,Fresher,Product Technology,Excel
+SG0240,Business Analyst,CloudNova,Coimbatore,Fresher,Product Technology,SQL
+SG0240,Business Analyst,CloudNova,Coimbatore,Fresher,Product Technology,Power BI
+SG0240,Business Analyst,CloudNova,Coimbatore,Fresher,Product Technology,Agile
+SG0240,Business Analyst,CloudNova,Coimbatore,Fresher,Product Technology,JIRA
+SG0241,Python Developer,CloudNova,Bengaluru,2-4 years,Product Technology,Flask
+SG0241,Python Developer,CloudNova,Bengaluru,2-4 years,Product Technology,REST API
+SG0241,Python Developer,CloudNova,Bengaluru,2-4 years,Product Technology,SQL
+SG0241,Python Developer,CloudNova,Bengaluru,2-4 years,Product Technology,Git
+SG0242,ML Engineer,Aster Digital,Hyderabad,4-6 years,IT Services,TensorFlow
+SG0242,ML Engineer,Aster Digital,Hyderabad,4-6 years,IT Services,Deep Learning
+SG0242,ML Engineer,Aster Digital,Hyderabad,4-6 years,IT Services,Scikit-learn
+SG0242,ML Engineer,Aster Digital,Hyderabad,4-6 years,IT Services,Machine Learning
+SG0242,ML Engineer,Aster Digital,Hyderabad,4-6 years,IT Services,SQL
+SG0243,Business Analyst,Apex Infotech,Coimbatore,2-4 years,Healthcare Technology,Excel
+SG0243,Business Analyst,Apex Infotech,Coimbatore,2-4 years,Healthcare Technology,Communication
+SG0243,Business Analyst,Apex Infotech,Coimbatore,2-4 years,Healthcare Technology,SQL
+SG0243,Business Analyst,Apex Infotech,Coimbatore,2-4 years,Healthcare Technology,Business Analysis
+SG0243,Business Analyst,Apex Infotech,Coimbatore,2-4 years,Healthcare Technology,Power BI
+SG0243,Business Analyst,Apex Infotech,Coimbatore,2-4 years,Healthcare Technology,JIRA
+SG0244,Data Scientist,PixelWorks,Coimbatore,Fresher,Product Technology,Pandas
+SG0244,Data Scientist,PixelWorks,Coimbatore,Fresher,Product Technology,TensorFlow
+SG0244,Data Scientist,PixelWorks,Coimbatore,Fresher,Product Technology,NumPy
+SG0244,Data Scientist,PixelWorks,Coimbatore,Fresher,Product Technology,SQL
+SG0245,Java Developer,TechOrbit,Kochi,0-2 years,FinTech,REST API
+SG0245,Java Developer,TechOrbit,Kochi,0-2 years,FinTech,Spring Boot
+SG0245,Java Developer,TechOrbit,Kochi,0-2 years,FinTech,OOP
+SG0245,Java Developer,TechOrbit,Kochi,0-2 years,FinTech,SQL
+SG0245,Java Developer,TechOrbit,Kochi,0-2 years,FinTech,Git
+SG0245,Java Developer,TechOrbit,Kochi,0-2 years,FinTech,Java
+SG0246,Cloud Engineer,NexaSoft,Bengaluru,4-6 years,IT Services,Kubernetes
+SG0246,Cloud Engineer,NexaSoft,Bengaluru,4-6 years,IT Services,Python
+SG0246,Cloud Engineer,NexaSoft,Bengaluru,4-6 years,IT Services,Networking
+SG0246,Cloud Engineer,NexaSoft,Bengaluru,4-6 years,IT Services,Docker
+SG0246,Cloud Engineer,NexaSoft,Bengaluru,4-6 years,IT Services,AWS
+SG0246,Cloud Engineer,NexaSoft,Bengaluru,4-6 years,IT Services,Azure
+SG0247,Data Scientist,CloudNova,Kochi,6+ years,Consulting,Statistics
+SG0247,Data Scientist,CloudNova,Kochi,6+ years,Consulting,NumPy
+SG0247,Data Scientist,CloudNova,Kochi,6+ years,Consulting,TensorFlow
+SG0247,Data Scientist,CloudNova,Kochi,6+ years,Consulting,Pandas
+SG0247,Data Scientist,CloudNova,Kochi,6+ years,Consulting,Python
+SG0248,Frontend Developer,QuantumEdge,Mumbai,Fresher,Healthcare Technology,CSS
+SG0248,Frontend Developer,QuantumEdge,Mumbai,Fresher,Healthcare Technology,HTML
+SG0248,Frontend Developer,QuantumEdge,Mumbai,Fresher,Healthcare Technology,React
+SG0248,Frontend Developer,QuantumEdge,Mumbai,Fresher,Healthcare Technology,JavaScript
+SG0248,Frontend Developer,QuantumEdge,Mumbai,Fresher,Healthcare Technology,REST API
+SG0248,Frontend Developer,QuantumEdge,Mumbai,Fresher,Healthcare Technology,Responsive Design
+SG0249,Business Analyst,BluePeak Technologies,Pune,0-2 years,Healthcare Technology,JIRA
+SG0249,Business Analyst,BluePeak Technologies,Pune,0-2 years,Healthcare Technology,Power BI
+SG0249,Business Analyst,BluePeak Technologies,Pune,0-2 years,Healthcare Technology,Agile
+SG0249,Business Analyst,BluePeak Technologies,Pune,0-2 years,Healthcare Technology,Business Analysis
+SG0249,Business Analyst,BluePeak Technologies,Pune,0-2 years,Healthcare Technology,Communication
+SG0250,Full Stack Developer,PixelWorks,Chennai,6+ years,Product Technology,REST API
+SG0250,Full Stack Developer,PixelWorks,Chennai,6+ years,Product Technology,CSS
+SG0250,Full Stack Developer,PixelWorks,Chennai,6+ years,Product Technology,HTML
+SG0250,Full Stack Developer,PixelWorks,Chennai,6+ years,Product Technology,JavaScript
+SG0250,Full Stack Developer,PixelWorks,Chennai,6+ years,Product Technology,React
+SG0250,Full Stack Developer,PixelWorks,Chennai,6+ years,Product Technology,SQL
+SG0251,Data Analyst,TechOrbit,Bengaluru,0-2 years,FinTech,Statistics
+SG0251,Data Analyst,TechOrbit,Bengaluru,0-2 years,FinTech,SQL
+SG0251,Data Analyst,TechOrbit,Bengaluru,0-2 years,FinTech,Excel
+SG0251,Data Analyst,TechOrbit,Bengaluru,0-2 years,FinTech,Tableau
+SG0251,Data Analyst,TechOrbit,Bengaluru,0-2 years,FinTech,Communication
+SG0252,Full Stack Developer,Northstar Labs,Bengaluru,6+ years,IT Services,Node.js
+SG0252,Full Stack Developer,Northstar Labs,Bengaluru,6+ years,IT Services,REST API
+SG0252,Full Stack Developer,Northstar Labs,Bengaluru,6+ years,IT Services,JavaScript
+SG0252,Full Stack Developer,Northstar Labs,Bengaluru,6+ years,IT Services,SQL
+SG0252,Full Stack Developer,Northstar Labs,Bengaluru,6+ years,IT Services,HTML
+SG0253,Python Developer,TechOrbit,Chennai,6+ years,Consulting,SQL
+SG0253,Python Developer,TechOrbit,Chennai,6+ years,Consulting,Django
+SG0253,Python Developer,TechOrbit,Chennai,6+ years,Consulting,OOP
+SG0253,Python Developer,TechOrbit,Chennai,6+ years,Consulting,Flask
+SG0254,Data Analyst,CloudNova,Kochi,4-6 years,FinTech,Communication
+SG0254,Data Analyst,CloudNova,Kochi,4-6 years,FinTech,Python
+SG0254,Data Analyst,CloudNova,Kochi,4-6 years,FinTech,SQL
+SG0254,Data Analyst,CloudNova,Kochi,4-6 years,FinTech,Excel
+SG0254,Data Analyst,CloudNova,Kochi,4-6 years,FinTech,Power BI
+SG0254,Data Analyst,CloudNova,Kochi,4-6 years,FinTech,Tableau
+SG0255,Full Stack Developer,Apex Infotech,Mumbai,2-4 years,Healthcare Technology,REST API
+SG0255,Full Stack Developer,Apex Infotech,Mumbai,2-4 years,Healthcare Technology,Node.js
+SG0255,Full Stack Developer,Apex Infotech,Mumbai,2-4 years,Healthcare Technology,React
+SG0255,Full Stack Developer,Apex Infotech,Mumbai,2-4 years,Healthcare Technology,HTML
+SG0255,Full Stack Developer,Apex Infotech,Mumbai,2-4 years,Healthcare Technology,SQL
+SG0255,Full Stack Developer,Apex Infotech,Mumbai,2-4 years,Healthcare Technology,CSS
+SG0256,Business Analyst,PixelWorks,Pune,2-4 years,E-commerce,Power BI
+SG0256,Business Analyst,PixelWorks,Pune,2-4 years,E-commerce,Agile
+SG0256,Business Analyst,PixelWorks,Pune,2-4 years,E-commerce,JIRA
+SG0256,Business Analyst,PixelWorks,Pune,2-4 years,E-commerce,Excel
+SG0256,Business Analyst,PixelWorks,Pune,2-4 years,E-commerce,SQL
+SG0257,Frontend Developer,CodeCraft,Pune,2-4 years,Product Technology,React
+SG0257,Frontend Developer,CodeCraft,Pune,2-4 years,Product Technology,JavaScript
+SG0257,Frontend Developer,CodeCraft,Pune,2-4 years,Product Technology,Responsive Design
+SG0257,Frontend Developer,CodeCraft,Pune,2-4 years,Product Technology,REST API
+SG0257,Frontend Developer,CodeCraft,Pune,2-4 years,Product Technology,CSS
+SG0257,Frontend Developer,CodeCraft,Pune,2-4 years,Product Technology,Git
+SG0258,Cloud Engineer,NexaSoft,Mumbai,4-6 years,Product Technology,Linux
+SG0258,Cloud Engineer,NexaSoft,Mumbai,4-6 years,Product Technology,Azure
+SG0258,Cloud Engineer,NexaSoft,Mumbai,4-6 years,Product Technology,Kubernetes
+SG0258,Cloud Engineer,NexaSoft,Mumbai,4-6 years,Product Technology,Networking
+SG0258,Cloud Engineer,NexaSoft,Mumbai,4-6 years,Product Technology,Docker
+SG0258,Cloud Engineer,NexaSoft,Mumbai,4-6 years,Product Technology,AWS
+SG0259,ML Engineer,DataSpring,Bengaluru,Fresher,Consulting,TensorFlow
+SG0259,ML Engineer,DataSpring,Bengaluru,Fresher,Consulting,Scikit-learn
+SG0259,ML Engineer,DataSpring,Bengaluru,Fresher,Consulting,SQL
+SG0259,ML Engineer,DataSpring,Bengaluru,Fresher,Consulting,Docker
+SG0259,ML Engineer,DataSpring,Bengaluru,Fresher,Consulting,Deep Learning
+SG0260,Cybersecurity Analyst,Aster Digital,Hyderabad,6+ years,FinTech,Vulnerability Assessment
+SG0260,Cybersecurity Analyst,Aster Digital,Hyderabad,6+ years,FinTech,Networking
+SG0260,Cybersecurity Analyst,Aster Digital,Hyderabad,6+ years,FinTech,SIEM
+SG0260,Cybersecurity Analyst,Aster Digital,Hyderabad,6+ years,FinTech,Python
+SG0261,Frontend Developer,InnoBridge,Hyderabad,6+ years,IT Services,JavaScript
+SG0261,Frontend Developer,InnoBridge,Hyderabad,6+ years,IT Services,Responsive Design
+SG0261,Frontend Developer,InnoBridge,Hyderabad,6+ years,IT Services,CSS
+SG0261,Frontend Developer,InnoBridge,Hyderabad,6+ years,IT Services,HTML
+SG0262,Full Stack Developer,TechOrbit,Kochi,2-4 years,Healthcare Technology,REST API
+SG0262,Full Stack Developer,TechOrbit,Kochi,2-4 years,Healthcare Technology,CSS
+SG0262,Full Stack Developer,TechOrbit,Kochi,2-4 years,Healthcare Technology,React
+SG0262,Full Stack Developer,TechOrbit,Kochi,2-4 years,Healthcare Technology,HTML
+SG0262,Full Stack Developer,TechOrbit,Kochi,2-4 years,Healthcare Technology,Node.js
+SG0262,Full Stack Developer,TechOrbit,Kochi,2-4 years,Healthcare Technology,SQL
+SG0263,Data Analyst,Aster Digital,Pune,Fresher,FinTech,Excel
+SG0263,Data Analyst,Aster Digital,Pune,Fresher,FinTech,Tableau
+SG0263,Data Analyst,Aster Digital,Pune,Fresher,FinTech,SQL
+SG0263,Data Analyst,Aster Digital,Pune,Fresher,FinTech,Python
+SG0264,Python Developer,Northstar Labs,Delhi,Fresher,Product Technology,Python
+SG0264,Python Developer,Northstar Labs,Delhi,Fresher,Product Technology,OOP
+SG0264,Python Developer,Northstar Labs,Delhi,Fresher,Product Technology,Flask
+SG0264,Python Developer,Northstar Labs,Delhi,Fresher,Product Technology,Git
+SG0265,ML Engineer,CodeCraft,Hyderabad,4-6 years,Consulting,Python
+SG0265,ML Engineer,CodeCraft,Hyderabad,4-6 years,Consulting,Machine Learning
+SG0265,ML Engineer,CodeCraft,Hyderabad,4-6 years,Consulting,SQL
+SG0265,ML Engineer,CodeCraft,Hyderabad,4-6 years,Consulting,Docker
+SG0265,ML Engineer,CodeCraft,Hyderabad,4-6 years,Consulting,Deep Learning
+SG0266,Data Analyst,QuantumEdge,Chennai,4-6 years,Healthcare Technology,Tableau
+SG0266,Data Analyst,QuantumEdge,Chennai,4-6 years,Healthcare Technology,Python
+SG0266,Data Analyst,QuantumEdge,Chennai,4-6 years,Healthcare Technology,Communication
+SG0266,Data Analyst,QuantumEdge,Chennai,4-6 years,Healthcare Technology,Statistics
+SG0266,Data Analyst,QuantumEdge,Chennai,4-6 years,Healthcare Technology,Excel
+SG0266,Data Analyst,QuantumEdge,Chennai,4-6 years,Healthcare Technology,Power BI
+SG0267,Full Stack Developer,BrightPath Solutions,Mumbai,4-6 years,Product Technology,CSS
+SG0267,Full Stack Developer,BrightPath Solutions,Mumbai,4-6 years,Product Technology,REST API
+SG0267,Full Stack Developer,BrightPath Solutions,Mumbai,4-6 years,Product Technology,HTML
+SG0267,Full Stack Developer,BrightPath Solutions,Mumbai,4-6 years,Product Technology,JavaScript
+SG0267,Full Stack Developer,BrightPath Solutions,Mumbai,4-6 years,Product Technology,SQL
+SG0267,Full Stack Developer,BrightPath Solutions,Mumbai,4-6 years,Product Technology,Node.js
+SG0268,Frontend Developer,PixelWorks,Mumbai,Fresher,FinTech,HTML
+SG0268,Frontend Developer,PixelWorks,Mumbai,Fresher,FinTech,REST API
+SG0268,Frontend Developer,PixelWorks,Mumbai,Fresher,FinTech,React
+SG0268,Frontend Developer,PixelWorks,Mumbai,Fresher,FinTech,CSS
+SG0268,Frontend Developer,PixelWorks,Mumbai,Fresher,FinTech,JavaScript
+SG0269,Frontend Developer,Aster Digital,Bengaluru,2-4 years,E-commerce,Responsive Design
+SG0269,Frontend Developer,Aster Digital,Bengaluru,2-4 years,E-commerce,React
+SG0269,Frontend Developer,Aster Digital,Bengaluru,2-4 years,E-commerce,JavaScript
+SG0269,Frontend Developer,Aster Digital,Bengaluru,2-4 years,E-commerce,CSS
+SG0270,Full Stack Developer,Vertex Systems,Coimbatore,0-2 years,FinTech,SQL
+SG0270,Full Stack Developer,Vertex Systems,Coimbatore,0-2 years,FinTech,REST API
+SG0270,Full Stack Developer,Vertex Systems,Coimbatore,0-2 years,FinTech,HTML
+SG0270,Full Stack Developer,Vertex Systems,Coimbatore,0-2 years,FinTech,JavaScript
+SG0271,Full Stack Developer,Northstar Labs,Bengaluru,Fresher,IT Services,REST API
+SG0271,Full Stack Developer,Northstar Labs,Bengaluru,Fresher,IT Services,JavaScript
+SG0271,Full Stack Developer,Northstar Labs,Bengaluru,Fresher,IT Services,SQL
+SG0271,Full Stack Developer,Northstar Labs,Bengaluru,Fresher,IT Services,Node.js
+SG0272,Data Analyst,NexaSoft,Bengaluru,0-2 years,FinTech,Power BI
+SG0272,Data Analyst,NexaSoft,Bengaluru,0-2 years,FinTech,Tableau
+SG0272,Data Analyst,NexaSoft,Bengaluru,0-2 years,FinTech,Excel
+SG0272,Data Analyst,NexaSoft,Bengaluru,0-2 years,FinTech,Python
+SG0272,Data Analyst,NexaSoft,Bengaluru,0-2 years,FinTech,SQL
+SG0273,Frontend Developer,TechOrbit,Coimbatore,4-6 years,Healthcare Technology,HTML
+SG0273,Frontend Developer,TechOrbit,Coimbatore,4-6 years,Healthcare Technology,CSS
+SG0273,Frontend Developer,TechOrbit,Coimbatore,4-6 years,Healthcare Technology,REST API
+SG0273,Frontend Developer,TechOrbit,Coimbatore,4-6 years,Healthcare Technology,Responsive Design
+SG0274,Python Developer,BluePeak Technologies,Kochi,6+ years,FinTech,OOP
+SG0274,Python Developer,BluePeak Technologies,Kochi,6+ years,FinTech,SQL
+SG0274,Python Developer,BluePeak Technologies,Kochi,6+ years,FinTech,Django
+SG0274,Python Developer,BluePeak Technologies,Kochi,6+ years,FinTech,REST API
+SG0275,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Product Technology,Docker
+SG0275,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Product Technology,SQL
+SG0275,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Product Technology,Deep Learning
+SG0275,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Product Technology,Machine Learning
+SG0275,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Product Technology,Scikit-learn
+SG0275,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Product Technology,TensorFlow
+SG0276,Full Stack Developer,Apex Infotech,Hyderabad,2-4 years,Healthcare Technology,REST API
+SG0276,Full Stack Developer,Apex Infotech,Hyderabad,2-4 years,Healthcare Technology,Node.js
+SG0276,Full Stack Developer,Apex Infotech,Hyderabad,2-4 years,Healthcare Technology,SQL
+SG0276,Full Stack Developer,Apex Infotech,Hyderabad,2-4 years,Healthcare Technology,HTML
+SG0277,Python Developer,TechOrbit,Kochi,Fresher,Healthcare Technology,Flask
+SG0277,Python Developer,TechOrbit,Kochi,Fresher,Healthcare Technology,Python
+SG0277,Python Developer,TechOrbit,Kochi,Fresher,Healthcare Technology,Git
+SG0277,Python Developer,TechOrbit,Kochi,Fresher,Healthcare Technology,Django
+SG0277,Python Developer,TechOrbit,Kochi,Fresher,Healthcare Technology,OOP
+SG0278,Full Stack Developer,TechOrbit,Chennai,6+ years,IT Services,JavaScript
+SG0278,Full Stack Developer,TechOrbit,Chennai,6+ years,IT Services,HTML
+SG0278,Full Stack Developer,TechOrbit,Chennai,6+ years,IT Services,React
+SG0278,Full Stack Developer,TechOrbit,Chennai,6+ years,IT Services,SQL
+SG0278,Full Stack Developer,TechOrbit,Chennai,6+ years,IT Services,Node.js
+SG0279,Cybersecurity Analyst,QuantumEdge,Coimbatore,6+ years,E-commerce,Linux
+SG0279,Cybersecurity Analyst,QuantumEdge,Coimbatore,6+ years,E-commerce,Security
+SG0279,Cybersecurity Analyst,QuantumEdge,Coimbatore,6+ years,E-commerce,SIEM
+SG0279,Cybersecurity Analyst,QuantumEdge,Coimbatore,6+ years,E-commerce,Python
+SG0279,Cybersecurity Analyst,QuantumEdge,Coimbatore,6+ years,E-commerce,SQL
+SG0279,Cybersecurity Analyst,QuantumEdge,Coimbatore,6+ years,E-commerce,Networking
+SG0280,Cybersecurity Analyst,QuantumEdge,Mumbai,4-6 years,Consulting,Networking
+SG0280,Cybersecurity Analyst,QuantumEdge,Mumbai,4-6 years,Consulting,SQL
+SG0280,Cybersecurity Analyst,QuantumEdge,Mumbai,4-6 years,Consulting,Linux
+SG0280,Cybersecurity Analyst,QuantumEdge,Mumbai,4-6 years,Consulting,Security
+SG0280,Cybersecurity Analyst,QuantumEdge,Mumbai,4-6 years,Consulting,Vulnerability Assessment
+SG0281,Business Analyst,BluePeak Technologies,Kochi,Fresher,Product Technology,Agile
+SG0281,Business Analyst,BluePeak Technologies,Kochi,Fresher,Product Technology,JIRA
+SG0281,Business Analyst,BluePeak Technologies,Kochi,Fresher,Product Technology,Business Analysis
+SG0281,Business Analyst,BluePeak Technologies,Kochi,Fresher,Product Technology,SQL
+SG0281,Business Analyst,BluePeak Technologies,Kochi,Fresher,Product Technology,Excel
+SG0281,Business Analyst,BluePeak Technologies,Kochi,Fresher,Product Technology,Communication
+SG0282,ML Engineer,CodeCraft,Hyderabad,Fresher,E-commerce,Deep Learning
+SG0282,ML Engineer,CodeCraft,Hyderabad,Fresher,E-commerce,SQL
+SG0282,ML Engineer,CodeCraft,Hyderabad,Fresher,E-commerce,Docker
+SG0282,ML Engineer,CodeCraft,Hyderabad,Fresher,E-commerce,Python
+SG0282,ML Engineer,CodeCraft,Hyderabad,Fresher,E-commerce,Machine Learning
+SG0282,ML Engineer,CodeCraft,Hyderabad,Fresher,E-commerce,Scikit-learn
+SG0283,Data Analyst,BluePeak Technologies,Kochi,6+ years,FinTech,Tableau
+SG0283,Data Analyst,BluePeak Technologies,Kochi,6+ years,FinTech,SQL
+SG0283,Data Analyst,BluePeak Technologies,Kochi,6+ years,FinTech,Communication
+SG0283,Data Analyst,BluePeak Technologies,Kochi,6+ years,FinTech,Statistics
+SG0283,Data Analyst,BluePeak Technologies,Kochi,6+ years,FinTech,Excel
+SG0284,Cloud Engineer,PixelWorks,Hyderabad,4-6 years,Consulting,Python
+SG0284,Cloud Engineer,PixelWorks,Hyderabad,4-6 years,Consulting,Azure
+SG0284,Cloud Engineer,PixelWorks,Hyderabad,4-6 years,Consulting,Linux
+SG0284,Cloud Engineer,PixelWorks,Hyderabad,4-6 years,Consulting,Docker
+SG0284,Cloud Engineer,PixelWorks,Hyderabad,4-6 years,Consulting,Networking
+SG0284,Cloud Engineer,PixelWorks,Hyderabad,4-6 years,Consulting,Kubernetes
+SG0285,Cloud Engineer,CodeCraft,Mumbai,2-4 years,Product Technology,Networking
+SG0285,Cloud Engineer,CodeCraft,Mumbai,2-4 years,Product Technology,Python
+SG0285,Cloud Engineer,CodeCraft,Mumbai,2-4 years,Product Technology,Kubernetes
+SG0285,Cloud Engineer,CodeCraft,Mumbai,2-4 years,Product Technology,Azure
+SG0285,Cloud Engineer,CodeCraft,Mumbai,2-4 years,Product Technology,AWS
+SG0286,Python Developer,Northstar Labs,Mumbai,6+ years,IT Services,Python
+SG0286,Python Developer,Northstar Labs,Mumbai,6+ years,IT Services,Flask
+SG0286,Python Developer,Northstar Labs,Mumbai,6+ years,IT Services,Git
+SG0286,Python Developer,Northstar Labs,Mumbai,6+ years,IT Services,REST API
+SG0286,Python Developer,Northstar Labs,Mumbai,6+ years,IT Services,SQL
+SG0286,Python Developer,Northstar Labs,Mumbai,6+ years,IT Services,Django
+SG0287,Cloud Engineer,QuantumEdge,Chennai,Fresher,Product Technology,AWS
+SG0287,Cloud Engineer,QuantumEdge,Chennai,Fresher,Product Technology,Azure
+SG0287,Cloud Engineer,QuantumEdge,Chennai,Fresher,Product Technology,Linux
+SG0287,Cloud Engineer,QuantumEdge,Chennai,Fresher,Product Technology,Networking
+SG0287,Cloud Engineer,QuantumEdge,Chennai,Fresher,Product Technology,Docker
+SG0287,Cloud Engineer,QuantumEdge,Chennai,Fresher,Product Technology,Kubernetes
+SG0288,Cloud Engineer,BrightPath Solutions,Mumbai,Fresher,Healthcare Technology,Python
+SG0288,Cloud Engineer,BrightPath Solutions,Mumbai,Fresher,Healthcare Technology,Networking
+SG0288,Cloud Engineer,BrightPath Solutions,Mumbai,Fresher,Healthcare Technology,Kubernetes
+SG0288,Cloud Engineer,BrightPath Solutions,Mumbai,Fresher,Healthcare Technology,Azure
+SG0288,Cloud Engineer,BrightPath Solutions,Mumbai,Fresher,Healthcare Technology,Linux
+SG0288,Cloud Engineer,BrightPath Solutions,Mumbai,Fresher,Healthcare Technology,Docker
+SG0289,Frontend Developer,QuantumEdge,Coimbatore,4-6 years,Consulting,Git
+SG0289,Frontend Developer,QuantumEdge,Coimbatore,4-6 years,Consulting,HTML
+SG0289,Frontend Developer,QuantumEdge,Coimbatore,4-6 years,Consulting,Responsive Design
+SG0289,Frontend Developer,QuantumEdge,Coimbatore,4-6 years,Consulting,JavaScript
+SG0289,Frontend Developer,QuantumEdge,Coimbatore,4-6 years,Consulting,REST API
+SG0290,ML Engineer,NexaSoft,Bengaluru,6+ years,FinTech,Machine Learning
+SG0290,ML Engineer,NexaSoft,Bengaluru,6+ years,FinTech,Scikit-learn
+SG0290,ML Engineer,NexaSoft,Bengaluru,6+ years,FinTech,TensorFlow
+SG0290,ML Engineer,NexaSoft,Bengaluru,6+ years,FinTech,Deep Learning
+SG0290,ML Engineer,NexaSoft,Bengaluru,6+ years,FinTech,SQL
+SG0290,ML Engineer,NexaSoft,Bengaluru,6+ years,FinTech,Python
+SG0291,Cloud Engineer,Skyline Tech,Delhi,2-4 years,Consulting,AWS
+SG0291,Cloud Engineer,Skyline Tech,Delhi,2-4 years,Consulting,Linux
+SG0291,Cloud Engineer,Skyline Tech,Delhi,2-4 years,Consulting,Docker
+SG0291,Cloud Engineer,Skyline Tech,Delhi,2-4 years,Consulting,Azure
+SG0291,Cloud Engineer,Skyline Tech,Delhi,2-4 years,Consulting,Python
+SG0292,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,Networking
+SG0292,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,Security
+SG0292,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,Python
+SG0292,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,Linux
+SG0292,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,2-4 years,Healthcare Technology,SQL
+SG0293,Business Analyst,DataSpring,Chennai,2-4 years,Healthcare Technology,Power BI
+SG0293,Business Analyst,DataSpring,Chennai,2-4 years,Healthcare Technology,JIRA
+SG0293,Business Analyst,DataSpring,Chennai,2-4 years,Healthcare Technology,Agile
+SG0293,Business Analyst,DataSpring,Chennai,2-4 years,Healthcare Technology,Excel
+SG0293,Business Analyst,DataSpring,Chennai,2-4 years,Healthcare Technology,Communication
+SG0294,Java Developer,CloudNova,Mumbai,6+ years,FinTech,OOP
+SG0294,Java Developer,CloudNova,Mumbai,6+ years,FinTech,SQL
+SG0294,Java Developer,CloudNova,Mumbai,6+ years,FinTech,REST API
+SG0294,Java Developer,CloudNova,Mumbai,6+ years,FinTech,Java
+SG0295,Cloud Engineer,BrightPath Solutions,Chennai,6+ years,Consulting,Azure
+SG0295,Cloud Engineer,BrightPath Solutions,Chennai,6+ years,Consulting,Linux
+SG0295,Cloud Engineer,BrightPath Solutions,Chennai,6+ years,Consulting,Kubernetes
+SG0295,Cloud Engineer,BrightPath Solutions,Chennai,6+ years,Consulting,AWS
+SG0295,Cloud Engineer,BrightPath Solutions,Chennai,6+ years,Consulting,Docker
+SG0295,Cloud Engineer,BrightPath Solutions,Chennai,6+ years,Consulting,Networking
+SG0296,Java Developer,Aster Digital,Bengaluru,4-6 years,FinTech,OOP
+SG0296,Java Developer,Aster Digital,Bengaluru,4-6 years,FinTech,REST API
+SG0296,Java Developer,Aster Digital,Bengaluru,4-6 years,FinTech,Java
+SG0296,Java Developer,Aster Digital,Bengaluru,4-6 years,FinTech,Spring Boot
+SG0296,Java Developer,Aster Digital,Bengaluru,4-6 years,FinTech,Git
+SG0296,Java Developer,Aster Digital,Bengaluru,4-6 years,FinTech,Microservices
+SG0297,Cloud Engineer,Aster Digital,Kochi,Fresher,IT Services,Docker
+SG0297,Cloud Engineer,Aster Digital,Kochi,Fresher,IT Services,Python
+SG0297,Cloud Engineer,Aster Digital,Kochi,Fresher,IT Services,Networking
+SG0297,Cloud Engineer,Aster Digital,Kochi,Fresher,IT Services,Kubernetes
+SG0297,Cloud Engineer,Aster Digital,Kochi,Fresher,IT Services,Azure
+SG0298,Cybersecurity Analyst,BluePeak Technologies,Mumbai,Fresher,Healthcare Technology,SQL
+SG0298,Cybersecurity Analyst,BluePeak Technologies,Mumbai,Fresher,Healthcare Technology,Networking
+SG0298,Cybersecurity Analyst,BluePeak Technologies,Mumbai,Fresher,Healthcare Technology,Python
+SG0298,Cybersecurity Analyst,BluePeak Technologies,Mumbai,Fresher,Healthcare Technology,Security
+SG0298,Cybersecurity Analyst,BluePeak Technologies,Mumbai,Fresher,Healthcare Technology,Linux
+SG0298,Cybersecurity Analyst,BluePeak Technologies,Mumbai,Fresher,Healthcare Technology,Vulnerability Assessment
+SG0299,Frontend Developer,NexaSoft,Mumbai,Fresher,Consulting,Responsive Design
+SG0299,Frontend Developer,NexaSoft,Mumbai,Fresher,Consulting,React
+SG0299,Frontend Developer,NexaSoft,Mumbai,Fresher,Consulting,Git
+SG0299,Frontend Developer,NexaSoft,Mumbai,Fresher,Consulting,JavaScript
+SG0300,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Consulting,Python
+SG0300,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Consulting,Deep Learning
+SG0300,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Consulting,Docker
+SG0300,ML Engineer,BrightPath Solutions,Bengaluru,Fresher,Consulting,TensorFlow

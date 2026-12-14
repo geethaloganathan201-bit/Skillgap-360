@@ -1,0 +1,301 @@
+﻿Job_ID,Job_Title,Company,Location,Country,Salary_Min_LPA,Salary_Max_LPA,Experience_Level,Employment_Type,Required_Skills,Education,Industry,Posting_Date
+SG0001,Business Analyst,TechOrbit,Chennai,India,4.5,6.1,Fresher,Full-time,"Agile, SQL, Communication, JIRA",B.E.,Product Technology,2026-08-28
+SG0002,Cloud Engineer,PixelWorks,Hyderabad,India,5.6,7.1,6+ years,Full-time,"Networking, Kubernetes, Docker, Azure, Python, Linux",B.Sc,FinTech,2025-01-07
+SG0003,Python Developer,CloudNova,Chennai,India,6.3,8.1,0-2 years,Full-time,"REST API, Python, Flask, Git",MCA,IT Services,2026-09-11
+SG0004,Frontend Developer,Apex Infotech,Pune,India,3.7,6.8,Fresher,Full-time,"REST API, JavaScript, Git, CSS, Responsive Design, HTML",B.Tech,Product Technology,2025-02-16
+SG0005,Business Analyst,Northstar Labs,Bengaluru,India,5.1,7.7,4-6 years,Full-time,"Excel, Power BI, Agile, JIRA, Communication",B.E.,E-commerce,2025-10-01
+SG0006,Java Developer,PixelWorks,Delhi,India,4.7,6.4,0-2 years,Full-time,"OOP, Git, Spring Boot, SQL, Java, REST API",B.Tech,Product Technology,2025-02-02
+SG0007,Cybersecurity Analyst,TechOrbit,Kochi,India,4.3,6.5,2-4 years,Full-time,"SIEM, Linux, Python, Security, Networking, SQL",B.E.,E-commerce,2026-08-22
+SG0008,Full Stack Developer,TechOrbit,Coimbatore,India,5.4,8.6,Fresher,Full-time,"SQL, CSS, React, HTML",MCA,IT Services,2026-01-30
+SG0009,Business Analyst,Northstar Labs,Mumbai,India,7.7,10.6,6+ years,Contract,"SQL, Power BI, Business Analysis, Excel, Communication",Any Graduate,Product Technology,2025-01-04
+SG0010,Cloud Engineer,PixelWorks,Chennai,India,6.3,8.0,Fresher,Full-time,"Kubernetes, Python, Azure, Networking, Docker, AWS",BCA,IT Services,2026-07-07
+SG0011,Business Analyst,QuantumEdge,Bengaluru,India,6.1,9.2,2-4 years,Contract,"Excel, SQL, JIRA, Agile, Business Analysis",MCA,Product Technology,2026-05-13
+SG0012,Python Developer,TechOrbit,Delhi,India,8.3,9.7,4-6 years,Full-time,"OOP, Git, REST API, Django, Flask, Python",MCA,Healthcare Technology,2025-11-16
+SG0013,Business Analyst,Aster Digital,Pune,India,3.8,5.6,0-2 years,Full-time,"Communication, Excel, JIRA, Agile, SQL, Power BI",B.Tech,FinTech,2026-10-09
+SG0014,Business Analyst,PixelWorks,Coimbatore,India,5.7,8.4,6+ years,Full-time,"Communication, Excel, JIRA, Business Analysis",B.E.,IT Services,2025-09-06
+SG0015,Business Analyst,Vertex Systems,Pune,India,5.4,7.4,4-6 years,Full-time,"SQL, Agile, JIRA, Communication, Excel, Power BI",BCA,Product Technology,2025-04-22
+SG0016,Frontend Developer,BrightPath Solutions,Chennai,India,3.5,5.1,0-2 years,Contract,"React, Git, HTML, Responsive Design",Any Graduate,Product Technology,2026-10-30
+SG0017,Python Developer,Skyline Tech,Coimbatore,India,6.3,7.8,4-6 years,Full-time,"Python, Django, REST API, OOP, SQL",M.Sc,Consulting,2025-09-29
+SG0018,Cloud Engineer,Aster Digital,Chennai,India,5.6,7.3,4-6 years,Full-time,"Kubernetes, Networking, Python, AWS",MCA,E-commerce,2025-11-18
+SG0019,Python Developer,BluePeak Technologies,Pune,India,5.5,6.7,Fresher,Full-time,"Python, Git, OOP, Django",B.Tech,E-commerce,2026-02-18
+SG0020,Business Analyst,NexaSoft,Mumbai,India,6.4,8.8,4-6 years,Full-time,"Power BI, Excel, JIRA, Agile, Business Analysis",Any Graduate,IT Services,2026-02-10
+SG0021,Data Analyst,Skyline Tech,Delhi,India,5.6,8.0,4-6 years,Internship,"Python, Tableau, SQL, Excel",B.E.,FinTech,2025-05-16
+SG0022,Data Scientist,CloudNova,Bengaluru,India,5.4,7.8,0-2 years,Contract,"Pandas, NumPy, TensorFlow, Python, Machine Learning",B.E.,FinTech,2026-07-22
+SG0023,Business Analyst,QuantumEdge,Mumbai,India,4.5,5.9,Fresher,Full-time,"Communication, Excel, Power BI, Agile, JIRA",B.Sc,IT Services,2026-10-12
+SG0024,Business Analyst,BrightPath Solutions,Kochi,India,7.0,8.1,4-6 years,Full-time,"JIRA, Excel, Power BI, Agile, Communication",B.Tech,IT Services,2026-03-29
+SG0025,Python Developer,Skyline Tech,Delhi,India,4.9,6.8,6+ years,Full-time,"Django, REST API, OOP, Python, Git, Flask",B.E.,Consulting,2025-02-10
+SG0026,Business Analyst,Skyline Tech,Kochi,India,5.8,9.0,2-4 years,Full-time,"Communication, Agile, Excel, JIRA, SQL",M.Sc,FinTech,2025-07-01
+SG0027,Frontend Developer,QuantumEdge,Coimbatore,India,3.4,6.4,0-2 years,Full-time,"React, HTML, REST API, CSS",Any Graduate,Product Technology,2025-07-24
+SG0028,Java Developer,TechOrbit,Delhi,India,4.6,6.6,Fresher,Contract,"Microservices, Java, SQL, Git, REST API",B.Tech,FinTech,2026-06-06
+SG0029,Python Developer,CodeCraft,Bengaluru,India,9.5,11.2,6+ years,Full-time,"Git, REST API, Flask, OOP",MCA,Product Technology,2026-03-23
+SG0030,Data Scientist,Skyline Tech,Delhi,India,5.7,6.7,Fresher,Full-time,"NumPy, TensorFlow, SQL, Machine Learning, Pandas, Python",M.Sc,IT Services,2026-11-12
+SG0031,Data Scientist,Apex Infotech,Kochi,India,7.3,9.3,6+ years,Full-time,"NumPy, Machine Learning, Pandas, SQL, Python",B.E.,E-commerce,2026-03-07
+SG0032,Cybersecurity Analyst,DataSpring,Pune,India,5.0,8.1,2-4 years,Full-time,"Python, Linux, SIEM, SQL, Security",Any Graduate,Consulting,2026-03-29
+SG0033,Python Developer,Aster Digital,Chennai,India,3.5,6.2,Fresher,Full-time,"Flask, Python, Django, OOP, SQL, REST API",BCA,E-commerce,2025-05-31
+SG0034,Business Analyst,Vertex Systems,Hyderabad,India,5.6,8.2,4-6 years,Full-time,"Agile, JIRA, Business Analysis, Communication",B.Tech,IT Services,2026-02-14
+SG0035,Frontend Developer,PixelWorks,Coimbatore,India,3.2,6.6,0-2 years,Full-time,"React, HTML, Git, CSS, Responsive Design, REST API",MCA,E-commerce,2025-05-17
+SG0036,ML Engineer,CloudNova,Pune,India,8.8,11.6,4-6 years,Internship,"TensorFlow, Docker, Deep Learning, Machine Learning, Scikit-learn, SQL",B.Sc,E-commerce,2026-04-06
+SG0037,Full Stack Developer,NexaSoft,Hyderabad,India,4.6,5.8,0-2 years,Full-time,"CSS, JavaScript, SQL, Node.js, React",M.Sc,Product Technology,2025-03-24
+SG0038,Java Developer,Northstar Labs,Chennai,India,3.9,5.7,Fresher,Internship,"REST API, Java, Spring Boot, Microservices, Git",Any Graduate,E-commerce,2026-08-22
+SG0039,Frontend Developer,CloudNova,Kochi,India,3.6,5.5,4-6 years,Full-time,"REST API, React, Git, CSS, Responsive Design",BCA,FinTech,2025-08-13
+SG0040,Frontend Developer,QuantumEdge,Coimbatore,India,5.1,8.4,0-2 years,Full-time,"Git, HTML, React, Responsive Design, REST API, CSS",B.Sc,Healthcare Technology,2025-05-19
+SG0041,ML Engineer,Northstar Labs,Chennai,India,6.0,7.8,0-2 years,Contract,"Scikit-learn, TensorFlow, Deep Learning, Python, Machine Learning",B.Sc,Product Technology,2025-01-20
+SG0042,Business Analyst,NexaSoft,Coimbatore,India,4.5,7.9,Fresher,Full-time,"JIRA, SQL, Communication, Excel",MCA,Product Technology,2025-09-02
+SG0043,Full Stack Developer,Aster Digital,Mumbai,India,7.0,8.4,2-4 years,Full-time,"SQL, REST API, HTML, CSS, React, Node.js",BCA,Healthcare Technology,2026-08-16
+SG0044,Java Developer,PixelWorks,Chennai,India,4.4,7.5,Fresher,Full-time,"Java, OOP, SQL, Microservices",BCA,Consulting,2026-08-03
+SG0045,ML Engineer,Skyline Tech,Coimbatore,India,5.4,7.3,Fresher,Full-time,"Deep Learning, TensorFlow, Python, SQL, Machine Learning",BCA,Product Technology,2026-10-13
+SG0046,Cloud Engineer,QuantumEdge,Bengaluru,India,6.9,10.2,2-4 years,Full-time,"Docker, Python, Kubernetes, Linux, Azure",BCA,Product Technology,2025-09-09
+SG0047,Full Stack Developer,InnoBridge,Mumbai,India,8.6,10.5,6+ years,Full-time,"React, JavaScript, CSS, REST API",MCA,Consulting,2025-08-06
+SG0048,Data Scientist,PixelWorks,Pune,India,5.5,8.9,6+ years,Full-time,"SQL, NumPy, Statistics, Pandas",M.Sc,Consulting,2026-07-23
+SG0049,Full Stack Developer,CodeCraft,Delhi,India,8.4,9.6,4-6 years,Full-time,"React, SQL, CSS, JavaScript",MCA,FinTech,2026-11-11
+SG0050,Frontend Developer,InnoBridge,Bengaluru,India,5.4,8.2,6+ years,Full-time,"JavaScript, REST API, CSS, HTML, Responsive Design",Any Graduate,Consulting,2025-07-17
+SG0051,Python Developer,Vertex Systems,Delhi,India,3.9,6.1,0-2 years,Full-time,"Git, OOP, SQL, Flask, Python, REST API",B.Tech,Consulting,2025-10-31
+SG0052,Cloud Engineer,CloudNova,Coimbatore,India,4.7,8.1,0-2 years,Full-time,"Linux, Networking, Azure, Docker, AWS, Python",B.Sc,Product Technology,2026-08-11
+SG0053,Data Analyst,NexaSoft,Mumbai,India,5.6,7.8,2-4 years,Full-time,"Power BI, Communication, Python, Tableau",B.E.,IT Services,2025-06-05
+SG0054,Cloud Engineer,CloudNova,Kochi,India,8.0,11.0,4-6 years,Full-time,"Python, Kubernetes, Docker, Networking",MCA,IT Services,2026-03-30
+SG0055,Cybersecurity Analyst,NexaSoft,Bengaluru,India,5.5,7.0,Fresher,Full-time,"Python, Security, Networking, Linux",BCA,Healthcare Technology,2025-09-03
+SG0056,Cybersecurity Analyst,PixelWorks,Pune,India,5.4,7.0,4-6 years,Full-time,"Python, Security, SIEM, Networking, SQL, Vulnerability Assessment",MCA,Product Technology,2025-09-28
+SG0057,Python Developer,BluePeak Technologies,Coimbatore,India,6.6,7.8,2-4 years,Full-time,"OOP, Flask, Git, SQL",M.Sc,Healthcare Technology,2026-03-26
+SG0058,Data Scientist,Apex Infotech,Chennai,India,8.8,10.9,6+ years,Contract,"Python, Statistics, Machine Learning, Pandas, TensorFlow, NumPy",M.Sc,FinTech,2025-08-23
+SG0059,Cybersecurity Analyst,QuantumEdge,Coimbatore,India,4.9,6.3,Fresher,Contract,"Security, SIEM, Python, Linux, Vulnerability Assessment, SQL",BCA,FinTech,2026-10-13
+SG0060,Frontend Developer,TechOrbit,Chennai,India,4.0,5.3,2-4 years,Full-time,"JavaScript, React, Responsive Design, REST API",B.Sc,FinTech,2026-11-10
+SG0061,ML Engineer,BrightPath Solutions,Delhi,India,7.2,9.2,Fresher,Full-time,"Deep Learning, Python, Docker, TensorFlow, Machine Learning, SQL",BCA,Consulting,2025-07-12
+SG0062,Full Stack Developer,CodeCraft,Pune,India,3.7,6.1,Fresher,Full-time,"React, SQL, REST API, HTML, Node.js",B.Sc,E-commerce,2026-10-08
+SG0063,Data Analyst,BrightPath Solutions,Mumbai,India,5.6,7.2,6+ years,Full-time,"Power BI, Python, SQL, Communication",BCA,Healthcare Technology,2025-10-26
+SG0064,Java Developer,Skyline Tech,Mumbai,India,6.5,8.5,4-6 years,Internship,"Git, OOP, Spring Boot, Java, Microservices, SQL",B.Sc,Consulting,2025-12-15
+SG0065,Data Scientist,BrightPath Solutions,Kochi,India,9.0,11.6,6+ years,Full-time,"Statistics, Pandas, TensorFlow, Machine Learning",B.Sc,Product Technology,2025-12-07
+SG0066,Java Developer,PixelWorks,Hyderabad,India,6.6,9.7,6+ years,Full-time,"Java, SQL, REST API, Git, Spring Boot",B.Tech,Product Technology,2026-11-11
+SG0067,Cloud Engineer,TechOrbit,Hyderabad,India,7.5,8.8,6+ years,Full-time,"AWS, Kubernetes, Docker, Python, Linux",Any Graduate,FinTech,2025-05-28
+SG0068,ML Engineer,Northstar Labs,Coimbatore,India,10.6,13.2,6+ years,Internship,"Deep Learning, SQL, Docker, TensorFlow, Machine Learning",B.Tech,E-commerce,2026-10-04
+SG0069,Business Analyst,Northstar Labs,Bengaluru,India,4.8,8.1,0-2 years,Full-time,"Agile, SQL, Business Analysis, JIRA",M.Sc,FinTech,2026-10-11
+SG0070,Data Analyst,CodeCraft,Hyderabad,India,3.0,4.1,Fresher,Full-time,"Excel, Power BI, SQL, Tableau, Communication",B.Tech,E-commerce,2026-02-26
+SG0071,Frontend Developer,Aster Digital,Coimbatore,India,6.9,9.1,6+ years,Internship,"CSS, REST API, React, JavaScript, Responsive Design, Git",M.Sc,E-commerce,2026-11-14
+SG0072,Python Developer,TechOrbit,Coimbatore,India,4.0,5.9,Fresher,Full-time,"Flask, SQL, REST API, OOP, Django, Git",BCA,E-commerce,2025-07-23
+SG0073,ML Engineer,CodeCraft,Chennai,India,8.0,10.7,6+ years,Internship,"Deep Learning, SQL, TensorFlow, Scikit-learn",M.Sc,Healthcare Technology,2025-01-09
+SG0074,Data Scientist,Apex Infotech,Chennai,India,6.1,8.0,0-2 years,Full-time,"SQL, Pandas, Machine Learning, TensorFlow, NumPy, Python",BCA,IT Services,2026-10-05
+SG0075,Cybersecurity Analyst,PixelWorks,Delhi,India,6.2,7.4,2-4 years,Full-time,"Python, Security, SIEM, Linux, Networking",B.Sc,Product Technology,2025-05-16
+SG0076,Data Scientist,QuantumEdge,Kochi,India,10.0,11.7,4-6 years,Contract,"TensorFlow, Python, Statistics, NumPy, Pandas",Any Graduate,E-commerce,2025-08-20
+SG0077,ML Engineer,InnoBridge,Bengaluru,India,6.5,7.5,Fresher,Full-time,"Python, TensorFlow, Scikit-learn, Docker, SQL, Machine Learning",BCA,IT Services,2026-10-16
+SG0078,Cybersecurity Analyst,NexaSoft,Chennai,India,6.4,8.9,6+ years,Contract,"Networking, Security, SIEM, Python, Vulnerability Assessment, Linux",B.Sc,Healthcare Technology,2025-04-30
+SG0079,Business Analyst,Skyline Tech,Kochi,India,3.3,5.6,Fresher,Full-time,"Business Analysis, Power BI, Communication, JIRA, Agile",Any Graduate,Healthcare Technology,2025-06-08
+SG0080,Cybersecurity Analyst,Apex Infotech,Delhi,India,8.2,9.9,4-6 years,Full-time,"Python, Linux, SIEM, Vulnerability Assessment, Networking, Security",M.Sc,FinTech,2025-04-12
+SG0081,Data Analyst,Vertex Systems,Hyderabad,India,4.4,7.8,4-6 years,Full-time,"Python, Statistics, SQL, Communication, Power BI",B.E.,IT Services,2025-12-08
+SG0082,Cloud Engineer,QuantumEdge,Hyderabad,India,6.0,9.0,0-2 years,Contract,"Linux, Azure, Kubernetes, AWS",MCA,FinTech,2025-10-11
+SG0083,Python Developer,NexaSoft,Mumbai,India,4.6,5.7,Fresher,Full-time,"Flask, Django, Git, OOP",M.Sc,Healthcare Technology,2025-01-17
+SG0084,Cloud Engineer,CodeCraft,Chennai,India,5.8,8.0,Fresher,Full-time,"Kubernetes, Python, AWS, Docker, Linux",Any Graduate,Consulting,2025-08-15
+SG0085,Cloud Engineer,Northstar Labs,Coimbatore,India,6.1,9.5,2-4 years,Full-time,"Docker, Python, Networking, AWS",B.Tech,FinTech,2026-05-18
+SG0086,Cybersecurity Analyst,BrightPath Solutions,Kochi,India,3.4,5.1,0-2 years,Full-time,"Vulnerability Assessment, SQL, Python, SIEM, Security, Linux",M.Sc,IT Services,2026-04-10
+SG0087,Cloud Engineer,InnoBridge,Kochi,India,5.4,8.6,0-2 years,Full-time,"Linux, Docker, Networking, Kubernetes, Python",B.Sc,FinTech,2025-04-08
+SG0088,Python Developer,Aster Digital,Delhi,India,4.4,7.5,4-6 years,Full-time,"REST API, Python, Flask, Django",BCA,FinTech,2026-07-24
+SG0089,Frontend Developer,DataSpring,Pune,India,4.7,7.2,Fresher,Internship,"HTML, Git, Responsive Design, CSS, REST API",B.Sc,E-commerce,2026-11-04
+SG0090,ML Engineer,QuantumEdge,Mumbai,India,6.4,8.8,Fresher,Full-time,"Deep Learning, Docker, SQL, Python, Scikit-learn",B.Sc,Consulting,2026-11-05
+SG0091,Data Scientist,Northstar Labs,Chennai,India,5.6,7.1,2-4 years,Full-time,"Pandas, NumPy, Statistics, Python",MCA,Product Technology,2025-05-26
+SG0092,Frontend Developer,NexaSoft,Chennai,India,5.2,6.6,4-6 years,Full-time,"Responsive Design, JavaScript, Git, HTML, React",B.Sc,Healthcare Technology,2025-06-09
+SG0093,Frontend Developer,BluePeak Technologies,Mumbai,India,5.8,7.8,4-6 years,Full-time,"REST API, Git, HTML, JavaScript",MCA,Healthcare Technology,2026-03-17
+SG0094,Cloud Engineer,CloudNova,Delhi,India,4.2,6.2,2-4 years,Full-time,"AWS, Python, Azure, Linux, Networking, Docker",BCA,Consulting,2025-09-19
+SG0095,Frontend Developer,QuantumEdge,Chennai,India,3.1,5.4,0-2 years,Full-time,"Git, REST API, JavaScript, HTML",BCA,IT Services,2026-02-11
+SG0096,ML Engineer,PixelWorks,Coimbatore,India,8.9,10.9,6+ years,Internship,"TensorFlow, Scikit-learn, Python, Deep Learning, Docker, Machine Learning",B.Sc,IT Services,2025-06-25
+SG0097,Frontend Developer,BluePeak Technologies,Bengaluru,India,2.9,5.4,Fresher,Full-time,"HTML, React, JavaScript, Git, REST API, CSS",B.E.,FinTech,2025-06-22
+SG0098,ML Engineer,PixelWorks,Coimbatore,India,5.1,6.5,0-2 years,Full-time,"Machine Learning, Docker, Deep Learning, Python",MCA,E-commerce,2025-07-01
+SG0099,Full Stack Developer,DataSpring,Coimbatore,India,8.8,12.3,6+ years,Full-time,"REST API, SQL, JavaScript, CSS, React",Any Graduate,FinTech,2025-03-11
+SG0100,Cybersecurity Analyst,Apex Infotech,Bengaluru,India,3.7,4.9,Fresher,Full-time,"SIEM, Networking, Security, Python, Linux",MCA,Healthcare Technology,2025-03-20
+SG0101,Full Stack Developer,DataSpring,Hyderabad,India,8.3,11.3,6+ years,Contract,"React, Node.js, CSS, JavaScript",BCA,IT Services,2026-09-12
+SG0102,ML Engineer,InnoBridge,Mumbai,India,5.4,6.8,Fresher,Full-time,"SQL, TensorFlow, Deep Learning, Machine Learning",Any Graduate,FinTech,2026-01-08
+SG0103,Cybersecurity Analyst,CloudNova,Hyderabad,India,5.0,7.6,Fresher,Full-time,"Python, Networking, Vulnerability Assessment, SIEM",MCA,Consulting,2025-10-18
+SG0104,Python Developer,PixelWorks,Delhi,India,4.6,7.2,2-4 years,Full-time,"REST API, Django, Git, Python, SQL, Flask",M.Sc,Consulting,2026-10-21
+SG0105,Cloud Engineer,PixelWorks,Coimbatore,India,5.5,7.6,Fresher,Full-time,"AWS, Linux, Networking, Azure, Python",B.E.,Product Technology,2025-12-16
+SG0106,Business Analyst,NexaSoft,Kochi,India,6.0,7.3,2-4 years,Full-time,"JIRA, Agile, Communication, SQL, Power BI, Excel",B.E.,Consulting,2026-09-25
+SG0107,Cybersecurity Analyst,PixelWorks,Coimbatore,India,5.6,6.7,0-2 years,Full-time,"Security, SQL, Linux, SIEM, Python",B.E.,FinTech,2025-10-19
+SG0108,Full Stack Developer,PixelWorks,Hyderabad,India,4.9,8.3,0-2 years,Internship,"React, JavaScript, REST API, Node.js, HTML",B.Tech,Consulting,2025-07-24
+SG0109,Full Stack Developer,Skyline Tech,Hyderabad,India,6.2,7.5,2-4 years,Internship,"REST API, HTML, JavaScript, SQL, React, CSS",B.Tech,Product Technology,2026-04-06
+SG0110,Full Stack Developer,Vertex Systems,Chennai,India,7.6,9.6,2-4 years,Full-time,"Node.js, JavaScript, CSS, React, HTML",B.Tech,Consulting,2026-01-19
+SG0111,ML Engineer,Skyline Tech,Bengaluru,India,4.7,6.4,0-2 years,Full-time,"SQL, Machine Learning, TensorFlow, Docker, Scikit-learn",B.E.,Product Technology,2025-01-06
+SG0112,Cloud Engineer,Apex Infotech,Coimbatore,India,8.7,10.0,6+ years,Full-time,"Azure, Linux, AWS, Kubernetes, Docker",Any Graduate,Healthcare Technology,2026-03-06
+SG0113,Cybersecurity Analyst,CodeCraft,Delhi,India,4.8,7.1,6+ years,Full-time,"Security, Linux, Python, SIEM",BCA,Product Technology,2025-01-02
+SG0114,Business Analyst,Apex Infotech,Kochi,India,8.6,9.8,6+ years,Contract,"Communication, JIRA, Agile, SQL, Excel, Power BI",B.Sc,Consulting,2025-02-14
+SG0115,Data Analyst,BrightPath Solutions,Delhi,India,5.2,7.1,2-4 years,Full-time,"Statistics, Communication, Python, Excel, Tableau, Power BI",B.E.,Consulting,2025-12-27
+SG0116,Full Stack Developer,Aster Digital,Pune,India,7.6,10.6,4-6 years,Internship,"SQL, React, HTML, JavaScript",B.Sc,FinTech,2025-07-26
+SG0117,Cloud Engineer,QuantumEdge,Delhi,India,10.1,12.5,4-6 years,Full-time,"AWS, Networking, Azure, Linux, Kubernetes",Any Graduate,FinTech,2025-02-18
+SG0118,Frontend Developer,CloudNova,Bengaluru,India,6.3,9.5,4-6 years,Full-time,"JavaScript, CSS, React, Git, Responsive Design",B.Tech,Healthcare Technology,2026-06-16
+SG0119,Cybersecurity Analyst,CodeCraft,Kochi,India,5.0,6.8,0-2 years,Full-time,"Python, Security, SQL, Vulnerability Assessment",BCA,FinTech,2026-04-02
+SG0120,Full Stack Developer,BrightPath Solutions,Hyderabad,India,5.3,8.6,Fresher,Contract,"React, JavaScript, HTML, Node.js, SQL, CSS",B.E.,E-commerce,2026-01-08
+SG0121,Full Stack Developer,DataSpring,Delhi,India,3.5,5.1,Fresher,Full-time,"JavaScript, REST API, React, HTML, SQL, Node.js",Any Graduate,IT Services,2026-11-27
+SG0122,Cybersecurity Analyst,BrightPath Solutions,Kochi,India,4.9,6.9,0-2 years,Internship,"Python, Linux, Networking, Vulnerability Assessment, SQL, SIEM",B.Tech,FinTech,2026-05-27
+SG0123,Data Scientist,Skyline Tech,Coimbatore,India,5.9,8.4,4-6 years,Contract,"Statistics, SQL, Python, NumPy, Pandas, TensorFlow",Any Graduate,Consulting,2025-06-26
+SG0124,ML Engineer,BluePeak Technologies,Pune,India,7.9,10.3,2-4 years,Full-time,"Scikit-learn, Machine Learning, SQL, Deep Learning, TensorFlow",B.E.,Healthcare Technology,2025-08-18
+SG0125,Data Analyst,BrightPath Solutions,Kochi,India,4.5,6.4,2-4 years,Full-time,"SQL, Tableau, Python, Statistics, Communication, Excel",Any Graduate,E-commerce,2026-05-06
+SG0126,Business Analyst,Apex Infotech,Hyderabad,India,5.8,8.4,0-2 years,Full-time,"Business Analysis, Agile, Communication, Power BI, SQL",B.E.,Healthcare Technology,2026-07-19
+SG0127,Cloud Engineer,Skyline Tech,Mumbai,India,6.1,8.4,Fresher,Internship,"Azure, Python, Linux, Networking, Docker",B.Sc,Product Technology,2026-06-16
+SG0128,Cloud Engineer,Aster Digital,Chennai,India,4.6,6.4,2-4 years,Full-time,"AWS, Kubernetes, Azure, Networking, Python, Docker",M.Sc,E-commerce,2026-08-01
+SG0129,Data Scientist,Vertex Systems,Kochi,India,6.8,8.8,0-2 years,Full-time,"Python, Statistics, Pandas, Machine Learning, NumPy, SQL",B.Tech,Consulting,2026-05-10
+SG0130,Data Analyst,Northstar Labs,Delhi,India,3.8,6.0,0-2 years,Contract,"Excel, Tableau, SQL, Communication",B.E.,FinTech,2025-11-23
+SG0131,Cloud Engineer,Aster Digital,Mumbai,India,6.1,7.7,6+ years,Contract,"Linux, Docker, Azure, Kubernetes",Any Graduate,E-commerce,2025-04-10
+SG0132,Frontend Developer,BrightPath Solutions,Coimbatore,India,5.4,8.7,0-2 years,Full-time,"Git, Responsive Design, JavaScript, CSS, HTML",B.Sc,Healthcare Technology,2026-05-26
+SG0133,Data Analyst,CloudNova,Coimbatore,India,4.4,6.7,Fresher,Full-time,"SQL, Tableau, Excel, Python",Any Graduate,Consulting,2025-02-21
+SG0134,Full Stack Developer,TechOrbit,Chennai,India,6.1,9.2,2-4 years,Full-time,"CSS, JavaScript, SQL, React, REST API",B.E.,FinTech,2025-02-16
+SG0135,Cloud Engineer,InnoBridge,Delhi,India,4.3,6.6,2-4 years,Full-time,"Linux, Kubernetes, Networking, AWS, Docker, Python",B.Sc,Product Technology,2026-02-08
+SG0136,Java Developer,DataSpring,Hyderabad,India,7.3,9.6,6+ years,Full-time,"Java, Spring Boot, SQL, REST API",MCA,Product Technology,2026-06-16
+SG0137,ML Engineer,CloudNova,Coimbatore,India,8.2,10.2,6+ years,Full-time,"SQL, Scikit-learn, Docker, Deep Learning, TensorFlow, Machine Learning",B.Sc,FinTech,2026-07-31
+SG0138,Business Analyst,CodeCraft,Coimbatore,India,6.2,9.2,4-6 years,Full-time,"JIRA, Agile, SQL, Business Analysis, Excel, Communication",M.Sc,Consulting,2025-02-22
+SG0139,Cybersecurity Analyst,DataSpring,Delhi,India,4.8,7.5,4-6 years,Full-time,"Vulnerability Assessment, Security, Networking, Linux",BCA,Consulting,2025-01-20
+SG0140,Java Developer,BrightPath Solutions,Delhi,India,6.3,8.8,4-6 years,Contract,"Microservices, OOP, Java, Spring Boot, SQL",BCA,E-commerce,2025-08-01
+SG0141,Frontend Developer,Vertex Systems,Mumbai,India,6.0,8.1,2-4 years,Full-time,"JavaScript, Git, REST API, Responsive Design, React, CSS",B.E.,FinTech,2025-07-16
+SG0142,Data Scientist,Apex Infotech,Kochi,India,6.5,8.7,0-2 years,Internship,"Machine Learning, Pandas, TensorFlow, NumPy, Python",BCA,FinTech,2026-08-11
+SG0143,Python Developer,Vertex Systems,Mumbai,India,3.7,7.1,2-4 years,Contract,"Flask, REST API, OOP, SQL",M.Sc,FinTech,2025-08-08
+SG0144,Python Developer,Vertex Systems,Chennai,India,4.5,7.0,Fresher,Full-time,"Python, SQL, Git, Django",B.Sc,Consulting,2026-10-16
+SG0145,Full Stack Developer,InnoBridge,Mumbai,India,5.2,6.5,Fresher,Full-time,"CSS, React, SQL, Node.js, JavaScript, HTML",Any Graduate,IT Services,2025-10-22
+SG0146,Cybersecurity Analyst,PixelWorks,Coimbatore,India,4.9,7.7,0-2 years,Full-time,"Linux, SIEM, SQL, Networking",M.Sc,FinTech,2026-02-11
+SG0147,Data Analyst,DataSpring,Mumbai,India,3.0,5.5,Fresher,Full-time,"Excel, Power BI, Tableau, Statistics, Python",B.Tech,FinTech,2026-06-01
+SG0148,Python Developer,CodeCraft,Kochi,India,7.0,9.8,4-6 years,Internship,"SQL, Flask, OOP, Django",MCA,FinTech,2025-06-29
+SG0149,Business Analyst,TechOrbit,Pune,India,6.5,8.0,4-6 years,Full-time,"Business Analysis, Power BI, Excel, SQL",B.Sc,FinTech,2025-09-25
+SG0150,Data Scientist,CloudNova,Hyderabad,India,9.9,10.9,6+ years,Full-time,"Machine Learning, NumPy, SQL, Python, TensorFlow, Statistics",MCA,Consulting,2026-04-22
+SG0151,Data Scientist,DataSpring,Delhi,India,5.4,8.8,Fresher,Full-time,"Pandas, SQL, NumPy, TensorFlow, Statistics",MCA,Healthcare Technology,2025-06-06
+SG0152,Cloud Engineer,Skyline Tech,Bengaluru,India,6.8,9.5,0-2 years,Full-time,"Python, AWS, Kubernetes, Docker, Linux, Azure",MCA,E-commerce,2025-03-21
+SG0153,Java Developer,DataSpring,Hyderabad,India,7.4,8.8,6+ years,Full-time,"REST API, Java, Spring Boot, Microservices, OOP, Git",BCA,E-commerce,2025-02-26
+SG0154,Data Analyst,BluePeak Technologies,Chennai,India,5.8,8.8,6+ years,Full-time,"Python, Power BI, Excel, Communication, Tableau, Statistics",M.Sc,IT Services,2026-08-16
+SG0155,Cloud Engineer,Northstar Labs,Kochi,India,6.5,7.7,Fresher,Full-time,"AWS, Linux, Docker, Azure, Python",BCA,Healthcare Technology,2026-10-19
+SG0156,Frontend Developer,NexaSoft,Pune,India,3.8,7.2,4-6 years,Internship,"CSS, Responsive Design, JavaScript, HTML, React, REST API",Any Graduate,IT Services,2026-06-26
+SG0157,Data Scientist,Vertex Systems,Bengaluru,India,8.4,10.8,4-6 years,Full-time,"Statistics, SQL, NumPy, TensorFlow, Pandas, Python",M.Sc,Healthcare Technology,2025-10-10
+SG0158,Cybersecurity Analyst,DataSpring,Pune,India,3.4,4.6,Fresher,Full-time,"Networking, SIEM, Vulnerability Assessment, SQL, Security, Python",Any Graduate,IT Services,2026-02-16
+SG0159,Python Developer,Apex Infotech,Pune,India,9.7,11.3,6+ years,Full-time,"Git, Flask, OOP, SQL, Python, Django",B.Sc,IT Services,2025-05-27
+SG0160,Cloud Engineer,Apex Infotech,Kochi,India,10.9,14.2,6+ years,Full-time,"Networking, Docker, Kubernetes, Python, AWS, Azure",B.Sc,Consulting,2026-10-21
+SG0161,Frontend Developer,Skyline Tech,Chennai,India,4.1,6.0,4-6 years,Full-time,"React, CSS, Responsive Design, JavaScript, REST API, HTML",BCA,E-commerce,2026-04-20
+SG0162,Cloud Engineer,Northstar Labs,Pune,India,5.2,6.8,0-2 years,Full-time,"Networking, AWS, Docker, Linux, Python",BCA,Consulting,2026-07-03
+SG0163,Cybersecurity Analyst,CloudNova,Chennai,India,4.9,6.1,6+ years,Full-time,"Security, SQL, Vulnerability Assessment, Linux, SIEM, Networking",B.E.,Consulting,2025-12-07
+SG0164,Business Analyst,BrightPath Solutions,Delhi,India,7.3,10.0,4-6 years,Full-time,"Excel, Business Analysis, JIRA, Power BI, Communication, Agile",B.Sc,E-commerce,2026-04-23
+SG0165,Full Stack Developer,Aster Digital,Pune,India,5.2,8.7,4-6 years,Full-time,"REST API, JavaScript, CSS, SQL, Node.js",B.Tech,FinTech,2026-02-28
+SG0166,Cloud Engineer,QuantumEdge,Pune,India,9.0,11.0,6+ years,Full-time,"Azure, Linux, Python, Docker",M.Sc,Consulting,2026-08-07
+SG0167,ML Engineer,NexaSoft,Coimbatore,India,8.2,10.4,2-4 years,Full-time,"SQL, Deep Learning, TensorFlow, Docker, Python, Machine Learning",MCA,Consulting,2025-06-23
+SG0168,Data Analyst,Northstar Labs,Hyderabad,India,4.2,7.3,6+ years,Full-time,"Python, Communication, Power BI, SQL, Excel, Statistics",MCA,Healthcare Technology,2025-03-11
+SG0169,ML Engineer,Aster Digital,Mumbai,India,5.9,8.6,Fresher,Full-time,"TensorFlow, SQL, Deep Learning, Python, Docker, Machine Learning",B.Sc,IT Services,2025-01-13
+SG0170,Cloud Engineer,CodeCraft,Mumbai,India,9.1,12.4,4-6 years,Full-time,"AWS, Kubernetes, Azure, Networking",B.Sc,Healthcare Technology,2025-07-16
+SG0171,Business Analyst,QuantumEdge,Chennai,India,6.4,8.5,2-4 years,Full-time,"Agile, Excel, Power BI, SQL",BCA,Healthcare Technology,2026-11-01
+SG0172,Cloud Engineer,QuantumEdge,Bengaluru,India,5.0,6.0,4-6 years,Internship,"AWS, Docker, Networking, Linux",B.Tech,Product Technology,2026-08-03
+SG0173,Java Developer,Skyline Tech,Delhi,India,7.1,8.2,6+ years,Full-time,"OOP, SQL, Git, Java",B.E.,E-commerce,2025-07-03
+SG0174,Python Developer,BrightPath Solutions,Delhi,India,8.2,9.9,4-6 years,Full-time,"Django, Git, REST API, Flask, OOP, Python",BCA,Product Technology,2025-03-22
+SG0175,Business Analyst,InnoBridge,Kochi,India,5.3,7.8,2-4 years,Full-time,"Business Analysis, Power BI, SQL, Agile, Excel, JIRA",M.Sc,E-commerce,2025-08-22
+SG0176,Frontend Developer,TechOrbit,Hyderabad,India,4.2,5.9,Fresher,Full-time,"Responsive Design, HTML, REST API, JavaScript",B.Sc,FinTech,2025-06-07
+SG0177,Business Analyst,TechOrbit,Coimbatore,India,2.7,4.5,Fresher,Full-time,"JIRA, Power BI, SQL, Excel, Communication",MCA,Healthcare Technology,2025-07-11
+SG0178,Business Analyst,PixelWorks,Bengaluru,India,2.9,5.3,Fresher,Full-time,"Communication, Power BI, Business Analysis, SQL, Excel, Agile",MCA,Product Technology,2026-02-02
+SG0179,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,India,5.6,7.6,6+ years,Full-time,"Python, SQL, Security, SIEM",BCA,FinTech,2025-05-30
+SG0180,Full Stack Developer,CloudNova,Chennai,India,4.2,7.6,Fresher,Contract,"SQL, React, Node.js, CSS, REST API, HTML",B.Sc,E-commerce,2025-05-19
+SG0181,Frontend Developer,InnoBridge,Hyderabad,India,4.4,6.5,2-4 years,Contract,"Git, CSS, JavaScript, REST API, React, HTML",B.Sc,FinTech,2026-05-06
+SG0182,Full Stack Developer,CodeCraft,Hyderabad,India,9.5,11.3,6+ years,Full-time,"REST API, React, JavaScript, HTML, Node.js",MCA,IT Services,2025-07-24
+SG0183,Full Stack Developer,CloudNova,Hyderabad,India,5.1,6.8,0-2 years,Full-time,"HTML, React, SQL, CSS, JavaScript, Node.js",Any Graduate,Healthcare Technology,2025-09-05
+SG0184,Business Analyst,CodeCraft,Bengaluru,India,7.6,9.8,4-6 years,Full-time,"Communication, JIRA, Business Analysis, SQL, Excel",B.E.,Consulting,2026-07-04
+SG0185,ML Engineer,BluePeak Technologies,Mumbai,India,6.9,8.0,0-2 years,Full-time,"SQL, Deep Learning, TensorFlow, Scikit-learn, Machine Learning, Python",M.Sc,E-commerce,2025-01-11
+SG0186,Cloud Engineer,DataSpring,Bengaluru,India,9.7,11.3,6+ years,Full-time,"Docker, Python, Kubernetes, Azure, Networking",B.Tech,IT Services,2025-01-26
+SG0187,Python Developer,DataSpring,Coimbatore,India,4.7,6.8,2-4 years,Full-time,"Git, REST API, Flask, SQL",B.Sc,IT Services,2025-04-10
+SG0188,Business Analyst,BrightPath Solutions,Kochi,India,4.7,7.3,Fresher,Contract,"JIRA, Excel, Agile, Communication, Power BI, SQL",B.E.,Healthcare Technology,2025-12-05
+SG0189,Python Developer,TechOrbit,Kochi,India,5.3,7.4,0-2 years,Full-time,"SQL, Git, Django, REST API",B.E.,Product Technology,2026-08-30
+SG0190,Data Scientist,Apex Infotech,Coimbatore,India,5.2,8.2,Fresher,Full-time,"SQL, Machine Learning, NumPy, TensorFlow, Statistics, Python",M.Sc,FinTech,2025-09-26
+SG0191,Cybersecurity Analyst,Skyline Tech,Bengaluru,India,6.8,9.3,4-6 years,Full-time,"Python, SIEM, Vulnerability Assessment, Linux, SQL",B.Sc,IT Services,2025-11-01
+SG0192,Java Developer,TechOrbit,Kochi,India,3.9,5.8,2-4 years,Full-time,"Git, REST API, OOP, Spring Boot",M.Sc,E-commerce,2026-08-12
+SG0193,Python Developer,Aster Digital,Coimbatore,India,5.6,7.3,6+ years,Full-time,"Flask, REST API, Git, Python",Any Graduate,Healthcare Technology,2026-01-03
+SG0194,Cloud Engineer,CodeCraft,Chennai,India,9.5,11.5,6+ years,Full-time,"Docker, Networking, Python, Kubernetes, AWS",B.E.,FinTech,2025-03-26
+SG0195,Data Analyst,CloudNova,Delhi,India,3.6,5.3,2-4 years,Full-time,"Tableau, Statistics, Power BI, Python, Excel",Any Graduate,IT Services,2025-04-27
+SG0196,Full Stack Developer,InnoBridge,Bengaluru,India,6.6,8.7,6+ years,Full-time,"REST API, SQL, CSS, JavaScript, HTML, Node.js",B.Tech,Product Technology,2025-09-27
+SG0197,Java Developer,CodeCraft,Delhi,India,8.2,11.4,6+ years,Full-time,"OOP, REST API, Spring Boot, Git, Java, SQL",MCA,E-commerce,2025-03-02
+SG0198,Python Developer,QuantumEdge,Hyderabad,India,7.1,8.8,2-4 years,Full-time,"Flask, Git, Python, Django, REST API, SQL",B.E.,Product Technology,2025-10-11
+SG0199,Python Developer,DataSpring,Bengaluru,India,6.6,9.5,2-4 years,Full-time,"REST API, OOP, Django, Flask, SQL, Git",Any Graduate,IT Services,2026-01-20
+SG0200,Frontend Developer,Northstar Labs,Coimbatore,India,7.2,9.9,6+ years,Full-time,"React, REST API, JavaScript, HTML, Git",M.Sc,FinTech,2025-04-06
+SG0201,Business Analyst,BrightPath Solutions,Hyderabad,India,6.3,9.7,6+ years,Full-time,"Business Analysis, Power BI, Agile, Communication",BCA,FinTech,2025-12-12
+SG0202,Data Analyst,TechOrbit,Pune,India,2.6,5.6,Fresher,Contract,"Python, Communication, SQL, Power BI, Tableau",B.E.,Consulting,2025-01-01
+SG0203,Data Scientist,Apex Infotech,Hyderabad,India,7.3,10.5,0-2 years,Full-time,"NumPy, Machine Learning, TensorFlow, Python",M.Sc,FinTech,2026-01-16
+SG0204,Java Developer,Vertex Systems,Coimbatore,India,7.0,9.8,4-6 years,Full-time,"Spring Boot, REST API, Java, Microservices",M.Sc,FinTech,2026-08-31
+SG0205,Business Analyst,InnoBridge,Mumbai,India,6.6,8.8,4-6 years,Full-time,"Business Analysis, SQL, Agile, Communication",Any Graduate,Product Technology,2025-11-17
+SG0206,Python Developer,CodeCraft,Coimbatore,India,4.3,5.3,Fresher,Internship,"Django, REST API, Flask, OOP, Git, Python",B.Tech,IT Services,2026-02-26
+SG0207,Python Developer,Vertex Systems,Mumbai,India,4.4,6.4,Fresher,Full-time,"Flask, Django, SQL, OOP, REST API",M.Sc,IT Services,2025-03-28
+SG0208,Data Scientist,Vertex Systems,Coimbatore,India,5.8,8.1,0-2 years,Full-time,"Statistics, Machine Learning, Python, SQL, TensorFlow, NumPy",B.Tech,E-commerce,2025-04-26
+SG0209,Data Analyst,CodeCraft,Bengaluru,India,5.6,6.9,2-4 years,Full-time,"Power BI, Excel, Tableau, SQL, Communication, Python",B.E.,IT Services,2025-01-18
+SG0210,Data Analyst,BluePeak Technologies,Mumbai,India,5.2,7.8,4-6 years,Full-time,"Communication, Power BI, Statistics, Tableau, Python, Excel",B.E.,Product Technology,2025-10-12
+SG0211,Cloud Engineer,Aster Digital,Pune,India,5.8,8.4,2-4 years,Full-time,"Networking, Python, AWS, Linux, Docker, Azure",BCA,IT Services,2025-09-02
+SG0212,Full Stack Developer,NexaSoft,Coimbatore,India,8.6,10.4,6+ years,Contract,"SQL, REST API, CSS, HTML, React, JavaScript",MCA,E-commerce,2025-01-12
+SG0213,Data Scientist,BrightPath Solutions,Bengaluru,India,5.2,8.1,0-2 years,Full-time,"NumPy, Python, TensorFlow, Machine Learning, SQL",MCA,Consulting,2025-10-06
+SG0214,Business Analyst,PixelWorks,Bengaluru,India,5.7,7.6,4-6 years,Internship,"JIRA, Communication, Excel, Power BI, SQL",M.Sc,Consulting,2025-09-19
+SG0215,Business Analyst,Skyline Tech,Hyderabad,India,5.1,6.1,0-2 years,Full-time,"Excel, SQL, Business Analysis, Power BI",Any Graduate,IT Services,2026-01-28
+SG0216,Cloud Engineer,Vertex Systems,Chennai,India,5.9,7.5,4-6 years,Contract,"Linux, Python, AWS, Networking, Kubernetes, Docker",B.Tech,Healthcare Technology,2025-07-03
+SG0217,Data Scientist,Vertex Systems,Coimbatore,India,5.5,7.9,2-4 years,Full-time,"Machine Learning, SQL, TensorFlow, Pandas",BCA,Product Technology,2026-09-30
+SG0218,Cloud Engineer,Aster Digital,Kochi,India,4.2,7.5,0-2 years,Internship,"Azure, Kubernetes, Linux, AWS",M.Sc,FinTech,2025-12-10
+SG0219,Business Analyst,Skyline Tech,Kochi,India,4.6,6.2,0-2 years,Full-time,"SQL, Excel, Power BI, JIRA, Business Analysis",B.Sc,Healthcare Technology,2025-08-26
+SG0220,Business Analyst,NexaSoft,Pune,India,5.1,6.4,6+ years,Full-time,"SQL, Communication, Agile, JIRA, Excel",Any Graduate,FinTech,2026-11-10
+SG0221,Frontend Developer,BluePeak Technologies,Hyderabad,India,4.0,5.7,2-4 years,Full-time,"CSS, REST API, Git, HTML",B.Sc,Healthcare Technology,2025-06-09
+SG0222,Business Analyst,PixelWorks,Mumbai,India,6.2,9.1,6+ years,Internship,"Power BI, Business Analysis, JIRA, SQL, Agile",M.Sc,E-commerce,2025-06-11
+SG0223,Data Analyst,Aster Digital,Mumbai,India,4.8,6.6,0-2 years,Full-time,"Statistics, SQL, Excel, Power BI",B.E.,IT Services,2026-06-10
+SG0224,Frontend Developer,Aster Digital,Pune,India,5.6,8.0,4-6 years,Full-time,"React, HTML, CSS, Responsive Design",Any Graduate,Healthcare Technology,2025-01-13
+SG0225,ML Engineer,BluePeak Technologies,Delhi,India,5.7,7.3,Fresher,Full-time,"Python, Deep Learning, Machine Learning, TensorFlow",BCA,IT Services,2025-05-12
+SG0226,Python Developer,Skyline Tech,Hyderabad,India,6.9,9.7,6+ years,Full-time,"Python, REST API, SQL, Django, Git",BCA,Product Technology,2025-08-08
+SG0227,Data Analyst,CloudNova,Kochi,India,6.4,8.0,6+ years,Full-time,"Power BI, Communication, Tableau, Statistics, Python",B.E.,Consulting,2025-03-31
+SG0228,Cloud Engineer,PixelWorks,Coimbatore,India,6.2,9.2,0-2 years,Full-time,"Docker, Networking, Linux, Python",MCA,E-commerce,2026-07-12
+SG0229,ML Engineer,Vertex Systems,Hyderabad,India,6.9,8.0,4-6 years,Full-time,"Machine Learning, Python, Scikit-learn, SQL, Deep Learning, Docker",M.Sc,Product Technology,2026-08-22
+SG0230,Data Scientist,Skyline Tech,Hyderabad,India,10.5,13.8,6+ years,Full-time,"TensorFlow, SQL, Pandas, Statistics",MCA,FinTech,2025-12-30
+SG0231,ML Engineer,DataSpring,Chennai,India,6.3,9.1,6+ years,Full-time,"Docker, Machine Learning, Deep Learning, SQL, TensorFlow, Scikit-learn",B.E.,E-commerce,2025-06-29
+SG0232,Java Developer,NexaSoft,Hyderabad,India,4.2,5.2,Fresher,Full-time,"Spring Boot, Microservices, SQL, OOP, REST API, Java",Any Graduate,E-commerce,2025-01-23
+SG0233,ML Engineer,NexaSoft,Kochi,India,4.9,8.3,Fresher,Full-time,"Docker, Python, Scikit-learn, Deep Learning, Machine Learning",BCA,Consulting,2025-05-20
+SG0234,ML Engineer,NexaSoft,Hyderabad,India,7.1,9.5,0-2 years,Full-time,"Deep Learning, Scikit-learn, Machine Learning, Docker, TensorFlow, SQL",M.Sc,E-commerce,2025-10-29
+SG0235,Frontend Developer,Northstar Labs,Bengaluru,India,4.2,6.7,6+ years,Full-time,"CSS, Responsive Design, Git, HTML, REST API, React",B.Sc,Product Technology,2025-12-06
+SG0236,Business Analyst,Northstar Labs,Chennai,India,4.8,6.5,2-4 years,Full-time,"Agile, SQL, Power BI, Communication",BCA,Consulting,2025-04-21
+SG0237,Frontend Developer,Apex Infotech,Pune,India,5.2,7.4,0-2 years,Full-time,"JavaScript, Git, React, HTML, CSS",B.Tech,IT Services,2026-08-15
+SG0238,Data Scientist,BrightPath Solutions,Bengaluru,India,4.3,7.7,Fresher,Full-time,"Machine Learning, SQL, Statistics, NumPy",MCA,Healthcare Technology,2025-03-18
+SG0239,Data Analyst,TechOrbit,Mumbai,India,6.6,8.0,4-6 years,Full-time,"SQL, Python, Statistics, Excel, Tableau",B.Sc,Product Technology,2025-07-14
+SG0240,Business Analyst,CloudNova,Coimbatore,India,3.6,6.0,Fresher,Full-time,"Excel, SQL, Power BI, Agile, JIRA",B.Tech,Product Technology,2025-03-31
+SG0241,Python Developer,CloudNova,Bengaluru,India,7.1,9.3,2-4 years,Full-time,"Flask, REST API, SQL, Git",BCA,Product Technology,2026-11-08
+SG0242,ML Engineer,Aster Digital,Hyderabad,India,7.4,9.5,4-6 years,Full-time,"TensorFlow, Deep Learning, Scikit-learn, Machine Learning, SQL",M.Sc,IT Services,2026-08-01
+SG0243,Business Analyst,Apex Infotech,Coimbatore,India,5.9,7.9,2-4 years,Full-time,"Excel, Communication, SQL, Business Analysis, Power BI, JIRA",B.E.,Healthcare Technology,2026-07-03
+SG0244,Data Scientist,PixelWorks,Coimbatore,India,4.5,7.6,Fresher,Full-time,"Pandas, TensorFlow, NumPy, SQL",B.E.,Product Technology,2025-05-04
+SG0245,Java Developer,TechOrbit,Kochi,India,3.3,4.5,0-2 years,Full-time,"REST API, Spring Boot, OOP, SQL, Git, Java",Any Graduate,FinTech,2025-03-31
+SG0246,Cloud Engineer,NexaSoft,Bengaluru,India,9.7,10.7,4-6 years,Contract,"Kubernetes, Python, Networking, Docker, AWS, Azure",MCA,IT Services,2025-06-03
+SG0247,Data Scientist,CloudNova,Kochi,India,10.9,14.1,6+ years,Full-time,"Statistics, NumPy, TensorFlow, Pandas, Python",MCA,Consulting,2025-06-26
+SG0248,Frontend Developer,QuantumEdge,Mumbai,India,3.3,6.5,Fresher,Full-time,"CSS, HTML, React, JavaScript, REST API, Responsive Design",Any Graduate,Healthcare Technology,2025-12-12
+SG0249,Business Analyst,BluePeak Technologies,Pune,India,3.5,6.9,0-2 years,Full-time,"JIRA, Power BI, Agile, Business Analysis, Communication",Any Graduate,Healthcare Technology,2026-10-24
+SG0250,Full Stack Developer,PixelWorks,Chennai,India,10.0,13.1,6+ years,Full-time,"REST API, CSS, HTML, JavaScript, React, SQL",Any Graduate,Product Technology,2025-05-19
+SG0251,Data Analyst,TechOrbit,Bengaluru,India,2.8,3.9,0-2 years,Full-time,"Statistics, SQL, Excel, Tableau, Communication",B.E.,FinTech,2026-06-02
+SG0252,Full Stack Developer,Northstar Labs,Bengaluru,India,7.8,11.2,6+ years,Full-time,"Node.js, REST API, JavaScript, SQL, HTML",BCA,IT Services,2025-09-22
+SG0253,Python Developer,TechOrbit,Chennai,India,8.6,10.1,6+ years,Internship,"SQL, Django, OOP, Flask",Any Graduate,Consulting,2026-10-30
+SG0254,Data Analyst,CloudNova,Kochi,India,6.5,9.1,4-6 years,Internship,"Communication, Python, SQL, Excel, Power BI, Tableau",Any Graduate,FinTech,2026-10-21
+SG0255,Full Stack Developer,Apex Infotech,Mumbai,India,4.9,6.7,2-4 years,Full-time,"REST API, Node.js, React, HTML, SQL, CSS",B.Tech,Healthcare Technology,2026-07-29
+SG0256,Business Analyst,PixelWorks,Pune,India,6.4,9.0,2-4 years,Internship,"Power BI, Agile, JIRA, Excel, SQL",Any Graduate,E-commerce,2026-06-14
+SG0257,Frontend Developer,CodeCraft,Pune,India,5.1,7.9,2-4 years,Full-time,"React, JavaScript, Responsive Design, REST API, CSS, Git",M.Sc,Product Technology,2025-02-06
+SG0258,Cloud Engineer,NexaSoft,Mumbai,India,9.7,12.4,4-6 years,Full-time,"Linux, Azure, Kubernetes, Networking, Docker, AWS",MCA,Product Technology,2026-04-28
+SG0259,ML Engineer,DataSpring,Bengaluru,India,4.4,6.0,Fresher,Full-time,"TensorFlow, Scikit-learn, SQL, Docker, Deep Learning",Any Graduate,Consulting,2025-10-29
+SG0260,Cybersecurity Analyst,Aster Digital,Hyderabad,India,9.4,10.6,6+ years,Full-time,"Vulnerability Assessment, Networking, SIEM, Python",B.E.,FinTech,2026-02-28
+SG0261,Frontend Developer,InnoBridge,Hyderabad,India,7.8,11.3,6+ years,Full-time,"JavaScript, Responsive Design, CSS, HTML",B.Tech,IT Services,2026-05-15
+SG0262,Full Stack Developer,TechOrbit,Kochi,India,4.8,7.7,2-4 years,Full-time,"REST API, CSS, React, HTML, Node.js, SQL",BCA,Healthcare Technology,2026-10-11
+SG0263,Data Analyst,Aster Digital,Pune,India,3.5,6.3,Fresher,Full-time,"Excel, Tableau, SQL, Python",B.Sc,FinTech,2026-11-24
+SG0264,Python Developer,Northstar Labs,Delhi,India,3.8,6.3,Fresher,Full-time,"Python, OOP, Flask, Git",M.Sc,Product Technology,2026-04-12
+SG0265,ML Engineer,CodeCraft,Hyderabad,India,7.4,8.9,4-6 years,Full-time,"Python, Machine Learning, SQL, Docker, Deep Learning",M.Sc,Consulting,2025-01-23
+SG0266,Data Analyst,QuantumEdge,Chennai,India,6.4,8.0,4-6 years,Full-time,"Tableau, Python, Communication, Statistics, Excel, Power BI",B.Tech,Healthcare Technology,2026-11-01
+SG0267,Full Stack Developer,BrightPath Solutions,Mumbai,India,5.3,6.9,4-6 years,Full-time,"CSS, REST API, HTML, JavaScript, SQL, Node.js",M.Sc,Product Technology,2026-11-10
+SG0268,Frontend Developer,PixelWorks,Mumbai,India,3.6,6.1,Fresher,Internship,"HTML, REST API, React, CSS, JavaScript",B.E.,FinTech,2025-07-24
+SG0269,Frontend Developer,Aster Digital,Bengaluru,India,3.5,5.9,2-4 years,Internship,"Responsive Design, React, JavaScript, CSS",Any Graduate,E-commerce,2025-01-03
+SG0270,Full Stack Developer,Vertex Systems,Coimbatore,India,6.9,9.8,0-2 years,Contract,"SQL, REST API, HTML, JavaScript",B.Sc,FinTech,2026-10-22
+SG0271,Full Stack Developer,Northstar Labs,Bengaluru,India,3.4,4.8,Fresher,Full-time,"REST API, JavaScript, SQL, Node.js",Any Graduate,IT Services,2026-03-13
+SG0272,Data Analyst,NexaSoft,Bengaluru,India,4.3,5.7,0-2 years,Full-time,"Power BI, Tableau, Excel, Python, SQL",BCA,FinTech,2025-12-17
+SG0273,Frontend Developer,TechOrbit,Coimbatore,India,6.5,9.1,4-6 years,Full-time,"HTML, CSS, REST API, Responsive Design",M.Sc,Healthcare Technology,2025-04-17
+SG0274,Python Developer,BluePeak Technologies,Kochi,India,6.6,8.5,6+ years,Full-time,"OOP, SQL, Django, REST API",B.Tech,FinTech,2026-05-15
+SG0275,ML Engineer,BrightPath Solutions,Bengaluru,India,6.2,8.9,Fresher,Full-time,"Docker, SQL, Deep Learning, Machine Learning, Scikit-learn, TensorFlow",M.Sc,Product Technology,2026-06-16
+SG0276,Full Stack Developer,Apex Infotech,Hyderabad,India,6.6,9.2,2-4 years,Full-time,"REST API, Node.js, SQL, HTML",BCA,Healthcare Technology,2025-01-12
+SG0277,Python Developer,TechOrbit,Kochi,India,4.9,6.7,Fresher,Full-time,"Flask, Python, Git, Django, OOP",B.Tech,Healthcare Technology,2026-10-21
+SG0278,Full Stack Developer,TechOrbit,Chennai,India,7.8,10.9,6+ years,Full-time,"JavaScript, HTML, React, SQL, Node.js",B.Tech,IT Services,2026-02-18
+SG0279,Cybersecurity Analyst,QuantumEdge,Coimbatore,India,7.9,11.1,6+ years,Full-time,"Linux, Security, SIEM, Python, SQL, Networking",Any Graduate,E-commerce,2025-08-17
+SG0280,Cybersecurity Analyst,QuantumEdge,Mumbai,India,7.3,9.2,4-6 years,Full-time,"Networking, SQL, Linux, Security, Vulnerability Assessment",B.Sc,Consulting,2025-12-30
+SG0281,Business Analyst,BluePeak Technologies,Kochi,India,4.8,7.0,Fresher,Full-time,"Agile, JIRA, Business Analysis, SQL, Excel, Communication",Any Graduate,Product Technology,2025-07-12
+SG0282,ML Engineer,CodeCraft,Hyderabad,India,6.4,7.5,Fresher,Contract,"Deep Learning, SQL, Docker, Python, Machine Learning, Scikit-learn",B.Tech,E-commerce,2026-11-06
+SG0283,Data Analyst,BluePeak Technologies,Kochi,India,7.5,10.6,6+ years,Full-time,"Tableau, SQL, Communication, Statistics, Excel",MCA,FinTech,2025-05-12
+SG0284,Cloud Engineer,PixelWorks,Hyderabad,India,7.0,9.5,4-6 years,Full-time,"Python, Azure, Linux, Docker, Networking, Kubernetes",MCA,Consulting,2026-04-09
+SG0285,Cloud Engineer,CodeCraft,Mumbai,India,7.9,10.3,2-4 years,Full-time,"Networking, Python, Kubernetes, Azure, AWS",M.Sc,Product Technology,2025-08-03
+SG0286,Python Developer,Northstar Labs,Mumbai,India,7.4,10.0,6+ years,Internship,"Python, Flask, Git, REST API, SQL, Django",BCA,IT Services,2026-11-22
+SG0287,Cloud Engineer,QuantumEdge,Chennai,India,3.2,4.6,Fresher,Full-time,"AWS, Azure, Linux, Networking, Docker, Kubernetes",B.Sc,Product Technology,2025-05-30
+SG0288,Cloud Engineer,BrightPath Solutions,Mumbai,India,4.4,6.5,Fresher,Full-time,"Python, Networking, Kubernetes, Azure, Linux, Docker",B.Tech,Healthcare Technology,2025-09-01
+SG0289,Frontend Developer,QuantumEdge,Coimbatore,India,7.1,10.5,4-6 years,Internship,"Git, HTML, Responsive Design, JavaScript, REST API",M.Sc,Consulting,2026-09-28
+SG0290,ML Engineer,NexaSoft,Bengaluru,India,9.7,12.2,6+ years,Full-time,"Machine Learning, Scikit-learn, TensorFlow, Deep Learning, SQL, Python",BCA,FinTech,2025-07-11
+SG0291,Cloud Engineer,Skyline Tech,Delhi,India,4.6,7.1,2-4 years,Full-time,"AWS, Linux, Docker, Azure, Python",Any Graduate,Consulting,2025-06-07
+SG0292,Cybersecurity Analyst,BluePeak Technologies,Hyderabad,India,5.3,7.7,2-4 years,Full-time,"Networking, Security, Python, Linux, SQL",MCA,Healthcare Technology,2026-06-18
+SG0293,Business Analyst,DataSpring,Chennai,India,4.2,5.7,2-4 years,Full-time,"Power BI, JIRA, Agile, Excel, Communication",B.Sc,Healthcare Technology,2026-06-28
+SG0294,Java Developer,CloudNova,Mumbai,India,9.3,10.9,6+ years,Full-time,"OOP, SQL, REST API, Java",MCA,FinTech,2026-01-31
+SG0295,Cloud Engineer,BrightPath Solutions,Chennai,India,8.2,9.3,6+ years,Full-time,"Azure, Linux, Kubernetes, AWS, Docker, Networking",B.E.,Consulting,2026-07-05
+SG0296,Java Developer,Aster Digital,Bengaluru,India,7.8,9.3,4-6 years,Full-time,"OOP, REST API, Java, Spring Boot, Git, Microservices",B.E.,FinTech,2025-12-06
+SG0297,Cloud Engineer,Aster Digital,Kochi,India,5.2,6.8,Fresher,Full-time,"Docker, Python, Networking, Kubernetes, Azure",MCA,IT Services,2025-11-20
+SG0298,Cybersecurity Analyst,BluePeak Technologies,Mumbai,India,4.9,7.4,Fresher,Full-time,"SQL, Networking, Python, Security, Linux, Vulnerability Assessment",BCA,Healthcare Technology,2026-09-14
+SG0299,Frontend Developer,NexaSoft,Mumbai,India,3.5,5.8,Fresher,Full-time,"Responsive Design, React, Git, JavaScript",Any Graduate,Consulting,2026-10-12
+SG0300,ML Engineer,BrightPath Solutions,Bengaluru,India,5.6,8.0,Fresher,Full-time,"Python, Deep Learning, Docker, TensorFlow",M.Sc,Consulting,2026-07-05
